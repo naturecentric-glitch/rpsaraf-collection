@@ -1,0 +1,28 @@
+# Dependencies
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Generated data
+extracted/
+index/
+audio/
+translations/
+collections/*.json
+data/
+
+# Large files
+pdfs/
+cloudflared
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+## IV. Four-tier Main Task Of The NHCPM
+42. To focus sharply on spreading nature-human centric awareness among the people; next, raising the level of public awareness to public motivation; further, changing the public motivation into public rational thinking and finally, trying to develop a rational human being and nature-human centric human community. Let this process be started first from changing oneself.
+43. To particularly popularise the concept of Nature-Human Centric programme among the people, enabling them to distinguish between right and wrong.
+44. To generally act on the principle that whatever we do should lead to our goal.
+45. To develop a sense of optimism in the people and raise this instinct to the level of self-confidence that they can change the present unsustainable world and can build a better tomorrow.

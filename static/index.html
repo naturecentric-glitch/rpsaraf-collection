@@ -1,0 +1,2680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R.P. Saraf — Collected Works</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════
+   DESIGN SYSTEM
+   ═══════════════════════════════════════════════════════ */
+:root {
+  --font-body: 'Merriweather', 'Georgia', serif;
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --c-bg:       #f7f5f0;
+  --c-surface:  #ffffff;
+  --c-surface2: #f0ede6;
+  --c-border:   #e2ddd3;
+  --c-border2:  #d1cbc0;
+  --c-text:     #1c1917;
+  --c-text2:    #57534e;
+  --c-text3:    #a8a29e;
+  --c-primary:  #1d4e2e;
+  --c-primary2: #2d6e42;
+  --c-primary-light: #e8f3ec;
+  --c-accent:   #b45309;
+  --c-accent-light: #fef3c7;
+  --c-danger:   #dc2626;
+  --c-success:  #16a34a;
+  --c-info:     #2563eb;
+
+  --radius-sm: 6px;
+  --radius:    10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow:    0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,0.08), 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* ═══════════════════════════════════════════════════════
+   RESET & BASE
+   ═══════════════════════════════════════════════════════ */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: var(--c-bg); color: var(--c-text); line-height: 1.7; min-height: 100vh; }
+img { max-width: 100%; }
+a { color: var(--c-primary2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ═══════════════════════════════════════════════════════
+   HEADER
+   ═══════════════════════════════════════════════════════ */
+.header {
+  background: linear-gradient(135deg, #1c1917 0%, #1d4e2e 60%, #2d6e42 100%);
+  color: #fff;
+  position: sticky; top: 0; z-index: 200;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+.header-inner {
+  max-width: 1320px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 28px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-icon {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; flex-shrink: 0;
+}
+.brand-text h1 { font-family: var(--font-ui); font-size: 1.15rem; font-weight: 700; letter-spacing: -0.3px; line-height: 1.3; }
+.brand-text span { font-family: var(--font-ui); font-size: 0.72rem; opacity: 0.65; font-weight: 400; }
+.header-stats {
+  display: flex; gap: 18px; font-family: var(--font-ui); font-size: 0.78rem; opacity: 0.8;
+}
+.header-stats .hs-item { display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+.header-stats .hs-num { font-weight: 600; }
+
+/* ═══ NAV ═══ */
+.nav {
+  background: rgba(0,0,0,0.2);
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.nav-inner {
+  max-width: 1320px; margin: 0 auto;
+  display: flex; gap: 0; padding: 0 28px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.nav-btn {
+  font-family: var(--font-ui); font-size: 0.82rem; font-weight: 500;
+  color: rgba(255,255,255,0.55); background: none; border: none;
+  padding: 11px 18px; cursor: pointer; white-space: nowrap;
+  border-bottom: 2px solid transparent; transition: all 0.2s;
+  display: flex; align-items: center; gap: 6px;
+}
+.nav-btn:hover { color: rgba(255,255,255,0.85); background: rgba(255,255,255,0.04); }
+.nav-btn.active { color: #fff; border-bottom-color: #6ee7a0; font-weight: 600; }
+.nav-btn .nav-icon { font-size: 1rem; }
+
+@media(max-width:768px) {
+  .header-stats { display: none; }
+  .header-inner { padding: 10px 16px; }
+  .nav-inner { padding: 0 12px; }
+  .nav-btn { padding: 10px 12px; font-size: 0.78rem; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   LAYOUT
+   ═══════════════════════════════════════════════════════ */
+.container { max-width: 1320px; margin: 0 auto; padding: 28px; }
+.page { display: none; animation: fadeIn 0.25s ease; }
+.page.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+.section-header {
+  margin-bottom: 24px; padding-bottom: 14px;
+  border-bottom: 2px solid var(--c-border);
+}
+.section-header h2 {
+  font-family: var(--font-ui); font-size: 1.45rem; font-weight: 700;
+  color: var(--c-text); letter-spacing: -0.3px;
+}
+.section-header p {
+  font-family: var(--font-ui); font-size: 0.9rem; color: var(--c-text2); margin-top: 4px;
+}
+
+@media(max-width:600px) {
+  .container { padding: 14px 10px; }
+  .section-header h2 { font-size: 1.15rem; }
+  .section-header p { font-size: 0.82rem; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   CARDS
+   ═══════════════════════════════════════════════════════ */
+.card {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); padding: 24px;
+  box-shadow: var(--shadow); transition: all 0.2s ease;
+}
+.card:hover { box-shadow: var(--shadow-md); }
+.card-sm { padding: 16px; border-radius: var(--radius); }
+.card-flat { box-shadow: none; }
+.card-clickable { cursor: pointer; }
+.card-clickable:hover { border-color: var(--c-primary); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+
+/* ═══ GRID ═══ */
+.grid { display: grid; gap: 20px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-auto { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.grid-auto-sm { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+@media(max-width:1024px) { .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media(max-width:768px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+/* ═══════════════════════════════════════════════════════
+   UI COMPONENTS
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Badge ── */
+.badge {
+  display: inline-flex; align-items: center;
+  font-family: var(--font-ui); font-size: 0.72rem; font-weight: 600;
+  padding: 3px 10px; border-radius: 100px; letter-spacing: 0.3px;
+}
+.badge-primary { background: var(--c-primary-light); color: var(--c-primary); }
+.badge-accent  { background: var(--c-accent-light); color: var(--c-accent); }
+.badge-success { background: #dcfce7; color: #15803d; }
+.badge-warning { background: #fef3c7; color: #92400e; }
+.badge-info    { background: #dbeafe; color: #1e40af; }
+.badge-muted   { background: var(--c-surface2); color: var(--c-text2); }
+
+/* ── Pill ── */
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-ui); font-size: 0.82rem; font-weight: 500;
+  padding: 8px 16px; border-radius: 100px; border: 1px solid var(--c-border);
+  background: var(--c-surface); cursor: pointer; transition: all 0.2s;
+}
+.pill:hover { border-color: var(--c-primary); background: var(--c-primary-light); color: var(--c-primary); }
+.pill-count {
+  background: var(--c-surface2); font-size: 0.72rem; font-weight: 600;
+  padding: 2px 8px; border-radius: 100px; color: var(--c-text2);
+}
+
+/* ── Button ── */
+.btn {
+  font-family: var(--font-ui); font-weight: 600; font-size: 0.88rem;
+  padding: 10px 22px; border: none; border-radius: var(--radius);
+  cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-primary { background: var(--c-primary); color: #fff; }
+.btn-primary:hover { background: var(--c-primary2); }
+.btn-outline { background: transparent; border: 1.5px solid var(--c-primary); color: var(--c-primary); }
+.btn-outline:hover { background: var(--c-primary); color: #fff; }
+.btn-ghost { background: transparent; color: var(--c-text2); }
+.btn-ghost:hover { background: var(--c-surface2); color: var(--c-text); }
+.btn-sm { padding: 6px 14px; font-size: 0.78rem; }
+.btn-lg { padding: 14px 32px; font-size: 1rem; }
+
+/* ── Input ── */
+.input-group { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; }
+.input-field {
+  flex: 1; min-width: 0; font-family: var(--font-ui); font-size: 0.95rem;
+  padding: 12px 18px; border: 2px solid var(--c-border);
+  border-radius: var(--radius); background: var(--c-surface);
+  outline: none; transition: border 0.2s;
+}
+.input-field:focus { border-color: var(--c-primary); }
+.input-field::placeholder { color: var(--c-text3); }
+
+@media(max-width:600px) {
+  .input-group { flex-direction: column; }
+  .input-field { font-size: 0.88rem; padding: 10px 14px; }
+  .btn-lg { padding: 12px 20px; font-size: 0.9rem; width: 100%; justify-content: center; }
+}
+
+/* ── Meta row ── */
+.meta {
+  font-family: var(--font-ui); font-size: 0.78rem; color: var(--c-text3);
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+}
+.meta-sep::before { content: '\00b7'; margin: 0 2px; }
+
+/* ── Spinner ── */
+.spinner {
+  display: inline-block; width: 18px; height: 18px;
+  border: 2px solid var(--c-border); border-top-color: var(--c-primary);
+  border-radius: 50%; animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-block { text-align: center; padding: 40px 20px; color: var(--c-text2); font-family: var(--font-ui); font-size: 0.9rem; }
+.loading-block .spinner { margin-right: 10px; vertical-align: middle; }
+
+/* ── Tabs ── */
+.tabs { display: flex; gap: 0; border-bottom: 2px solid var(--c-border); margin-bottom: 20px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tab-btn {
+  font-family: var(--font-ui); font-size: 0.88rem; font-weight: 500;
+  padding: 10px 20px; border: none; background: none;
+  color: var(--c-text2); cursor: pointer; white-space: nowrap;
+  border-bottom: 2px solid transparent; margin-bottom: -2px; transition: all 0.2s;
+}
+.tab-btn:hover { color: var(--c-text); }
+.tab-btn.active { color: var(--c-primary); border-bottom-color: var(--c-primary); font-weight: 600; }
+@media(max-width:600px) {
+  .tab-btn { padding: 8px 14px; font-size: 0.8rem; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   HOME PAGE
+   ═══════════════════════════════════════════════════════ */
+.hero { text-align: center; padding: 48px 20px 40px; }
+.hero-title { font-size: 2.2rem; line-height: 1.3; margin-bottom: 12px; letter-spacing: -0.5px; }
+.hero-sub {
+  font-family: var(--font-ui); font-size: 1rem; color: var(--c-text2);
+  max-width: 640px; margin: 0 auto 28px; line-height: 1.6;
+}
+.stat-row { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; margin: 0 0 36px; }
+.stat-item { text-align: center; min-width: 100px; }
+.stat-num {
+  font-family: var(--font-ui); font-size: 2.2rem; font-weight: 700;
+  color: var(--c-primary); letter-spacing: -1px; line-height: 1.2;
+}
+.stat-label {
+  font-family: var(--font-ui); font-size: 0.72rem; font-weight: 600;
+  color: var(--c-text3); text-transform: uppercase; letter-spacing: 1.2px;
+}
+
+.action-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 36px; }
+.action-card {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); padding: 24px 20px;
+  cursor: pointer; transition: all 0.2s; text-align: center;
+}
+.action-card:hover { border-color: var(--c-primary); transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.action-icon { font-size: 2rem; margin-bottom: 10px; }
+.action-title { font-family: var(--font-ui); font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; }
+.action-desc { font-family: var(--font-ui); font-size: 0.8rem; color: var(--c-text2); line-height: 1.5; }
+@media(max-width:768px) { .action-grid { grid-template-columns: repeat(2, 1fr); } }
+@media(max-width:480px) {
+  .hero { padding: 28px 12px 24px; }
+  .hero-title { font-size: 1.5rem; }
+  .hero-sub { font-size: 0.88rem; margin-bottom: 20px; }
+  .stat-row { gap: 16px; }
+  .stat-num { font-size: 1.5rem; }
+  .stat-item { min-width: 70px; }
+  .action-grid { grid-template-columns: 1fr; gap: 10px; }
+  .action-card { padding: 16px; display: flex; align-items: center; gap: 14px; text-align: left; }
+  .action-icon { font-size: 1.6rem; margin-bottom: 0; flex-shrink: 0; }
+  .action-desc { display: none; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   VOLUME CARDS
+   ═══════════════════════════════════════════════════════ */
+.vol-card {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); padding: 24px; cursor: pointer;
+  box-shadow: var(--shadow-sm); transition: all 0.2s;
+  display: flex; gap: 18px; align-items: flex-start;
+}
+.vol-card:hover { border-color: var(--c-primary); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.vol-badge-lg {
+  width: 56px; height: 64px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--c-primary) 0%, var(--c-primary2) 100%);
+  border-radius: var(--radius); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; color: #fff;
+}
+.vol-badge-lg .vbl-label { font-family: var(--font-ui); font-size: 0.55rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.75; }
+.vol-badge-lg .vbl-num { font-family: var(--font-ui); font-size: 1.4rem; font-weight: 700; line-height: 1; }
+.vol-info { flex: 1; min-width: 0; }
+.vol-info h3 { font-family: var(--font-ui); font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+.vol-meta-row {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  font-family: var(--font-ui); font-size: 0.78rem; color: var(--c-text3);
+}
+.vol-meta-row span { display: flex; align-items: center; gap: 4px; }
+
+/* ═══════════════════════════════════════════════════════
+   READER
+   ═══════════════════════════════════════════════════════ */
+.reader-layout {
+  display: grid; grid-template-columns: 320px 1fr; gap: 24px; min-height: 60vh;
+}
+@media(max-width:900px) {
+  .reader-layout { grid-template-columns: 1fr; }
+  .chapter-list { max-height: 30vh; }
+}
+@media(max-width:600px) {
+  .reader-layout { gap: 12px; }
+}
+
+.reader-sidebar {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); overflow: hidden;
+}
+.reader-sidebar-header {
+  padding: 18px 20px; border-bottom: 1px solid var(--c-border);
+  background: var(--c-surface2);
+}
+.reader-sidebar-header h3 {
+  font-family: var(--font-ui); font-size: 0.95rem; font-weight: 600; margin-bottom: 2px;
+}
+.reader-sidebar-header .meta { margin-top: 4px; }
+.chapter-list { max-height: 65vh; overflow-y: auto; }
+.chapter-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 12px 20px; border-bottom: 1px solid var(--c-border);
+  cursor: pointer; transition: all 0.15s;
+  font-family: var(--font-ui); font-size: 0.85rem;
+}
+.chapter-item:hover { background: var(--c-surface2); }
+.chapter-item.active { background: var(--c-primary-light); border-left: 3px solid var(--c-primary); }
+.ch-num {
+  font-weight: 700; font-size: 0.72rem; color: var(--c-text3);
+  min-width: 22px; text-align: right; padding-top: 2px;
+}
+.ch-body { flex: 1; min-width: 0; }
+.ch-title {
+  font-weight: 500; line-height: 1.4; color: var(--c-text);
+  overflow: hidden; text-overflow: ellipsis;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+}
+.ch-meta { font-size: 0.72rem; color: var(--c-text3); margin-top: 2px; }
+
+.reader-main {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); overflow: hidden;
+}
+.reader-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 24px; border-bottom: 1px solid var(--c-border);
+  background: var(--c-surface2); flex-wrap: wrap; gap: 10px;
+}
+.reader-toolbar-title {
+  font-family: var(--font-ui); font-weight: 600; font-size: 0.88rem; color: var(--c-text);
+  min-width: 0; overflow: hidden; text-overflow: ellipsis;
+}
+.reader-toolbar-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.reader-toolbar select {
+  font-family: var(--font-ui); font-size: 0.82rem;
+  padding: 6px 12px; border: 1px solid var(--c-border);
+  border-radius: var(--radius-sm); background: var(--c-surface);
+  max-width: 160px;
+}
+.reader-body { padding: 36px 48px; max-height: 72vh; overflow-y: auto; }
+@media(max-width:768px) { .reader-body { padding: 20px 16px; } }
+@media(max-width:600px) {
+  .reader-toolbar { padding: 10px 12px; gap: 6px; }
+  .reader-toolbar-title { font-size: 0.78rem; }
+  .reader-toolbar-actions { gap: 6px; }
+  .reader-toolbar select { max-width: 120px; font-size: 0.75rem; padding: 4px 8px; }
+  .reader-body { padding: 14px 10px; max-height: 60vh; }
+}
+
+/* ── Audio Player Bar ── */
+#audioPlayerBar {
+  background: linear-gradient(135deg, var(--c-primary-light) 0%, #e8f0fe 100%);
+  border-bottom: 1px solid var(--c-border);
+  padding: 10px 24px;
+}
+.audio-player-inner {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+}
+.audio-player-info {
+  display: flex; align-items: center; gap: 8px; font-size: 0.82rem;
+  font-family: var(--font-ui); color: var(--c-text); white-space: nowrap;
+}
+.audio-player-icon { font-size: 1.1rem; }
+.audio-lang-select {
+  font-size: 0.8rem; padding: 4px 8px; border: 1px solid var(--c-border);
+  border-radius: var(--radius-sm); background: var(--c-surface); font-family: var(--font-ui);
+}
+.audio-element { flex: 1; height: 36px; min-width: 200px; border-radius: 20px; }
+.audio-element::-webkit-media-controls-panel { background: rgba(255,255,255,0.85); }
+#audioBtn.audio-active { background: var(--c-primary); color: #fff; border-radius: var(--radius-sm); }
+@media(max-width:600px) {
+  #audioPlayerBar { padding: 8px 10px; }
+  .audio-player-inner { gap: 8px; }
+  .audio-element { width: 100%; min-width: unset; flex-basis: 100%; order: 10; }
+  .audio-player-info { font-size: 0.75rem; }
+}
+
+/* ── Reader Typography ── */
+.reader-content { max-width: 720px; margin: 0 auto; }
+.reader-content h1 {
+  font-size: 1.6rem; line-height: 1.35; margin: 0 0 20px;
+  padding-bottom: 14px; border-bottom: 2px solid var(--c-border);
+}
+.reader-content h2 {
+  font-size: 1.35rem; line-height: 1.35; margin: 32px 0 14px;
+  color: var(--c-primary);
+}
+.reader-content h3 {
+  font-size: 1.15rem; line-height: 1.4; margin: 24px 0 10px;
+  color: var(--c-text);
+}
+.reader-content p {
+  margin-bottom: 16px; text-align: justify; hyphens: auto;
+  font-size: 1.02rem;
+}
+.reader-content blockquote {
+  margin: 20px 0; padding: 16px 24px;
+  border-left: 4px solid var(--c-primary);
+  background: var(--c-surface2); border-radius: 0 var(--radius) var(--radius) 0;
+  font-style: italic;
+}
+.reader-content ul, .reader-content ol { margin: 12px 0 16px 24px; }
+.reader-content li { margin-bottom: 6px; }
+.reader-content .page-marker {
+  display: inline-block; font-family: var(--font-ui);
+  font-size: 0.7rem; color: var(--c-text3); background: var(--c-surface2);
+  padding: 2px 8px; border-radius: 4px; margin: 8px 0;
+}
+.reader-empty {
+  text-align: center; padding: 60px 20px; color: var(--c-text3);
+  font-family: var(--font-ui);
+}
+.reader-empty-icon { font-size: 3rem; margin-bottom: 12px; opacity: 0.5; }
+.reader-empty p { font-size: 0.95rem; }
+
+/* ── Restructuring Banner ── */
+.restructure-banner {
+  background: linear-gradient(90deg, var(--c-primary-light), #e8f5e9);
+  border: 1px solid var(--c-primary); border-radius: var(--radius);
+  padding: 14px 20px; margin-bottom: 20px;
+  display: flex; align-items: center; gap: 14px;
+  font-family: var(--font-ui); font-size: 0.9rem;
+}
+.restructure-banner.done { background: #e8f5e9; border-color: #4caf50; }
+.restructure-banner .rb-icon { font-size: 1.3rem; flex-shrink: 0; }
+.restructure-banner .rb-text { flex: 1; }
+.restructure-banner .rb-text strong { color: var(--c-primary); }
+.restructure-banner .rb-progress {
+  height: 6px; background: var(--c-border); border-radius: 3px;
+  overflow: hidden; margin-top: 6px;
+}
+.restructure-banner .rb-progress-bar {
+  height: 100%; background: var(--c-primary); border-radius: 3px;
+  transition: width 0.5s;
+}
+.badge-restructured {
+  display: inline-block; font-size: 0.65rem; font-family: var(--font-ui);
+  background: #4caf50; color: white; padding: 2px 7px;
+  border-radius: 10px; vertical-align: middle; margin-left: 6px;
+  font-weight: 600; letter-spacing: 0.02em;
+}
+.badge-original {
+  display: inline-block; font-size: 0.65rem; font-family: var(--font-ui);
+  background: var(--c-text3); color: white; padding: 2px 7px;
+  border-radius: 10px; vertical-align: middle; margin-left: 6px;
+  font-weight: 600;
+}
+
+/* ── Translation / Tunnel Banners ── */
+.translation-banner {
+  background: linear-gradient(90deg, #e8f0fe, #e3f2fd);
+  border: 1px solid var(--c-info); border-radius: var(--radius);
+  padding: 14px 20px; margin-bottom: 16px;
+  display: flex; align-items: flex-start; gap: 14px;
+  font-family: var(--font-ui); font-size: 0.88rem;
+}
+.translation-banner .rb-icon { font-size: 1.3rem; flex-shrink: 0; }
+.translation-banner .rb-text { flex: 1; }
+.translation-banner .rb-text strong { color: var(--c-info); }
+.translation-banner .rb-actions { flex-shrink: 0; display: flex; gap: 8px; align-items: center; }
+
+.tunnel-banner {
+  background: linear-gradient(90deg, #f3e8ff, #ede9fe);
+  border: 1px solid #7c3aed; border-radius: var(--radius);
+  padding: 14px 20px; margin-bottom: 16px;
+  display: flex; align-items: center; gap: 14px;
+  font-family: var(--font-ui); font-size: 0.88rem;
+}
+.tunnel-banner .rb-icon { font-size: 1.3rem; flex-shrink: 0; }
+.tunnel-banner .rb-text { flex: 1; }
+.tunnel-banner .rb-text strong { color: #7c3aed; }
+.tunnel-banner .rb-text a { color: #7c3aed; font-weight: 600; word-break: break-all; }
+
+.trans-lang-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.trans-lang-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 0.72rem; font-weight: 600; padding: 3px 10px;
+  border-radius: 100px; background: #dbeafe; color: #1e40af;
+}
+.trans-lang-chip.done { background: #dcfce7; color: #15803d; }
+.trans-lang-chip.stopped { background: #fef3c7; color: #92400e; }
+
+/* ═══════════════════════════════════════════════════════
+   SEARCH RESULTS
+   ═══════════════════════════════════════════════════════ */
+.search-meta {
+  font-family: var(--font-ui); font-size: 0.88rem; color: var(--c-text2);
+  margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--c-border);
+}
+.result-item {
+  padding: 18px 22px; margin-bottom: 12px;
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-left: 4px solid var(--c-primary);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  transition: all 0.2s;
+}
+.result-item:hover { border-left-color: var(--c-primary2); box-shadow: var(--shadow-md); }
+.result-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.result-snippet { font-size: 0.95rem; line-height: 1.8; color: var(--c-text2); }
+.result-snippet mark {
+  background: var(--c-accent-light); color: var(--c-accent);
+  padding: 1px 4px; border-radius: 3px; font-weight: 600;
+}
+
+/* ═══════════════════════════════════════════════════════
+   Q&A CHAT
+   ═══════════════════════════════════════════════════════ */
+.qa-layout { max-width: 860px; margin: 0 auto; }
+.qa-messages {
+  min-height: 250px; max-height: 550px; overflow-y: auto;
+  padding: 20px; margin-bottom: 0;
+}
+.qa-msg {
+  max-width: 82%; padding: 16px 20px; margin-bottom: 14px;
+  border-radius: var(--radius-lg); font-size: 0.95rem; line-height: 1.7;
+}
+@media(max-width:600px) {
+  .qa-messages { min-height: 200px; max-height: 400px; padding: 12px; }
+  .qa-msg { max-width: 92%; padding: 12px 14px; font-size: 0.88rem; }
+}
+.qa-msg.user {
+  margin-left: auto; background: var(--c-primary); color: #fff;
+  border-bottom-right-radius: 4px; font-family: var(--font-ui);
+}
+.qa-msg.ai {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-bottom-left-radius: 4px;
+}
+.qa-msg.ai .ai-label {
+  font-family: var(--font-ui); font-size: 0.72rem; font-weight: 600;
+  color: var(--c-primary); text-transform: uppercase; letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+.qa-msg .formatted-answer p { margin-bottom: 10px; }
+.qa-msg .formatted-answer ul, .qa-msg .formatted-answer ol { margin: 8px 0 12px 20px; }
+.qa-msg .formatted-answer li { margin-bottom: 4px; }
+.qa-msg .formatted-answer strong { color: var(--c-text); }
+.qa-sources {
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--c-border);
+}
+.qa-sources-label {
+  font-family: var(--font-ui); font-size: 0.75rem; font-weight: 600;
+  color: var(--c-text3); text-transform: uppercase; letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+.qa-source-item {
+  display: flex; gap: 8px; padding: 6px 0;
+  font-family: var(--font-ui); font-size: 0.82rem; color: var(--c-text2);
+}
+.qa-source-item .badge { flex-shrink: 0; margin-top: 2px; }
+
+/* ═══════════════════════════════════════════════════════
+   TOPICS
+   ═══════════════════════════════════════════════════════ */
+.topics-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+
+/* ═══════════════════════════════════════════════════════
+   TRANSLATIONS
+   ═══════════════════════════════════════════════════════ */
+.lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+.lang-card {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius); padding: 14px 16px;
+  cursor: pointer; transition: all 0.2s; text-align: center;
+}
+.lang-card:hover { border-color: var(--c-primary); background: var(--c-primary-light); }
+.lang-native { font-size: 1.15rem; margin-bottom: 2px; }
+.lang-name { font-family: var(--font-ui); font-size: 0.75rem; color: var(--c-text2); }
+.trans-job {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius); padding: 18px 22px; margin-bottom: 12px;
+}
+.trans-job-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px; flex-wrap: wrap; gap: 8px;
+}
+.trans-job-title { font-family: var(--font-ui); font-weight: 600; font-size: 1rem; }
+.trans-progress {
+  width: 100%; height: 6px; background: var(--c-surface2);
+  border-radius: 3px; overflow: hidden; margin-top: 8px;
+}
+.trans-progress-bar {
+  height: 100%; background: var(--c-primary2); border-radius: 3px;
+  transition: width 0.5s ease;
+}
+.trans-detail {
+  font-family: var(--font-ui); font-size: 0.82rem; color: var(--c-text2); margin-top: 6px;
+}
+.trans-preview { margin-top: 24px; }
+.trans-preview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.trans-preview-label {
+  font-family: var(--font-ui); font-size: 0.78rem; font-weight: 600;
+  color: var(--c-text3); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;
+}
+.trans-preview-text { max-height: 400px; overflow-y: auto; line-height: 1.8; }
+
+@media(max-width:768px) {
+  .lang-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+  .trans-preview-grid { grid-template-columns: 1fr; }
+  .trans-job { padding: 14px; }
+}
+@media(max-width:480px) {
+  .lang-grid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .lang-card { padding: 10px; }
+  .lang-native { font-size: 1rem; }
+  .lang-name { font-size: 0.68rem; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   PRESENTATIONS
+   ═══════════════════════════════════════════════════════ */
+.pres-layout { max-width: 880px; margin: 0 auto; }
+.slide-card {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); margin-bottom: 16px; overflow: hidden;
+}
+.slide-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; background: var(--c-surface2);
+  border-bottom: 1px solid var(--c-border);
+}
+.slide-num {
+  display: flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--c-primary); color: #fff;
+  font-family: var(--font-ui); font-weight: 700; font-size: 0.85rem;
+  flex-shrink: 0;
+}
+.slide-title { font-family: var(--font-ui); font-weight: 600; font-size: 1rem; }
+.slide-body { padding: 20px 24px; }
+.slide-body p { margin-bottom: 12px; color: var(--c-text2); }
+.slide-body ul { margin: 8px 0 0 20px; }
+.slide-body li {
+  padding: 6px 0; font-size: 0.95rem; color: var(--c-text);
+  border-bottom: 1px solid var(--c-border);
+}
+.slide-body li:last-child { border-bottom: none; }
+
+/* ═══════════════════════════════════════════════════════
+   SCROLLBAR & EMPTY STATE
+   ═══════════════════════════════════════════════════════ */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--c-border2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--c-text3); }
+
+.empty-state { text-align: center; padding: 48px 20px; }
+.empty-state-icon { font-size: 3.5rem; opacity: 0.4; margin-bottom: 14px; }
+.empty-state h3 { font-family: var(--font-ui); font-size: 1.1rem; color: var(--c-text2); margin-bottom: 6px; }
+.empty-state p { font-family: var(--font-ui); font-size: 0.88rem; color: var(--c-text3); }
+
+/* ═══════════════════════════════════════════════════════
+   SAVED CONTENT
+   ═══════════════════════════════════════════════════════ */
+.saved-overview { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 28px; }
+.saved-stat-card {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); padding: 20px;
+  text-align: center; cursor: pointer; transition: all 0.2s;
+}
+.saved-stat-card:hover { border-color: var(--c-primary); box-shadow: var(--shadow-md); }
+.saved-stat-icon { font-size: 2rem; margin-bottom: 8px; }
+.saved-stat-num { font-family: var(--font-ui); font-size: 1.8rem; font-weight: 700; color: var(--c-primary); }
+.saved-stat-label { font-family: var(--font-ui); font-size: 0.78rem; color: var(--c-text2); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.summary-section {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg); padding: 24px; margin-bottom: 20px;
+}
+.summary-section h3 { font-family: var(--font-ui); font-size: 1.1rem; font-weight: 600; margin-bottom: 12px; color: var(--c-primary); }
+.summary-themes { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.summary-theme { 
+  background: var(--c-primary-light); color: var(--c-primary);
+  padding: 4px 12px; border-radius: 100px; font-family: var(--font-ui); 
+  font-size: 0.78rem; font-weight: 500;
+}
+.index-tree { list-style: none; padding: 0; }
+.index-category { margin-bottom: 16px; }
+.index-category-name {
+  font-family: var(--font-ui); font-weight: 600; font-size: 0.95rem;
+  color: var(--c-primary); padding: 8px 0; border-bottom: 1px solid var(--c-border);
+}
+.index-entry {
+  padding: 8px 0 8px 20px; border-bottom: 1px solid var(--c-surface2);
+  font-family: var(--font-ui); font-size: 0.88rem;
+}
+.index-entry-ch { color: var(--c-text3); font-size: 0.75rem; }
+
+.saved-pres-list { display: grid; gap: 12px; }
+.saved-pres-item {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  transition: all 0.2s;
+}
+.saved-pres-item:hover { border-color: var(--c-primary); }
+.saved-pres-info { flex: 1; min-width: 0; }
+.saved-pres-title { font-family: var(--font-ui); font-weight: 600; font-size: 0.95rem; }
+.saved-pres-meta { font-family: var(--font-ui); font-size: 0.75rem; color: var(--c-text3); margin-top: 2px; }
+.saved-pres-actions { display: flex; gap: 8px; flex-shrink: 0; }
+
+.saved-qa-list { display: grid; gap: 12px; }
+.saved-qa-item {
+  background: var(--c-surface); border: 1px solid var(--c-border);
+  border-radius: var(--radius); padding: 16px 20px;
+}
+.saved-qa-q {
+  font-family: var(--font-ui); font-weight: 600; font-size: 0.95rem;
+  color: var(--c-primary); margin-bottom: 8px;
+}
+.saved-qa-a {
+  font-size: 0.9rem; color: var(--c-text2); line-height: 1.7;
+  max-height: 100px; overflow: hidden; position: relative;
+}
+.saved-qa-a.expanded { max-height: none; }
+
+@media(max-width:600px) {
+  .saved-overview { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .saved-stat-card { padding: 14px; }
+  .saved-stat-num { font-size: 1.4rem; }
+  .summary-section { padding: 16px; }
+  .saved-pres-item { flex-direction: column; align-items: flex-start; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   MOBILE BOTTOM NAV
+   ═══════════════════════════════════════════════════════ */
+.mobile-nav {
+  display: none; position: fixed; bottom: 0; left: 0; right: 0;
+  background: var(--c-surface); border-top: 1px solid var(--c-border);
+  z-index: 300; box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+  padding: 4px 0; padding-bottom: env(safe-area-inset-bottom, 4px);
+}
+.mobile-nav-inner {
+  display: flex; justify-content: space-around; align-items: center;
+  max-width: 500px; margin: 0 auto;
+}
+.mobile-nav-btn {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 6px 8px; border: none; background: none; cursor: pointer;
+  color: var(--c-text3); font-family: var(--font-ui); font-size: 0.6rem;
+  font-weight: 500; transition: color 0.2s; min-width: 50px;
+}
+.mobile-nav-btn .mnav-icon { font-size: 1.15rem; }
+.mobile-nav-btn.active { color: var(--c-primary); }
+.mobile-nav-btn:hover { color: var(--c-primary2); }
+
+@media(max-width:768px) {
+  .mobile-nav { display: block; }
+  .nav { display: none; }
+  body { padding-bottom: 70px; }
+}
+
+/* ═══════════════════════════════════════════════════════
+   MOBILE APP-LIKE EXPERIENCE
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Mobile Back Button (visible when reader is open) ── */
+.mobile-back-bar {
+  display: none; align-items: center; gap: 10px;
+  padding: 10px 0; margin-bottom: 8px;
+}
+.mobile-back-bar button {
+  font-family: var(--font-ui); font-size: 0.85rem; font-weight: 600;
+  color: var(--c-primary); background: none; border: none; cursor: pointer;
+  display: flex; align-items: center; gap: 6px; padding: 6px 0;
+}
+.mobile-back-bar .mobile-vol-label {
+  font-family: var(--font-ui); font-size: 0.92rem; font-weight: 700;
+  color: var(--c-text); margin-left: auto;
+}
+
+/* ── Collapsible Chapter Toggle ── */
+.chapter-toggle-bar {
+  display: none; /* shown on mobile only */
+  align-items: center; justify-content: space-between;
+  padding: 10px 16px; background: var(--c-surface2);
+  border: 1px solid var(--c-border); border-radius: var(--radius);
+  cursor: pointer; margin-bottom: 8px;
+  font-family: var(--font-ui); font-size: 0.85rem; font-weight: 600;
+  color: var(--c-text);
+}
+.chapter-toggle-bar .ct-arrow { transition: transform 0.2s; }
+.chapter-toggle-bar.expanded .ct-arrow { transform: rotate(180deg); }
+
+/* ── Mobile Chapter Navigation Bar ── */
+.ch-nav-bar {
+  display: none; /* visible on mobile only */
+  align-items: stretch; border-top: 1px solid var(--c-border);
+  background: var(--c-surface2); font-family: var(--font-ui);
+}
+.ch-nav-btn {
+  flex: 1; display: flex; align-items: center; gap: 6px;
+  padding: 12px 14px; border: none; background: none; cursor: pointer;
+  font-family: var(--font-ui); font-size: 0.82rem; font-weight: 600;
+  color: var(--c-primary); transition: background 0.15s;
+}
+.ch-nav-btn:active { background: var(--c-primary-light); }
+.ch-nav-btn:disabled { opacity: 0.3; pointer-events: none; }
+.ch-nav-prev { justify-content: flex-start; }
+.ch-nav-next { justify-content: flex-end; }
+.ch-nav-arrow { font-size: 1.1rem; }
+.ch-nav-label {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  max-width: 100px; font-size: 0.75rem; color: var(--c-text2); font-weight: 500;
+}
+.ch-nav-indicator {
+  flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 0.72rem; font-weight: 700; color: var(--c-text3);
+  min-width: 50px; padding: 0 4px;
+}
+
+/* Swipe hint animation */
+@keyframes swipeHint {
+  0%, 100% { transform: translateX(0); opacity: 0.6; }
+  50% { transform: translateX(-6px); opacity: 1; }
+}
+.ch-nav-bar .swipe-hint { animation: swipeHint 1.5s ease 0.5s 2; }
+
+@media(max-width:768px) {
+  /* ── Home: Compact hero ── */
+  .hero { padding: 18px 10px 14px; }
+  .hero-title { font-size: 1.35rem; margin-bottom: 6px; }
+  .hero-sub { font-size: 0.82rem; margin-bottom: 14px; line-height: 1.4; }
+  .stat-row { gap: 10px; margin-bottom: 16px; }
+  .stat-num { font-size: 1.25rem; }
+  .stat-item { min-width: 55px; }
+  .stat-label { font-size: 0.62rem; letter-spacing: 0.8px; }
+
+  /* ── Home: Horizontal scrollable volumes ── */
+  #homeVolumes {
+    display: flex !important; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    gap: 10px; padding-bottom: 8px; scroll-snap-type: x mandatory;
+  }
+  #homeVolumes .vol-card {
+    min-width: 200px; max-width: 220px; flex-shrink: 0;
+    padding: 12px; gap: 10px; scroll-snap-align: start;
+  }
+  #homeVolumes .vol-badge-lg { width: 36px; height: 42px; }
+  #homeVolumes .vbl-label { font-size: 0.45rem; }
+  #homeVolumes .vbl-num { font-size: 1rem; }
+  #homeVolumes .vol-info h3 { font-size: 0.82rem; }
+  #homeVolumes .vol-meta-row { font-size: 0.68rem; gap: 6px; }
+
+  /* ── Home: Compact action grid ── */
+  .action-grid { gap: 8px; margin-bottom: 16px; }
+
+  /* ── Home: Compact section headers ── */
+  .section-header { margin-bottom: 12px; padding-bottom: 8px; }
+
+  /* ── Library: Compact volume cards ── */
+  #volumeGrid { gap: 8px !important; }
+  #volumeGrid .vol-card {
+    padding: 10px 12px; gap: 10px;
+  }
+  #volumeGrid .vol-badge-lg { width: 36px; height: 42px; }
+  #volumeGrid .vbl-label { font-size: 0.45rem; }
+  #volumeGrid .vbl-num { font-size: 1rem; }
+  #volumeGrid .vol-info h3 { font-size: 0.85rem; margin-bottom: 2px; }
+  #volumeGrid .vol-meta-row { font-size: 0.7rem; gap: 6px; }
+
+  /* ── Library: Hide volume grid when reader is active ── */
+  #page-library.reader-active #volumeGrid,
+  #page-library.reader-active > .section-header { display: none !important; }
+  #page-library.reader-active .mobile-back-bar { display: flex; }
+  #page-library.reader-active #readerPanel { margin-top: 0 !important; }
+
+  /* ── Reader: Compact chapter sidebar ── */
+  .reader-sidebar-header { padding: 10px 14px; }
+  .reader-sidebar-header h3 { font-size: 0.85rem; }
+  .chapter-item { padding: 8px 12px; gap: 8px; font-size: 0.8rem; }
+  .ch-num { min-width: 18px; font-size: 0.68rem; }
+  .ch-meta { font-size: 0.68rem; }
+
+  /* ── Reader: Collapsible chapter list on mobile ── */
+  .chapter-toggle-bar { display: flex; }
+  .reader-sidebar { border: none; background: none; }
+  .reader-sidebar-header { display: none; }
+  .chapter-list {
+    max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+    border: 1px solid var(--c-border); border-radius: var(--radius);
+  }
+  .chapter-list.m-expanded { max-height: 40vh; overflow-y: auto; }
+
+  /* ── Reader: Full-height reader body ── */
+  .reader-body { max-height: none !important; padding: 14px 10px; }
+  .reader-layout { gap: 8px; min-height: auto; }
+
+  /* ── Chapter nav bar visible on mobile ── */
+  .ch-nav-bar { display: flex; }
+  .ch-nav-btn { padding: 10px 12px; }
+  .ch-nav-label { max-width: 80px; }
+
+  /* ── Reader toolbar compact ── */
+  .reader-toolbar { padding: 8px 10px; gap: 4px; }
+  .reader-toolbar-title { font-size: 0.75rem; }
+  .reader-toolbar select { max-width: 100px; font-size: 0.72rem; padding: 3px 6px; }
+
+  /* ── Topics: Compact pills ── */
+  .topics-grid { gap: 6px; margin-bottom: 16px; }
+  .pill { padding: 6px 12px; font-size: 0.75rem; }
+
+  /* ── Container tighter ── */
+  .container { padding: 10px 8px; }
+
+  /* ── Cards tighter ── */
+  .card { padding: 14px; }
+  .card-sm { padding: 10px; }
+
+  /* ── Smaller brand on mobile ── */
+  .brand-icon { font-size: 1.1rem; width: 28px; height: 28px; }
+  .brand-text h1 { font-size: 0.82rem; }
+  .brand-text span { font-size: 0.62rem; }
+
+  /* ── Translation/Tunnel banners compact ── */
+  .translation-banner, .tunnel-banner { padding: 10px 12px; gap: 10px; font-size: 0.8rem; }
+  .restructure-banner { padding: 10px 12px; gap: 10px; font-size: 0.8rem; }
+
+  /* ── Audio player ultra-compact ── */
+  #audioPlayerBar { padding: 6px 8px; }
+  .audio-player-inner { gap: 6px; }
+}
+
+/* Extra small screens */
+@media(max-width:400px) {
+  #homeVolumes .vol-card { min-width: 170px; max-width: 190px; padding: 10px; }
+  .hero-title { font-size: 1.2rem; }
+  .action-card { padding: 12px !important; gap: 10px !important; }
+  .action-icon { font-size: 1.3rem !important; }
+  .action-title { font-size: 0.85rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     HEADER
+     ═══════════════════════════════════════════════════════ -->
+<div class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">📚</div>
+      <div class="brand-text">
+        <h1>R.P. Saraf — Collected Works</h1>
+        <span>Digital Platform for Philosophical Writings</span>
+      </div>
+    </div>
+    <div class="header-stats" id="headerStats"></div>
+  </div>
+  <div class="nav">
+    <div class="nav-inner" id="mainNav">
+      <button class="nav-btn active" data-page="home"><span class="nav-icon">🏠</span> Home</button>
+      <button class="nav-btn" data-page="library"><span class="nav-icon">📖</span> Library</button>
+      <button class="nav-btn" data-page="search"><span class="nav-icon">🔍</span> Search</button>
+      <button class="nav-btn" data-page="qa"><span class="nav-icon">💬</span> Q&amp;A</button>
+      <button class="nav-btn" data-page="topics"><span class="nav-icon">🏷️</span> Topics</button>
+      <button class="nav-btn" data-page="translations"><span class="nav-icon">🌐</span> Translations</button>
+      <button class="nav-btn" data-page="presentation"><span class="nav-icon">📊</span> Presentations</button>
+      <button class="nav-btn" data-page="saved"><span class="nav-icon">💾</span> Saved</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Bottom Nav -->
+<div class="mobile-nav">
+  <div class="mobile-nav-inner">
+    <button class="mobile-nav-btn active" data-page="home"><span class="mnav-icon">🏠</span>Home</button>
+    <button class="mobile-nav-btn" data-page="library"><span class="mnav-icon">📖</span>Library</button>
+    <button class="mobile-nav-btn" data-page="search"><span class="mnav-icon">🔍</span>Search</button>
+    <button class="mobile-nav-btn" data-page="qa"><span class="mnav-icon">💬</span>Q&amp;A</button>
+    <button class="mobile-nav-btn" data-page="saved"><span class="mnav-icon">💾</span>Saved</button>
+    <button class="mobile-nav-btn" data-page="more"><span class="mnav-icon">⋯</span>More</button>
+  </div>
+</div>
+
+<!-- More menu overlay for mobile -->
+<div id="moreMenu" style="display:none;position:fixed;bottom:60px;right:10px;z-index:301;background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);padding:8px 0;min-width:180px;">
+  <button class="mobile-more-item" data-page="topics" style="display:flex;align-items:center;gap:10px;width:100%;padding:12px 20px;border:none;background:none;font-family:var(--font-ui);font-size:0.88rem;cursor:pointer;color:var(--c-text);">🏷️ Topics</button>
+  <button class="mobile-more-item" data-page="translations" style="display:flex;align-items:center;gap:10px;width:100%;padding:12px 20px;border:none;background:none;font-family:var(--font-ui);font-size:0.88rem;cursor:pointer;color:var(--c-text);">🌐 Translations</button>
+  <button class="mobile-more-item" data-page="presentation" style="display:flex;align-items:center;gap:10px;width:100%;padding:12px 20px;border:none;background:none;font-family:var(--font-ui);font-size:0.88rem;cursor:pointer;color:var(--c-text);">📊 Presentations</button>
+</div>
+
+<div class="container">
+
+<!-- ═══════════════════════════════════════════════════════
+     HOME
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <h2 class="hero-title">The Collected Works of R.P. Saraf</h2>
+    <p class="hero-sub">
+      Explore, search, and interact with the complete philosophical writings of
+      R.P. Saraf — digitized, searchable, and available in multiple Indian and world languages.
+    </p>
+    <div class="stat-row" id="homeStats"></div>
+    <div class="input-group" style="max-width:620px;margin:0 auto;">
+      <input class="input-field" type="text" id="homeSearch" placeholder="Search across all 13 volumes…"
+        onkeydown="if(event.key==='Enter'){showPage('search');Q('#searchInput').value=this.value;doSearch();}">
+      <button class="btn btn-primary btn-lg" onclick="showPage('search');Q('#searchInput').value=Q('#homeSearch').value;doSearch();">Search</button>
+    </div>
+  </div>
+
+  <div class="action-grid">
+    <div class="action-card" onclick="showPage('library')">
+      <div class="action-icon">📖</div>
+      <div class="action-title">Browse Library</div>
+      <div class="action-desc">Read all 13 volumes with chapter navigation and translation support</div>
+    </div>
+    <div class="action-card" onclick="showPage('qa')">
+      <div class="action-icon">💬</div>
+      <div class="action-title">Ask a Question</div>
+      <div class="action-desc">AI-powered answers with citations from the original texts</div>
+    </div>
+    <div class="action-card" onclick="showPage('topics')">
+      <div class="action-icon">🏷️</div>
+      <div class="action-title">Browse by Topic</div>
+      <div class="action-desc">Explore by themes — Democracy, Kashmir, Humanism, Economics</div>
+    </div>
+    <div class="action-card" onclick="showPage('presentation')">
+      <div class="action-icon">📊</div>
+      <div class="action-title">Generate Talk</div>
+      <div class="action-desc">Create slide decks on any topic with AI assistance</div>
+    </div>
+  </div>
+
+  <div id="restructureBanner" style="display:none;"></div>
+  <div id="translationBanner" style="display:none;"></div>
+  <div id="tunnelBanner" style="display:none;"></div>
+
+  <div class="section-header"><h2>Volumes at a Glance</h2></div>
+  <div class="grid grid-auto" id="homeVolumes"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     LIBRARY
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-library" class="page">
+  <div class="section-header">
+    <h2>Library</h2>
+    <p>Browse and read all 13 volumes of R.P. Saraf's collected philosophical writings</p>
+  </div>
+
+  <div class="grid grid-auto" id="volumeGrid"></div>
+
+  <!-- Mobile back bar: shown when reader is open on mobile -->
+  <div class="mobile-back-bar" id="mobileBackBar">
+    <button onclick="closeReader()">&#x2190; All Volumes</button>
+    <span class="mobile-vol-label" id="mobileVolLabel"></span>
+  </div>
+
+  <div id="readerPanel" style="display:none;margin-top:28px;">
+    <div class="reader-layout">
+      <div class="reader-sidebar">
+        <div class="reader-sidebar-header">
+          <h3 id="readerVolTitle">Volume</h3>
+          <div class="meta" id="readerVolMeta"></div>
+        </div>
+        <!-- Mobile chapter toggle -->
+        <div class="chapter-toggle-bar" id="chapterToggle" onclick="toggleChapterList()">
+          <span>&#x1F4D1; Chapters <span id="chapterCount"></span></span>
+          <span class="ct-arrow">&#x25BC;</span>
+        </div>
+        <div class="chapter-list" id="chapterList"></div>
+      </div>
+      <div class="reader-main">
+        <div class="reader-toolbar">
+          <div class="reader-toolbar-title" id="readerChTitle">Select a chapter</div>
+          <div class="reader-toolbar-actions">
+            <select id="readerLang" onchange="loadChapterTranslation()">
+              <option value="">English (Original)</option>
+            </select>
+            <button class="btn btn-ghost btn-sm" id="audioBtn" onclick="toggleAudioPlayer()" title="Listen to this chapter">&#x1F50A;</button>
+            <button class="btn btn-ghost btn-sm" onclick="changeFontSize(1)" title="Increase font size">A+</button>
+            <button class="btn btn-ghost btn-sm" onclick="changeFontSize(-1)" title="Decrease font size">A&minus;</button>
+          </div>
+        </div>
+        <!-- Audio Player Bar -->
+        <div id="audioPlayerBar" style="display:none;">
+          <div class="audio-player-inner">
+            <div class="audio-player-info">
+              <span class="audio-player-icon">&#x1F3B5;</span>
+              <span id="audioPlayerLabel">Loading audio...</span>
+            </div>
+            <select id="audioLangSelect" class="audio-lang-select" onchange="onAudioLangChange()" title="Audio language">
+              <option value="en">English (Indian)</option>
+            </select>
+            <audio id="audioElement" class="audio-element" controls></audio>
+            <button class="btn btn-ghost btn-sm" onclick="closeAudioPlayer()" title="Close player">&times;</button>
+          </div>
+        </div>
+        <div class="reader-body" id="readerBody">
+          <div class="reader-empty">
+            <div class="reader-empty-icon">📖</div>
+            <p>Select a chapter from the sidebar to begin reading</p>
+          </div>
+        </div>
+        <!-- Mobile chapter navigation bar -->
+        <div class="ch-nav-bar" id="chNavBar">
+          <button class="ch-nav-btn ch-nav-prev" id="chNavPrev" onclick="prevChapter()">
+            <span class="ch-nav-arrow">&#x2190;</span>
+            <span class="ch-nav-label" id="chNavPrevLabel">Previous</span>
+          </button>
+          <div class="ch-nav-indicator" id="chNavIndicator">1 / 1</div>
+          <button class="ch-nav-btn ch-nav-next" id="chNavNext" onclick="nextChapter()">
+            <span class="ch-nav-label" id="chNavNextLabel">Next</span>
+            <span class="ch-nav-arrow">&#x2192;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     SEARCH
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-search" class="page">
+  <div class="section-header">
+    <h2>Search</h2>
+    <p>Full-text search across 2.3 million words from all 13 volumes</p>
+  </div>
+  <div class="input-group" style="margin-bottom:24px;">
+    <input class="input-field" type="text" id="searchInput" placeholder="Enter keywords to search…"
+      onkeydown="if(event.key==='Enter')doSearch();">
+    <select id="searchVolFilter" class="input-field" style="flex:0 0 auto;min-width:120px;max-width:180px;">
+      <option value="">All Volumes</option>
+    </select>
+    <button class="btn btn-primary" onclick="doSearch()">Search</button>
+  </div>
+  <div id="searchResults"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     Q&A
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-qa" class="page">
+  <div class="qa-layout">
+    <div class="section-header">
+      <h2>Ask R.P. Saraf's Works</h2>
+      <p>AI-powered question answering with citations from the original texts — powered by Gemini</p>
+    </div>
+    <div class="card card-flat" style="padding: 0; overflow: hidden;">
+      <div class="qa-messages" id="qaMessages">
+        <div class="qa-msg ai">
+          <div class="ai-label">AI Assistant</div>
+          <div class="formatted-answer">
+            <p>Welcome! Ask me anything about R.P. Saraf's philosophical works.</p>
+            <p>I can answer questions about his views on humanism, democracy, secularism, Kashmir, international relations, economics, and much more. All answers are grounded in the original texts with citations.</p>
+          </div>
+        </div>
+      </div>
+      <div style="padding: 16px 20px; border-top: 1px solid var(--c-border); background: var(--c-surface2);">
+        <div class="input-group">
+          <input class="input-field" type="text" id="qaInput" placeholder="Ask a question about Saraf's writings…"
+            onkeydown="if(event.key==='Enter')askQuestion();">
+          <button class="btn btn-primary" onclick="askQuestion()">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     TOPICS
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-topics" class="page">
+  <div class="section-header">
+    <h2>Topics &amp; Themes</h2>
+    <p>Explore R.P. Saraf's writings organized by subject — click any topic to search for related passages</p>
+  </div>
+  <div class="topics-grid" id="topicTags"></div>
+  <div id="topicResults"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     TRANSLATIONS
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-translations" class="page">
+  <div class="section-header">
+    <h2>Translations</h2>
+    <p>Works are being translated into Indian and world languages using AI. Click a language to start a translation job.</p>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTransTab('indian',this)">Indian Languages</button>
+    <button class="tab-btn" onclick="showTransTab('world',this)">World Languages</button>
+    <button class="tab-btn" onclick="showTransTab('status',this)">Translation Status</button>
+  </div>
+
+  <div id="transTab-indian"><div class="lang-grid" id="indianLangs"></div></div>
+  <div id="transTab-world" style="display:none;"><div class="lang-grid" id="worldLangs"></div></div>
+  <div id="transTab-status" style="display:none;"><div id="transStatus"></div></div>
+
+  <div id="transPreview" class="trans-preview" style="display:none;">
+    <div class="card">
+      <div class="trans-preview-grid">
+        <div>
+          <div class="trans-preview-label">English (Original)</div>
+          <div id="transOriginal" class="trans-preview-text"></div>
+        </div>
+        <div>
+          <div class="trans-preview-label" id="transLangLabel">Translation</div>
+          <div id="transTranslated" class="trans-preview-text"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     PRESENTATIONS
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-presentation" class="page">
+  <div class="pres-layout">
+    <div class="section-header">
+      <h2>Presentation Builder</h2>
+      <p>Generate a structured slide deck on any topic from Saraf's works using AI</p>
+    </div>
+    <div class="input-group" style="margin-bottom:28px;">
+      <input class="input-field" type="text" id="presInput" placeholder="Enter a topic, e.g., 'Humanism and Democracy in India'"
+        onkeydown="if(event.key==='Enter')generatePresentation();">
+      <input class="input-field" type="number" id="presSlides" value="8" min="4" max="20" style="flex:0 0 80px;text-align:center;" title="Number of slides">
+      <button class="btn btn-primary" onclick="generatePresentation()">Generate</button>
+    </div>
+    <div id="presResults"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     SAVED CONTENT
+     ═══════════════════════════════════════════════════════ -->
+<div id="page-saved" class="page">
+  <div class="section-header">
+    <h2>Saved Content</h2>
+    <p>Volume summaries, hierarchical indexes, saved presentations, and Q&A history — all persisted for later use</p>
+  </div>
+
+  <div class="saved-overview" id="savedOverview"></div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showSavedTab('summaries',this)">Summaries</button>
+    <button class="tab-btn" onclick="showSavedTab('indexes',this)">Indexes</button>
+    <button class="tab-btn" onclick="showSavedTab('presentations',this)">Presentations</button>
+    <button class="tab-btn" onclick="showSavedTab('qa',this)">Q&A History</button>
+  </div>
+
+  <div id="savedTab-summaries">
+    <p style="font-family:var(--font-ui);font-size:0.9rem;color:var(--c-text2);margin-bottom:16px;">
+      Select a volume to generate or view its AI-powered summary and analysis.
+    </p>
+    <div class="grid grid-auto-sm" id="savedSummaryGrid"></div>
+    <div id="savedSummaryDetail" style="margin-top:20px;"></div>
+  </div>
+
+  <div id="savedTab-indexes" style="display:none;">
+    <p style="font-family:var(--font-ui);font-size:0.9rem;color:var(--c-text2);margin-bottom:16px;">
+      Hierarchical indexes organized by theme and topic for each volume.
+    </p>
+    <div class="grid grid-auto-sm" id="savedIndexGrid"></div>
+    <div id="savedIndexDetail" style="margin-top:20px;"></div>
+  </div>
+
+  <div id="savedTab-presentations" style="display:none;">
+    <div id="savedPresList"></div>
+  </div>
+
+  <div id="savedTab-qa" style="display:none;">
+    <div id="savedQAList"></div>
+  </div>
+</div>
+
+</div><!-- /container -->
+
+
+<!-- ═══════════════════════════════════════════════════════
+     JAVASCRIPT
+     ═══════════════════════════════════════════════════════ -->
+<script>
+const API = '';
+const Q = s => document.querySelector(s);
+const QQ = s => document.querySelectorAll(s);
+let restructureInfo = null;
+
+// ══════════════════════════════════════════════════
+// NAVIGATION
+// ══════════════════════════════════════════════════
+document.querySelectorAll('.nav-btn').forEach(btn => {
+  btn.addEventListener('click', () => showPage(btn.dataset.page));
+});
+document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const page = btn.dataset.page;
+    if (page === 'more') {
+      toggleMoreMenu();
+      return;
+    }
+    closeMoreMenu();
+    showPage(page);
+  });
+});
+document.querySelectorAll('.mobile-more-item').forEach(btn => {
+  btn.addEventListener('click', () => {
+    closeMoreMenu();
+    showPage(btn.dataset.page);
+  });
+});
+
+function toggleMoreMenu() {
+  const menu = document.getElementById('moreMenu');
+  menu.style.display = menu.style.display === 'none' ? 'block' : 'none';
+}
+function closeMoreMenu() {
+  document.getElementById('moreMenu').style.display = 'none';
+}
+// Close more menu on outside click
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.mobile-nav-btn[data-page="more"]') && !e.target.closest('#moreMenu')) {
+    closeMoreMenu();
+  }
+});
+
+function showPage(name) {
+  QQ('.page').forEach(p => { p.classList.remove('active'); p.classList.remove('reader-active'); });
+  const pg = document.getElementById('page-' + name);
+  if(pg) pg.classList.add('active');
+  QQ('.nav-btn').forEach(b => b.classList.remove('active'));
+  QQ(`.nav-btn[data-page="${name}"]`).forEach(b => b.classList.add('active'));
+  QQ('.mobile-nav-btn').forEach(b => b.classList.remove('active'));
+  QQ(`.mobile-nav-btn[data-page="${name}"]`).forEach(b => b.classList.add('active'));
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  // Load saved content on first visit
+  if (name === 'saved') loadSavedOverview();
+}
+
+// ══════════════════════════════════════════════════
+// UTILITIES
+// ══════════════════════════════════════════════════
+function esc(s) { const d = document.createElement('div'); d.textContent = s||''; return d.innerHTML; }
+
+function formatNumber(n) {
+  if(n >= 1e6) return (n/1e6).toFixed(1) + 'M';
+  if(n >= 1e3) return (n/1e3).toFixed(0) + 'K';
+  return n?.toLocaleString() || '0';
+}
+
+function formatText(raw) {
+  if(!raw) return '<p class="reader-empty"><em>No content available</em></p>';
+
+  let html = raw
+    // Page markers like *Volume X, Pages Y-Z*
+    .replace(/^\*Volume \d+, Pages? [\d–\-]+\*/gm, m =>
+      `<span class="page-marker">${esc(m.replace(/\*/g,''))}</span>`)
+    // Headings
+    .replace(/^### (.+)$/gm, '<h3>$1</h3>')
+    .replace(/^## (.+)$/gm, '<h2>$1</h2>')
+    .replace(/^# (.+)$/gm, '<h1>$1</h1>')
+    // Bold / italic
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(?<!\*)\*([^*\n]+?)\*(?!\*)/g, '<em>$1</em>')
+    // Numbered items like (1), (2)...
+    .replace(/^\s*\((\d+)\)\s+/gm, '($1) ')
+    // Paragraphs
+    .replace(/\n{2,}/g, '</p><p>')
+    .replace(/\n/g, '<br>');
+
+  html = '<p>' + html + '</p>';
+  html = html.replace(/<p>\s*<\/p>/g, '');
+  html = html.replace(/<p>(<h[123]>)/g, '$1');
+  html = html.replace(/(<\/h[123]>)<\/p>/g, '$1');
+
+  return html;
+}
+
+function formatAnswer(text) {
+  if(!text) return '';
+  let html = text
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(?<!\*)\*([^*\n]+?)\*(?!\*)/g, '<em>$1</em>')
+    .replace(/^\s*[-\u2022]\s+(.+)$/gm, '<li>$1</li>')
+    .replace(/^\s*\d+\.\s+(.+)$/gm, '<li>$1</li>')
+    .replace(/\n{2,}/g, '</p><p>')
+    .replace(/\n/g, '<br>');
+
+  html = '<p>' + html + '</p>';
+  html = html.replace(/(<li>[\s\S]*?<\/li>(?:\s*<li>[\s\S]*?<\/li>)*)/g, '<ul>$1</ul>');
+  html = html.replace(/<p>\s*<\/p>/g, '');
+  html = html.replace(/<p>(<ul>)/g, '$1');
+  html = html.replace(/(<\/ul>)<\/p>/g, '$1');
+  return html;
+}
+
+// ══════════════════════════════════════════════════
+// STATS
+// ══════════════════════════════════════════════════
+async function loadStats() {
+  try {
+    const res = await fetch(API + '/api/stats');
+    const d = await res.json();
+
+    Q('#headerStats').innerHTML = `
+      <div class="hs-item"><span class="hs-num">${d.total_volumes}</span> Volumes</div>
+      <div class="hs-item"><span class="hs-num">${formatNumber(d.total_pages)}</span> Pages</div>
+      <div class="hs-item"><span class="hs-num">${formatNumber(d.total_words)}</span> Words</div>
+      <div class="hs-item">\u{1F916} <span class="hs-num">${d.ai_model}</span></div>
+    `;
+
+    Q('#homeStats').innerHTML = `
+      <div class="stat-item"><div class="stat-num">${d.total_volumes}</div><div class="stat-label">Volumes</div></div>
+      <div class="stat-item"><div class="stat-num">${formatNumber(d.total_pages)}</div><div class="stat-label">Pages</div></div>
+      <div class="stat-item"><div class="stat-num">${formatNumber(d.total_words)}</div><div class="stat-label">Words</div></div>
+      <div class="stat-item"><div class="stat-num">${formatNumber(d.total_paragraphs)}</div><div class="stat-label">Paragraphs</div></div>
+      <div class="stat-item"><div class="stat-num">${d.topics?.length || 0}</div><div class="stat-label">Topics</div></div>
+      <div class="stat-item"><div class="stat-num">${d.translations_available}</div><div class="stat-label">Translations</div></div>
+    `;
+  } catch(e) { console.error(e); }
+}
+
+// ══════════════════════════════════════════════════
+// VOLUMES
+// ══════════════════════════════════════════════════
+let volumesData = [];
+async function loadVolumes() {
+  try {
+    const res = await fetch(API + '/api/volumes');
+    const data = await res.json();
+    volumesData = (data.volumes || []).filter(v => v.total_pages > 5);
+
+    const grid = Q('#volumeGrid');
+    const home = Q('#homeVolumes');
+    const volFilter = Q('#searchVolFilter');
+    grid.innerHTML = '';
+    home.innerHTML = '';
+
+    volumesData.forEach(v => {
+      const cardHtml = `
+        <div class="vol-card" onclick="showPage('library');openVolume(${v.volume_number})">
+          <div class="vol-badge-lg">
+            <span class="vbl-label">Vol</span>
+            <span class="vbl-num">${v.volume_number}</span>
+          </div>
+          <div class="vol-info">
+            <h3>Volume ${v.volume_number}</h3>
+            <div class="vol-meta-row">
+              <span>\u{1F4C4} ${v.total_pages} pages</span>
+              <span>\u{270D}\u{FE0F} ${formatNumber(v.total_words)} words</span>
+              <span>\u{1F4D1} ${v.chapter_count} chapters</span>
+            </div>
+          </div>
+        </div>`;
+      grid.innerHTML += cardHtml;
+      home.innerHTML += cardHtml;
+      volFilter.innerHTML += `<option value="${v.volume_number}">Volume ${v.volume_number}</option>`;
+    });
+  } catch(e) { console.error(e); }
+}
+
+// ══════════════════════════════════════════════════
+// READER
+// ══════════════════════════════════════════════════
+let currentVol = null, currentCh = null, currentFontSize = 1.02;
+const isMobile = () => window.innerWidth <= 768;
+
+function changeFontSize(delta) {
+  currentFontSize = Math.max(0.8, Math.min(1.4, currentFontSize + delta * 0.06));
+  const body = Q('#readerBody');
+  if(body) body.style.fontSize = currentFontSize + 'rem';
+}
+
+// ── Mobile: Close reader and go back to volume list ──
+function closeReader() {
+  Q('#page-library').classList.remove('reader-active');
+  Q('#readerPanel').style.display = 'none';
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+// ── Mobile: Toggle chapter list visibility ──
+function toggleChapterList() {
+  const toggle = Q('#chapterToggle');
+  const list = Q('#chapterList');
+  toggle.classList.toggle('expanded');
+  list.classList.toggle('m-expanded');
+}
+
+async function openVolume(volNum) {
+  currentVol = volNum;
+  Q('#readerPanel').style.display = 'block';
+  Q('#readerVolTitle').textContent = `Volume ${volNum}`;
+
+  try {
+    const res = await fetch(API + `/api/volumes/${volNum}`);
+    const data = await res.json();
+
+    Q('#readerVolMeta').innerHTML = `
+      <span>${data.total_pages} pages</span>
+      <span class="meta-sep"></span>
+      <span>${data.total_words?.toLocaleString()} words</span>
+      <span class="meta-sep"></span>
+      <span>${data.chapters?.length || 0} ${data.restructured ? 'articles' : 'chapters'}</span>
+      ${data.restructured ? '<span class="badge-restructured">RESTRUCTURED</span>' : '<span class="badge-original">ORIGINAL</span>'}
+    `;
+
+    const list = Q('#chapterList');
+    list.innerHTML = '';
+    (data.chapters || []).forEach(ch => {
+      const title = ch.title.length > 80 ? ch.title.substring(0,77)+'\u2026' : ch.title;
+      list.innerHTML += `
+        <div class="chapter-item" data-ch="${ch.chapter_number}" onclick="loadChapter(${volNum},${ch.chapter_number},this)">
+          <div class="ch-num">${ch.chapter_number}</div>
+          <div class="ch-body">
+            <div class="ch-title">${esc(title)}</div>
+            <div class="ch-meta">${formatNumber(ch.word_count)} words</div>
+          </div>
+        </div>`;
+    });
+
+    populateReaderLangs();
+
+    // Update mobile chapter count
+    const countEl = Q('#chapterCount');
+    if(countEl) countEl.textContent = `(${data.chapters?.length || 0})`;
+
+    if(data.chapters?.length > 0) {
+      loadChapter(volNum, data.chapters[0].chapter_number, list.querySelector('.chapter-item'));
+    } else {
+      Q('#readerBody').innerHTML = '<div class="reader-empty"><div class="reader-empty-icon">\u{1F4ED}</div><p>No chapters found in this volume</p></div>';
+    }
+  } catch(e) {
+    Q('#readerBody').innerHTML = '<div class="reader-empty"><p>Error loading volume</p></div>';
+  }
+
+  // Mobile: hide volume grid, show back bar, scroll to top
+  if (isMobile()) {
+    Q('#page-library').classList.add('reader-active');
+    const lbl = Q('#mobileVolLabel');
+    if(lbl) lbl.textContent = `Volume ${volNum}`;
+    // Collapse chapters by default on mobile
+    Q('#chapterList').classList.remove('m-expanded');
+    const t = Q('#chapterToggle'); if(t) t.classList.remove('expanded');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  } else {
+    Q('#readerPanel').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+}
+
+// ── Chapter list helpers for navigation ──
+function getChapterNumbers() {
+  return Array.from(QQ('.chapter-item')).map(el => parseInt(el.dataset.ch));
+}
+
+function updateChapterNav() {
+  const chapters = getChapterNumbers();
+  const idx = chapters.indexOf(currentCh);
+  const total = chapters.length;
+  const prevBtn = Q('#chNavPrev');
+  const nextBtn = Q('#chNavNext');
+  const indicator = Q('#chNavIndicator');
+  const prevLabel = Q('#chNavPrevLabel');
+  const nextLabel = Q('#chNavNextLabel');
+  if (!prevBtn) return;
+
+  // Disable at boundaries
+  prevBtn.disabled = idx <= 0;
+  nextBtn.disabled = idx >= total - 1;
+
+  // Indicator
+  indicator.textContent = `${idx + 1} / ${total}`;
+
+  // Labels — show truncated titles of adjacent chapters
+  if (idx > 0) {
+    const prevEl = QQ('.chapter-item')[idx - 1];
+    const t = prevEl?.querySelector('.ch-title')?.textContent || 'Previous';
+    prevLabel.textContent = t.length > 18 ? t.substring(0,16) + '…' : t;
+  } else {
+    prevLabel.textContent = '';
+  }
+  if (idx < total - 1) {
+    const nextEl = QQ('.chapter-item')[idx + 1];
+    const t = nextEl?.querySelector('.ch-title')?.textContent || 'Next';
+    nextLabel.textContent = t.length > 18 ? t.substring(0,16) + '…' : t;
+  } else {
+    nextLabel.textContent = '';
+  }
+}
+
+function prevChapter() {
+  const chapters = getChapterNumbers();
+  const idx = chapters.indexOf(currentCh);
+  if (idx > 0) {
+    const prevCh = chapters[idx - 1];
+    loadChapter(currentVol, prevCh);
+  }
+}
+
+function nextChapter() {
+  const chapters = getChapterNumbers();
+  const idx = chapters.indexOf(currentCh);
+  if (idx < chapters.length - 1) {
+    const nextCh = chapters[idx + 1];
+    loadChapter(currentVol, nextCh);
+  }
+}
+
+// ── Swipe gesture detection on reader body ──
+(function initSwipe() {
+  let touchStartX = 0, touchStartY = 0, touchEndX = 0, swiping = false;
+  const MIN_SWIPE = 60, MAX_Y = 80;
+
+  document.addEventListener('touchstart', e => {
+    const rb = Q('#readerBody');
+    if (!rb || !rb.contains(e.target)) return;
+    if (!isMobile()) return;
+    touchStartX = e.changedTouches[0].screenX;
+    touchStartY = e.changedTouches[0].screenY;
+    swiping = true;
+  }, {passive: true});
+
+  document.addEventListener('touchend', e => {
+    if (!swiping) return;
+    swiping = false;
+    touchEndX = e.changedTouches[0].screenX;
+    const dY = Math.abs(e.changedTouches[0].screenY - touchStartY);
+    const dX = touchEndX - touchStartX;
+    if (Math.abs(dX) < MIN_SWIPE || dY > MAX_Y) return; // not a horizontal swipe
+    if (dX < 0) nextChapter(); // swipe left → next
+    else prevChapter();        // swipe right → prev
+  }, {passive: true});
+})();
+
+async function loadChapter(volNum, chNum, el) {
+  currentCh = chNum;
+
+  // Reset audio player if chapter changes
+  if (Q('#audioPlayerBar').style.display !== 'none') {
+    closeAudioPlayer();
+  }
+
+  QQ('.chapter-item').forEach(c => c.classList.remove('active'));
+  if(el) el.classList.add('active');
+  else QQ('.chapter-item').forEach(c => { if(c.dataset.ch == chNum) c.classList.add('active'); });
+
+  // Update chapter navigation bar
+  updateChapterNav();
+
+  // Mobile: collapse chapter list and scroll to reader when selecting a chapter
+  if (isMobile()) {
+    Q('#chapterList').classList.remove('m-expanded');
+    const t = Q('#chapterToggle'); if(t) t.classList.remove('expanded');
+    setTimeout(() => {
+      const rm = Q('.reader-main');
+      if(rm) rm.scrollIntoView({behavior:'smooth', block:'start'});
+    }, 100);
+  }
+
+  const langCode = Q('#readerLang').value;
+  if(langCode) { loadChapterTranslation(); return; }
+
+  Q('#readerBody').innerHTML = '<div class="loading-block"><span class="spinner"></span> Loading chapter\u2026</div>';
+
+  try {
+    const res = await fetch(API + `/api/volumes/${volNum}/chapters/${chNum}`);
+    const data = await res.json();
+    const title = data.chapter?.title || `Chapter ${chNum}`;
+    const badge = data.restructured
+      ? '<span class="badge-restructured">RESTRUCTURED</span>'
+      : '<span class="badge-original">ORIGINAL</span>';
+    Q('#readerChTitle').innerHTML = (title.length > 60 ? esc(title.substring(0,57))+'\u2026' : esc(title)) + ' ' + badge;
+    Q('#readerBody').innerHTML = `<div class="reader-content">${formatText(data.text)}</div>`;
+  } catch(e) {
+    Q('#readerBody').innerHTML = '<div class="reader-empty"><p>Error loading chapter</p></div>';
+  }
+}
+
+async function loadChapterTranslation() {
+  const lang = Q('#readerLang').value;
+  if(!lang) { loadChapter(currentVol, currentCh); return; }
+  Q('#readerBody').innerHTML = '<div class="loading-block"><span class="spinner"></span> Loading translation\u2026</div>';
+  try {
+    const res = await fetch(API + `/api/translations/${lang}/${currentVol}`);
+    if(!res.ok) {
+      Q('#readerBody').innerHTML = '<div class="reader-empty"><div class="reader-empty-icon">\u{1F310}</div><p>Translation not yet available for this volume.<br>Start the translation from the Translations page.</p></div>';
+      return;
+    }
+    const data = await res.json();
+    const ch = data.chapters?.[currentCh - 1];
+    if(ch) {
+      const langName = allLanguages[lang]?.name || lang;
+      Q('#readerChTitle').textContent = `${langName} Translation \u2014 Chapter ${currentCh}`;
+      Q('#readerBody').innerHTML = `<div class="reader-content">${formatText(ch.text)}</div>`;
+    } else {
+      Q('#readerBody').innerHTML = '<div class="reader-empty"><p>Chapter translation not available yet</p></div>';
+    }
+  } catch(e) {
+    Q('#readerBody').innerHTML = '<div class="reader-empty"><p>Translation not available yet</p></div>';
+  }
+}
+
+function populateReaderLangs() {
+  const sel = Q('#readerLang');
+  sel.innerHTML = '<option value="">English (Original)</option>';
+  Object.entries(allLanguages).forEach(([code, info]) => {
+    sel.innerHTML += `<option value="${code}">${info.native} \u2014 ${info.name}</option>`;
+  });
+}
+
+// ══════════════════════════════════════════════════
+// AUDIO PLAYER
+// ══════════════════════════════════════════════════
+let audioPollTimer = null;
+let audioVoices = [];
+
+async function loadAudioVoices() {
+  try {
+    const res = await fetch(API + '/api/audio/voices');
+    const data = await res.json();
+    audioVoices = data.voices || [];
+    const sel = Q('#audioLangSelect');
+    sel.innerHTML = '';
+    audioVoices.forEach(v => {
+      const opt = document.createElement('option');
+      opt.value = v.lang;
+      opt.textContent = `${v.native || v.name}`;
+      if (v.default) opt.selected = true;
+      sel.appendChild(opt);
+    });
+  } catch(e) { console.error('Failed to load audio voices', e); }
+}
+
+function getAudioLang() {
+  return Q('#audioLangSelect')?.value || 'en';
+}
+
+function onAudioLangChange() {
+  if (!currentVol || !currentCh) return;
+  if (Q('#audioPlayerBar').style.display === 'none') return;
+  // Re-request audio in the new language
+  const audio = Q('#audioElement');
+  audio.pause();
+  audio.src = '';
+  Q('#audioPlayerLabel').textContent = 'Checking audio...';
+  if (audioPollTimer) { clearInterval(audioPollTimer); audioPollTimer = null; }
+  requestChapterAudio(currentVol, currentCh, getAudioLang());
+}
+
+function toggleAudioPlayer() {
+  const bar = Q('#audioPlayerBar');
+  if (bar.style.display !== 'none') {
+    closeAudioPlayer();
+    return;
+  }
+  if (!currentVol || !currentCh) return;
+  bar.style.display = 'block';
+  Q('#audioBtn').classList.add('audio-active');
+  Q('#audioPlayerLabel').textContent = 'Checking audio...';
+  Q('#audioElement').src = '';
+  // Load voices if not loaded yet
+  if (!audioVoices.length) {
+    loadAudioVoices().then(() => {
+      // Sync audio lang with reader lang if a translation is active
+      const readerLang = Q('#readerLang').value;
+      if (readerLang && audioVoices.some(v => v.lang === readerLang)) {
+        Q('#audioLangSelect').value = readerLang;
+      }
+      requestChapterAudio(currentVol, currentCh, getAudioLang());
+    });
+  } else {
+    const readerLang = Q('#readerLang').value;
+    if (readerLang && audioVoices.some(v => v.lang === readerLang)) {
+      Q('#audioLangSelect').value = readerLang;
+    }
+    requestChapterAudio(currentVol, currentCh, getAudioLang());
+  }
+}
+
+function closeAudioPlayer() {
+  const audio = Q('#audioElement');
+  audio.pause();
+  audio.src = '';
+  Q('#audioPlayerBar').style.display = 'none';
+  Q('#audioBtn').classList.remove('audio-active');
+  if (audioPollTimer) { clearInterval(audioPollTimer); audioPollTimer = null; }
+}
+
+async function requestChapterAudio(vol, ch, lang) {
+  lang = lang || 'en';
+  const langInfo = audioVoices.find(v => v.lang === lang);
+  const langLabel = langInfo ? (langInfo.native || langInfo.name) : lang;
+
+  try {
+    // First check if audio already exists
+    const checkRes = await fetch(API + `/api/audio/file/${vol}/${ch}?lang=${lang}`);
+    if (checkRes.ok) {
+      playAudio(vol, ch, lang, langLabel);
+      return;
+    }
+  } catch(e) {}
+
+  // Request generation
+  Q('#audioPlayerLabel').innerHTML = `<span class="spinner" style="width:14px;height:14px;border-width:2px;"></span> Generating ${langLabel} audio\u2026`;
+  try {
+    const res = await fetch(API + `/api/audio/generate/chapter?vol=${vol}&ch=${ch}&lang=${lang}`, {method:'POST'});
+    const data = await res.json();
+
+    if (data.status === 'ready') {
+      playAudio(vol, ch, lang, langLabel);
+      return;
+    }
+
+    if (data.poll_key) {
+      // Poll for completion
+      audioPollTimer = setInterval(async () => {
+        try {
+          const pollRes = await fetch(API + `/api/audio/generate/status?key=${encodeURIComponent(data.poll_key)}`);
+          const pollData = await pollRes.json();
+          if (pollData.status === 'ready') {
+            clearInterval(audioPollTimer);
+            audioPollTimer = null;
+            playAudio(vol, ch, lang, langLabel);
+          } else if (pollData.status === 'error') {
+            clearInterval(audioPollTimer);
+            audioPollTimer = null;
+            Q('#audioPlayerLabel').textContent = `${langLabel} audio generation failed. Try again.`;
+          }
+        } catch(e) {}
+      }, 3000);
+    }
+  } catch(e) {
+    Q('#audioPlayerLabel').textContent = 'Error requesting audio. Try again.';
+  }
+}
+
+function playAudio(vol, ch, lang, langLabel) {
+  lang = lang || 'en';
+  langLabel = langLabel || lang;
+  const audio = Q('#audioElement');
+  audio.src = API + `/api/audio/file/${vol}/${ch}?lang=${lang}`;
+  audio.load();
+  Q('#audioPlayerLabel').textContent = `Vol ${vol}, Ch ${ch} \u2014 ${langLabel}`;
+}
+
+// ══════════════════════════════════════════════════
+// SEARCH
+// ══════════════════════════════════════════════════
+async function doSearch() {
+  const q = Q('#searchInput').value.trim();
+  if(!q) return;
+  const vol = Q('#searchVolFilter').value;
+  const out = Q('#searchResults');
+  out.innerHTML = '<div class="loading-block"><span class="spinner"></span> Searching 2.3M words\u2026</div>';
+
+  try {
+    let url = API + `/api/search?q=${encodeURIComponent(q)}&limit=30`;
+    if(vol) url += `&volume=${vol}`;
+    const res = await fetch(url);
+    const data = await res.json();
+
+    if(!data.results?.length) {
+      out.innerHTML = `<div class="empty-state"><div class="empty-state-icon">\u{1F50D}</div><h3>No results found</h3><p>Try different keywords or search across all volumes</p></div>`;
+      return;
+    }
+
+    const terms = q.split(/\s+/).filter(Boolean);
+    const termPattern = terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+
+    out.innerHTML = `<div class="search-meta">${data.total} results for "<strong>${esc(q)}</strong>"${vol ? ' in Volume '+vol : ''}</div>`;
+
+    data.results.forEach(r => {
+      const highlighted = r.snippet.replace(
+        new RegExp(`(${termPattern})`, 'gi'),
+        '<mark>$1</mark>'
+      );
+      out.innerHTML += `
+        <div class="result-item">
+          <div class="result-header">
+            <span class="badge badge-primary">Vol. ${r.volume}</span>
+            <span class="badge badge-muted">${(r.score * 100).toFixed(0)}% match</span>
+          </div>
+          <div class="result-snippet">${highlighted}</div>
+        </div>`;
+    });
+  } catch(e) {
+    out.innerHTML = '<div class="empty-state"><h3>Search error</h3><p>Check your connection and try again</p></div>';
+  }
+}
+
+// ══════════════════════════════════════════════════
+// Q&A
+// ══════════════════════════════════════════════════
+async function askQuestion() {
+  const q = Q('#qaInput').value.trim();
+  if(!q) return;
+  const msgs = Q('#qaMessages');
+
+  msgs.innerHTML += `<div class="qa-msg user">${esc(q)}</div>`;
+  Q('#qaInput').value = '';
+  msgs.innerHTML += `<div class="qa-msg ai" id="qaLoading"><div class="ai-label">AI Assistant</div><span class="spinner"></span> Analyzing passages and generating answer\u2026</div>`;
+  msgs.scrollTop = msgs.scrollHeight;
+
+  try {
+    const res = await fetch(API + '/api/qa', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question: q}),
+    });
+    const data = await res.json();
+    document.getElementById('qaLoading').remove();
+
+    let sourcesHtml = '';
+    if(data.sources?.length) {
+      sourcesHtml = `<div class="qa-sources">
+        <div class="qa-sources-label">Sources</div>
+        ${data.sources.map(s =>
+          `<div class="qa-source-item">
+            <span class="badge badge-primary">Vol. ${s.volume}</span>
+            <span>${esc(s.snippet?.substring(0,120))}\u2026</span>
+          </div>`
+        ).join('')}
+      </div>`;
+    }
+
+    msgs.innerHTML += `
+      <div class="qa-msg ai">
+        <div class="ai-label">AI Assistant</div>
+        <div class="formatted-answer">${formatAnswer(data.answer)}</div>
+        ${sourcesHtml}
+        <div style="margin-top:10px;text-align:right;">
+          <button class="btn btn-outline btn-sm" onclick="saveQA(this)" data-q="${esc(q).replace(/"/g,'&quot;')}" data-a="${esc(data.answer).replace(/"/g,'&quot;')}" data-sources='${JSON.stringify(data.sources||[])}'>💾 Save</button>
+        </div>
+      </div>`;
+  } catch(e) {
+    document.getElementById('qaLoading')?.remove();
+    msgs.innerHTML += `<div class="qa-msg ai"><div class="ai-label">Error</div><p style="color:var(--c-danger)">Failed to get answer. Check API connection.</p></div>`;
+  }
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+// ══════════════════════════════════════════════════
+// TOPICS
+// ══════════════════════════════════════════════════
+async function loadTopics() {
+  try {
+    const res = await fetch(API + '/api/topics');
+    const data = await res.json();
+    const container = Q('#topicTags');
+    container.innerHTML = '';
+
+    const icons = {
+      humanism: '\u{1F91D}', kashmir: '\u{1F3D4}\u{FE0F}', democracy: '\u{1F5F3}\u{FE0F}', secularism: '\u2696\u{FE0F}',
+      economics: '\u{1F4C8}', education: '\u{1F393}', social_justice: '\u270A', international: '\u{1F30D}',
+      philosophy: '\u{1F4AD}', culture: '\u{1F3AD}', politics: '\u{1F3DB}\u{FE0F}', history: '\u{1F4DC}',
+    };
+
+    Object.entries(data.topics || {})
+      .sort((a,b) => b[1].paragraph_count - a[1].paragraph_count)
+      .forEach(([name, info]) => {
+        const icon = icons[name] || '\u{1F4CC}';
+        const label = name.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+        container.innerHTML += `
+          <div class="pill" onclick="searchTopic('${name}')">
+            <span>${icon}</span>
+            <span>${label}</span>
+            <span class="pill-count">${formatNumber(info.paragraph_count)}</span>
+          </div>`;
+      });
+  } catch(e) {}
+}
+
+function searchTopic(topic) {
+  Q('#searchInput').value = topic.replace(/_/g, ' ');
+  showPage('search');
+  doSearch();
+}
+
+// ══════════════════════════════════════════════════
+// TRANSLATIONS
+// ══════════════════════════════════════════════════
+let allLanguages = {};
+
+async function loadLanguages() {
+  try {
+    const res = await fetch(API + '/api/languages');
+    const data = await res.json();
+    const indian = Q('#indianLangs');
+    const world = Q('#worldLangs');
+    indian.innerHTML = ''; world.innerHTML = '';
+
+    (data.languages || []).forEach(l => {
+      allLanguages[l.code] = l;
+      const html = `
+        <div class="lang-card" onclick="startTranslation('${l.code}','${l.name}')">
+          <div class="lang-native">${l.native}</div>
+          <div class="lang-name">${l.name}</div>
+        </div>`;
+      if(l.tier === 1) indian.innerHTML += html;
+      else world.innerHTML += html;
+    });
+  } catch(e) {}
+}
+
+async function startTranslation(code, name) {
+  if(!confirm(`Start translating all volumes to ${name}?\nThis runs in the background and may take a while.`)) return;
+  try {
+    await fetch(API + `/api/translations/start?lang=${code}&volumes=1,2,3,4,5,6,7,8,9,10,11,13`, {method:'POST'});
+    alert(`\u2713 Translation to ${name} started!\nSwitch to the "Translation Status" tab to monitor progress.`);
+    showTransTab('status', QQ('#page-translations .tab-btn')[2]);
+  } catch(e) { alert('Error starting translation.'); }
+}
+
+async function refreshTransStatus() {
+  try {
+    const res = await fetch(API + '/api/translations/status');
+    const data = await res.json();
+    const container = Q('#transStatus');
+    const jobs = data.jobs || {};
+
+    if(!Object.keys(jobs).length) {
+      container.innerHTML = `<div class="empty-state"><div class="empty-state-icon">\u{1F310}</div><h3>No translation jobs yet</h3><p>Click a language in the Indian or World tab to start translating</p></div>`;
+      return;
+    }
+
+    container.innerHTML = '';
+    Object.entries(jobs).forEach(([key, job]) => {
+      const pct = job.volumes_total > 0 ? Math.round((job.volumes_done / job.volumes_total) * 100) : 0;
+      const statusBadge = job.status === 'completed'
+        ? '<span class="badge badge-success">Completed</span>'
+        : job.status === 'running'
+          ? '<span class="badge badge-warning">Running</span>'
+          : '<span class="badge badge-muted">Unknown</span>';
+
+      container.innerHTML += `
+        <div class="trans-job">
+          <div class="trans-job-header">
+            <div class="trans-job-title">${esc(job.language_name)} <span style="color:var(--c-text3);font-weight:400;">(${job.language})</span></div>
+            ${statusBadge}
+          </div>
+          <div class="trans-progress"><div class="trans-progress-bar" style="width:${pct}%"></div></div>
+          <div class="trans-detail">
+            Volumes: <strong>${job.volumes_done}</strong>/${job.volumes_total}
+            &nbsp;\u00b7&nbsp; Chapters translated: <strong>${job.chapters_done}</strong>
+            ${job.current_volume ? '&nbsp;\u00b7&nbsp; Currently: Volume ' + job.current_volume : ''}
+            ${job.errors?.length ? '&nbsp;\u00b7&nbsp; <span style="color:var(--c-danger)">\u26A0 ' + job.errors.length + ' errors</span>' : ''}
+          </div>
+        </div>`;
+    });
+  } catch(e) {}
+}
+
+function showTransTab(tab, btn) {
+  ['indian','world','status'].forEach(t => {
+    document.getElementById('transTab-'+t).style.display = t===tab ? 'block' : 'none';
+  });
+  QQ('#page-translations .tab-btn').forEach(b => b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  if(tab === 'status') refreshTransStatus();
+}
+
+// ══════════════════════════════════════════════════
+// PRESENTATIONS
+// ══════════════════════════════════════════════════
+async function generatePresentation() {
+  const topic = Q('#presInput').value.trim();
+  if(!topic) return;
+  const numSlides = parseInt(Q('#presSlides').value) || 8;
+  const out = Q('#presResults');
+
+  out.innerHTML = '<div class="loading-block"><span class="spinner"></span> Generating presentation with Gemini\u2026 This may take a moment.</div>';
+
+  try {
+    const res = await fetch(API + '/api/presentation', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({topic, num_slides: numSlides}),
+    });
+    const data = await res.json();
+
+    out.innerHTML = `<h3 style="font-family:var(--font-ui);margin-bottom:20px;font-size:1.3rem;">${esc(data.title || topic)}</h3>
+      <div style="margin-bottom:16px;text-align:right;">
+        <button class="btn btn-primary btn-sm" onclick="saveCurrentPresentation()">💾 Save Presentation</button>
+      </div>`;
+
+    window._lastPresentation = {title: data.title || topic, slides: data.slides || [], topic};
+
+    (data.slides || []).forEach((slide, i) => {
+      out.innerHTML += `
+        <div class="slide-card">
+          <div class="slide-header">
+            <div class="slide-num">${i + 1}</div>
+            <div class="slide-title">${esc(slide.title || '')}</div>
+          </div>
+          <div class="slide-body">
+            ${slide.content ? `<p>${esc(slide.content)}</p>` : ''}
+            ${slide.bullet_points?.length
+              ? '<ul>' + slide.bullet_points.map(b => `<li>${esc(b)}</li>`).join('') + '</ul>'
+              : ''}
+          </div>
+        </div>`;
+    });
+  } catch(e) {
+    out.innerHTML = '<div class="empty-state"><h3>Error generating presentation</h3><p>Check your API connection and try again</p></div>';
+  }
+}
+
+// ══════════════════════════════════════════════════
+// AUTO-REFRESH & INIT
+// ══════════════════════════════════════════════════
+setInterval(refreshTransStatus, 15000);
+
+// ══════════════════════════════════════════════════
+// RESTRUCTURING STATUS
+// ══════════════════════════════════════════════════
+async function pollRestructureStatus() {
+  try {
+    const res = await fetch(API + '/api/restructure/status');
+    const data = await res.json();
+    restructureInfo = data;
+    const banner = Q('#restructureBanner');
+    if(!banner) return;
+
+    if(data.status === 'running') {
+      const pct = data.volumes_total > 0 ? Math.round((data.volumes_done / data.volumes_total) * 100) : 0;
+      const chunkInfo = data.total_chunks > 0 ? ` (chunk ${data.current_chunk}/${data.total_chunks})` : '';
+      banner.style.display = 'flex';
+      banner.className = 'restructure-banner';
+      banner.innerHTML = `
+        <div class="rb-icon">\u2699\uFE0F</div>
+        <div class="rb-text">
+          <strong>AI Text Restructuring in Progress</strong> \u2014
+          Volume ${data.current_volume || '?'}${chunkInfo} \u2022
+          ${data.volumes_done}/${data.volumes_total} volumes done
+          ${data.errors?.length ? ' \u2022 ' + data.errors.length + ' errors' : ''}
+          <div class="rb-progress"><div class="rb-progress-bar" style="width:${pct}%"></div></div>
+        </div>`;
+    } else if(data.status === 'completed') {
+      banner.style.display = 'flex';
+      banner.className = 'restructure-banner done';
+      banner.innerHTML = `
+        <div class="rb-icon">\u2705</div>
+        <div class="rb-text">
+          <strong>Text Restructuring Complete</strong> \u2014
+          ${data.volumes_done} volumes restructured with proper headings, paragraphs, and structure.
+          ${data.errors?.length ? ' (' + data.errors.length + ' errors)' : ''}
+        </div>`;
+    } else if(data.volumes_done_on_disk?.length > 0) {
+      banner.style.display = 'flex';
+      banner.className = 'restructure-banner done';
+      banner.innerHTML = `
+        <div class="rb-icon">\u2705</div>
+        <div class="rb-text">
+          <strong>${data.volumes_done_on_disk.length} volumes</strong> have AI-restructured text with proper headings and flowing paragraphs.
+        </div>`;
+    } else {
+      banner.style.display = 'none';
+    }
+  } catch(e) { /* ignore poll errors */ }
+}
+
+setInterval(pollRestructureStatus, 8000);
+
+// ══════════════════════════════════════════════════
+// TRANSLATION STATUS (HOME PAGE BANNER)
+// ══════════════════════════════════════════════════
+async function pollTranslationStatus() {
+  try {
+    const res = await fetch(API + '/api/translations/status');
+    const data = await res.json();
+    const banner = Q('#translationBanner');
+    if (!banner) return;
+
+    const jobs = data.jobs || {};
+    const restructuredVols = data.restructured_volumes || [];
+    const isStopped = data.stopped;
+    const jobEntries = Object.entries(jobs);
+    const runningJobs = jobEntries.filter(([k,j]) => j.status === 'running');
+    const completedJobs = jobEntries.filter(([k,j]) => j.status === 'completed');
+    const totalChapters = jobEntries.reduce((s,[k,j]) => s + (j.chapters_done||0), 0);
+
+    if (jobEntries.length === 0) {
+      banner.style.display = 'none';
+      return;
+    }
+
+    banner.style.display = 'flex';
+    banner.className = 'translation-banner';
+
+    let chipsHtml = '<div class="trans-lang-chips">';
+    jobEntries.forEach(([key, job]) => {
+      const cls = job.status === 'completed' ? 'done' : job.status === 'stopped' ? 'stopped' : '';
+      const icon = job.status === 'completed' ? '\u2705' : job.status === 'running' ? '\u23F3' : job.status === 'stopped' ? '\u23F8' : '\u2022';
+      chipsHtml += `<span class="trans-lang-chip ${cls}">${icon} ${job.language_name} (${job.chapters_done}ch)</span>`;
+    });
+    chipsHtml += '</div>';
+
+    const currentRunning = runningJobs.length > 0 ? runningJobs[0][1] : null;
+    const statusText = currentRunning
+      ? `<strong>Translating:</strong> ${currentRunning.language_name} \u2014 Vol ${currentRunning.current_volume || '?'} (${currentRunning.chapters_done} chapters done, ${currentRunning.volumes_done}/${currentRunning.volumes_total} vols)`
+      : completedJobs.length === jobEntries.length
+        ? `<strong>All translations complete</strong> \u2014 ${completedJobs.length} languages, ${totalChapters} chapters`
+        : isStopped
+          ? `<strong>Translations paused</strong> \u2014 ${completedJobs.length} completed, ${totalChapters} total chapters`
+          : `<strong>Translations:</strong> ${completedJobs.length}/${jobEntries.length} languages done`;
+
+    banner.innerHTML = `
+      <div class="rb-icon">\u{1F310}</div>
+      <div class="rb-text">
+        ${statusText}
+        <div style="font-size:0.78rem;color:var(--c-text3);margin-top:2px;">
+          Restructured volumes: ${restructuredVols.length > 0 ? restructuredVols.join(', ') : 'none yet'}
+        </div>
+        ${chipsHtml}
+      </div>
+      <div class="rb-actions">
+        ${runningJobs.length > 0
+          ? '<button class="btn btn-outline btn-sm" onclick="stopTranslations()" title="Pause translations">\u23F8 Pause</button>'
+          : isStopped
+            ? '<button class="btn btn-primary btn-sm" onclick="resumeTranslations()" title="Resume translations">\u25B6 Resume</button>'
+            : ''}
+      </div>`;
+  } catch(e) {}
+}
+
+async function stopTranslations() {
+  try {
+    await fetch(API + '/api/translations/stop', {method: 'POST'});
+    pollTranslationStatus();
+  } catch(e) { alert('Error stopping translations'); }
+}
+
+async function resumeTranslations() {
+  try {
+    await fetch(API + '/api/translations/resume', {method: 'POST'});
+    pollTranslationStatus();
+  } catch(e) { alert('Error resuming translations'); }
+}
+
+setInterval(pollTranslationStatus, 10000);
+
+// ══════════════════════════════════════════════════
+// PUBLIC ACCESS TUNNEL
+// ══════════════════════════════════════════════════
+let tunnelUrl = null;
+
+async function pollTunnelStatus() {
+  try {
+    const res = await fetch(API + '/api/tunnel/status');
+    const data = await res.json();
+    const banner = Q('#tunnelBanner');
+    if (!banner) return;
+
+    if (data.status === 'running') {
+      tunnelUrl = data.url || tunnelUrl;
+      banner.style.display = 'flex';
+      banner.className = 'tunnel-banner';
+      banner.innerHTML = `
+        <div class="rb-icon">\u{1F30D}</div>
+        <div class="rb-text">
+          <strong>Public Access Active</strong>
+          ${tunnelUrl ? ` \u2014 <a href="${tunnelUrl}" target="_blank">${tunnelUrl}</a>` : ' \u2014 URL pending...'}
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="toggleTunnel(false)" style="border-color:#7c3aed;color:#7c3aed;">Stop</button>`;
+    } else {
+      banner.style.display = 'flex';
+      banner.className = 'tunnel-banner';
+      banner.style.background = 'linear-gradient(90deg, var(--c-surface2), var(--c-surface))';
+      banner.style.borderColor = 'var(--c-border)';
+      banner.innerHTML = `
+        <div class="rb-icon">\u{1F512}</div>
+        <div class="rb-text">
+          <strong>Local Only</strong> \u2014 Site is only accessible on this machine.
+          <span style="font-size:0.82rem;color:var(--c-text3);">Click to make it publicly accessible via a free Cloudflare tunnel.</span>
+        </div>
+        <button class="btn btn-primary btn-sm" onclick="toggleTunnel(true)" style="background:#7c3aed;">\u{1F310} Go Public</button>`;
+    }
+  } catch(e) {}
+}
+
+async function toggleTunnel(start) {
+  const banner = Q('#tunnelBanner');
+  if (start) {
+    if(banner) banner.querySelector('.btn').textContent = '\u23F3 Starting...';
+    try {
+      const res = await fetch(API + '/api/tunnel/start', {method: 'POST'});
+      const data = await res.json();
+      if (data.status === 'not_available') {
+        alert('cloudflared is not installed.\\n\\nInstall it with:\\n' + data.install_commands?.['debian/ubuntu'] + '\\n\\nOr use:\\n' + data.alternative);
+        pollTunnelStatus();
+        return;
+      }
+      if (data.url) tunnelUrl = data.url;
+      pollTunnelStatus();
+    } catch(e) { alert('Error starting tunnel'); pollTunnelStatus(); }
+  } else {
+    try {
+      await fetch(API + '/api/tunnel/stop', {method: 'POST'});
+      tunnelUrl = null;
+      pollTunnelStatus();
+    } catch(e) { alert('Error stopping tunnel'); }
+  }
+}
+
+setInterval(pollTunnelStatus, 15000);
+
+// ══════════════════════════════════════════════════
+// SAVED CONTENT
+// ══════════════════════════════════════════════════
+let savedOverviewData = null;
+
+async function loadSavedOverview() {
+  try {
+    const res = await fetch(API + '/api/saved/all');
+    savedOverviewData = await res.json();
+    const d = savedOverviewData;
+    const summaryCount = Object.keys(d.summaries || {}).length;
+    const indexCount = Object.keys(d.indexes || {}).length;
+
+    Q('#savedOverview').innerHTML = `
+      <div class="saved-stat-card" onclick="showSavedTab('summaries',QQ('#page-saved .tab-btn')[0])">
+        <div class="saved-stat-icon">📝</div>
+        <div class="saved-stat-num">${summaryCount}</div>
+        <div class="saved-stat-label">Volume Summaries</div>
+      </div>
+      <div class="saved-stat-card" onclick="showSavedTab('indexes',QQ('#page-saved .tab-btn')[1])">
+        <div class="saved-stat-icon">📑</div>
+        <div class="saved-stat-num">${indexCount}</div>
+        <div class="saved-stat-label">Hierarchical Indexes</div>
+      </div>
+      <div class="saved-stat-card" onclick="showSavedTab('presentations',QQ('#page-saved .tab-btn')[2])">
+        <div class="saved-stat-icon">📊</div>
+        <div class="saved-stat-num">${d.presentations_count || 0}</div>
+        <div class="saved-stat-label">Saved Presentations</div>
+      </div>
+      <div class="saved-stat-card" onclick="showSavedTab('qa',QQ('#page-saved .tab-btn')[3])">
+        <div class="saved-stat-icon">💬</div>
+        <div class="saved-stat-num">${d.qa_count || 0}</div>
+        <div class="saved-stat-label">Q&A Exchanges</div>
+      </div>
+    `;
+
+    // Build volume grids for summaries and indexes
+    buildVolumeGrid('savedSummaryGrid', d.summaries || {}, 'summary');
+    buildVolumeGrid('savedIndexGrid', d.indexes || {}, 'index');
+    loadSavedPresentations();
+    loadSavedQA();
+  } catch(e) { console.error('Error loading saved overview', e); }
+}
+
+function buildVolumeGrid(containerId, existingMap, type) {
+  const container = Q('#' + containerId);
+  container.innerHTML = '';
+  const allVols = volumesData.length > 0 ? volumesData : Array.from({length:13}, (_, i) => ({volume_number: i+1}));
+  allVols.forEach(v => {
+    const num = v.volume_number;
+    const exists = existingMap[num];
+    container.innerHTML += `
+      <div class="card card-sm card-clickable" onclick="load${type === 'summary' ? 'Summary' : 'Index'}(${num})" style="text-align:center;">
+        <div style="font-size:1.5rem;margin-bottom:4px;">📚</div>
+        <div style="font-family:var(--font-ui);font-weight:600;font-size:0.9rem;">Vol ${num}</div>
+        ${exists
+          ? '<span class="badge badge-success" style="margin-top:6px;">Generated</span>'
+          : '<span class="badge badge-muted" style="margin-top:6px;">Click to Generate</span>'}
+      </div>`;
+  });
+}
+
+async function loadSummary(volNum) {
+  const detail = Q('#savedSummaryDetail');
+  detail.innerHTML = '<div class="loading-block"><span class="spinner"></span> Generating summary with Gemini\u2026 This may take a moment.</div>';
+  detail.scrollIntoView({behavior:'smooth'});
+
+  try {
+    const res = await fetch(API + `/api/saved/summary/${volNum}`);
+    const data = await res.json();
+    if (data.error) { detail.innerHTML = `<div class="empty-state"><p>${esc(data.error)}</p></div>`; return; }
+
+    let html = `<div class="summary-section">
+      <h3>Volume ${volNum}: ${esc(data.title || 'Summary')}</h3>
+      <div class="meta" style="margin-bottom:12px;">
+        <span>${data.chapter_count || '?'} chapters</span>
+        <span class="meta-sep"></span>
+        <span>${formatNumber(data.total_words || 0)} words</span>
+        ${data.restructured ? '<span class="badge-restructured" style="margin-left:8px;">RESTRUCTURED</span>' : ''}
+      </div>`;
+
+    if (data.overview) {
+      html += `<div style="line-height:1.8;margin-bottom:16px;">${formatAnswer(data.overview)}</div>`;
+    }
+
+    if (data.themes?.length) {
+      html += '<div class="summary-themes">';
+      data.themes.forEach(t => { html += `<span class="summary-theme">${esc(t)}</span>`; });
+      html += '</div>';
+    }
+
+    if (data.key_arguments?.length) {
+      html += '<h3 style="margin-top:20px;">Key Arguments</h3><ul style="margin:8px 0 0 20px;">';
+      data.key_arguments.forEach(a => { html += `<li style="margin-bottom:6px;">${esc(a)}</li>`; });
+      html += '</ul>';
+    }
+
+    if (data.historical_context) {
+      html += `<h3 style="margin-top:20px;">Historical Context</h3><p style="line-height:1.8;">${esc(data.historical_context)}</p>`;
+    }
+
+    if (data.hierarchical_index?.length) {
+      html += '<h3 style="margin-top:20px;">Thematic Organization</h3>';
+      data.hierarchical_index.forEach(section => {
+        html += `<div style="margin-top:12px;"><strong style="color:var(--c-primary);">${esc(section.section || '')}</strong>`;
+        (section.topics || []).forEach(topic => {
+          html += `<div style="padding:6px 0 6px 16px;border-left:2px solid var(--c-border);margin:4px 0;">
+            <span style="font-family:var(--font-ui);font-weight:500;font-size:0.9rem;">${esc(topic.topic || '')}</span>
+            ${topic.chapters?.length ? `<span class="badge badge-muted" style="margin-left:8px;">Ch ${topic.chapters.join(', ')}</span>` : ''}
+            ${topic.summary ? `<div style="font-size:0.85rem;color:var(--c-text2);margin-top:2px;">${esc(topic.summary)}</div>` : ''}
+          </div>`;
+        });
+        html += '</div>';
+      });
+    }
+
+    html += `<div style="margin-top:16px;text-align:right;">
+      <button class="btn btn-outline btn-sm" onclick="loadSummary(${volNum})" title="Regenerate">&#x1F504; Regenerate</button>
+    </div></div>`;
+
+    detail.innerHTML = html;
+  } catch(e) {
+    detail.innerHTML = '<div class="empty-state"><h3>Error generating summary</h3></div>';
+  }
+}
+
+async function loadIndex(volNum) {
+  const detail = Q('#savedIndexDetail');
+  detail.innerHTML = '<div class="loading-block"><span class="spinner"></span> Generating hierarchical index\u2026</div>';
+  detail.scrollIntoView({behavior:'smooth'});
+
+  try {
+    const res = await fetch(API + `/api/saved/index/${volNum}`);
+    const data = await res.json();
+    if (data.error) { detail.innerHTML = `<div class="empty-state"><p>${esc(data.error)}</p></div>`; return; }
+
+    let html = `<div class="summary-section"><h3>Volume ${volNum} — Hierarchical Index</h3>`;
+
+    if (data.chapter_details?.length) {
+      html += '<div style="margin-bottom:16px;"><strong style="font-family:var(--font-ui);font-size:0.9rem;">Chapters:</strong>';
+      html += '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin-top:8px;">';
+      data.chapter_details.forEach(ch => {
+        html += `<div class="card card-sm" style="padding:10px;">
+          <div style="font-family:var(--font-ui);font-size:0.82rem;font-weight:600;">Ch ${ch.number}: ${esc(ch.title)}</div>
+          <div style="font-family:var(--font-ui);font-size:0.72rem;color:var(--c-text3);">${formatNumber(ch.word_count)} words</div>
+        </div>`;
+      });
+      html += '</div></div>';
+    }
+
+    if (data.index?.length) {
+      html += '<ul class="index-tree">';
+      data.index.forEach(cat => {
+        html += `<li class="index-category">
+          <div class="index-category-name">${esc(cat.category || '')}</div>`;
+        (cat.entries || []).forEach(entry => {
+          html += `<div class="index-entry">
+            <span>${esc(entry.title || '')}</span>
+            ${entry.chapter ? `<span class="index-entry-ch"> — Ch ${entry.chapter}</span>` : ''}
+            ${entry.description ? `<div style="font-size:0.82rem;color:var(--c-text2);margin-top:2px;">${esc(entry.description)}</div>` : ''}
+          </div>`;
+        });
+        html += '</li>';
+      });
+      html += '</ul>';
+    }
+
+    html += `<div style="margin-top:16px;text-align:right;">
+      <button class="btn btn-outline btn-sm" onclick="loadIndex(${volNum})" title="Regenerate">&#x1F504; Regenerate</button>
+    </div></div>`;
+
+    detail.innerHTML = html;
+  } catch(e) {
+    detail.innerHTML = '<div class="empty-state"><h3>Error generating index</h3></div>';
+  }
+}
+
+async function loadSavedPresentations() {
+  try {
+    const res = await fetch(API + '/api/saved/presentations');
+    const data = await res.json();
+    const list = Q('#savedPresList');
+
+    if (!data.presentations?.length) {
+      list.innerHTML = `<div class="empty-state"><div class="empty-state-icon">📊</div><h3>No saved presentations</h3>
+        <p>Generate a presentation and click "Save" to keep it here</p>
+        <button class="btn btn-primary btn-sm" style="margin-top:12px;" onclick="showPage('presentation')">Create Presentation</button></div>`;
+      return;
+    }
+
+    list.innerHTML = '<div class="saved-pres-list">';
+    data.presentations.forEach(p => {
+      list.innerHTML += `
+        <div class="saved-pres-item">
+          <div class="saved-pres-info">
+            <div class="saved-pres-title">${esc(p.title || 'Untitled')}</div>
+            <div class="saved-pres-meta">${p.slides?.length || 0} slides · ${p.topic ? esc(p.topic) : ''} · Saved ${new Date(p._saved_at).toLocaleDateString()}</div>
+          </div>
+          <div class="saved-pres-actions">
+            <button class="btn btn-outline btn-sm" onclick="viewSavedPresentation('${p._id}')">View</button>
+            <button class="btn btn-ghost btn-sm" onclick="deleteSavedPresentation('${p._id}')" style="color:var(--c-danger);">Delete</button>
+          </div>
+        </div>`;
+    });
+    list.innerHTML += '</div>';
+  } catch(e) {}
+}
+
+async function viewSavedPresentation(id) {
+  try {
+    const res = await fetch(API + `/api/saved/presentations/${id}`);
+    const data = await res.json();
+    showPage('presentation');
+    const out = Q('#presResults');
+    out.innerHTML = `<h3 style="font-family:var(--font-ui);margin-bottom:20px;font-size:1.3rem;">${esc(data.title || '')}</h3>`;
+    (data.slides || []).forEach((slide, i) => {
+      out.innerHTML += `
+        <div class="slide-card">
+          <div class="slide-header">
+            <div class="slide-num">${i + 1}</div>
+            <div class="slide-title">${esc(slide.title || '')}</div>
+          </div>
+          <div class="slide-body">
+            ${slide.content ? `<p>${esc(slide.content)}</p>` : ''}
+            ${slide.bullet_points?.length
+              ? '<ul>' + slide.bullet_points.map(b => `<li>${esc(b)}</li>`).join('') + '</ul>'
+              : ''}
+          </div>
+        </div>`;
+    });
+  } catch(e) { alert('Error loading presentation'); }
+}
+
+async function deleteSavedPresentation(id) {
+  if (!confirm('Delete this presentation?')) return;
+  try {
+    await fetch(API + `/api/saved/presentations/${id}`, {method:'DELETE'});
+    loadSavedPresentations();
+    loadSavedOverview();
+  } catch(e) {}
+}
+
+async function loadSavedQA() {
+  try {
+    const res = await fetch(API + '/api/saved/qa');
+    const data = await res.json();
+    const list = Q('#savedQAList');
+
+    if (!data.qa_items?.length) {
+      list.innerHTML = `<div class="empty-state"><div class="empty-state-icon">💬</div><h3>No saved Q&A</h3>
+        <p>Ask questions in the Q&A page and click "Save" to keep them here</p>
+        <button class="btn btn-primary btn-sm" style="margin-top:12px;" onclick="showPage('qa')">Ask a Question</button></div>`;
+      return;
+    }
+
+    list.innerHTML = '<div class="saved-qa-list">';
+    data.qa_items.forEach(qa => {
+      list.innerHTML += `
+        <div class="saved-qa-item">
+          <div class="saved-qa-q">${esc(qa.question)}</div>
+          <div class="saved-qa-a">${formatAnswer(qa.answer)}</div>
+          <div style="margin-top:8px;display:flex;gap:8px;align-items:center;">
+            ${qa.volume ? `<span class="badge badge-primary">Vol ${qa.volume}</span>` : ''}
+            <span style="font-family:var(--font-ui);font-size:0.72rem;color:var(--c-text3);">Saved ${new Date(qa._saved_at).toLocaleDateString()}</span>
+            <button class="btn btn-ghost btn-sm" onclick="deleteSavedQA('${qa._id}')" style="margin-left:auto;color:var(--c-danger);font-size:0.75rem;">Delete</button>
+          </div>
+        </div>`;
+    });
+    list.innerHTML += '</div>';
+  } catch(e) {}
+}
+
+async function deleteSavedQA(id) {
+  if (!confirm('Delete this Q&A?')) return;
+  try {
+    await fetch(API + `/api/saved/qa/${id}`, {method:'DELETE'});
+    loadSavedQA();
+    loadSavedOverview();
+  } catch(e) {}
+}
+
+function showSavedTab(tab, btn) {
+  ['summaries','indexes','presentations','qa'].forEach(t => {
+    const el = document.getElementById('savedTab-'+t);
+    if (el) el.style.display = t===tab ? 'block' : 'none';
+  });
+  QQ('#page-saved .tab-btn').forEach(b => b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+}
+
+async function saveQA(btn) {
+  const q = btn.dataset.q;
+  const a = btn.dataset.a;
+  let sources = [];
+  try { sources = JSON.parse(btn.dataset.sources || '[]'); } catch(e) {}
+  try {
+    await fetch(API + '/api/saved/qa', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question: q, answer: a, sources}),
+    });
+    btn.textContent = '✓ Saved';
+    btn.disabled = true;
+    btn.style.opacity = '0.6';
+  } catch(e) { alert('Save failed'); }
+}
+
+async function saveCurrentPresentation() {
+  const p = window._lastPresentation;
+  if (!p) return;
+  try {
+    await fetch(API + '/api/saved/presentations', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({title: p.title, slides: p.slides, topic: p.topic}),
+    });
+    alert('✓ Presentation saved! View it in the Saved tab.');
+  } catch(e) { alert('Save failed'); }
+}
+
+loadStats();
+loadVolumes();
+loadTopics();
+loadLanguages();
+pollRestructureStatus();
+pollTranslationStatus();
+pollTunnelStatus();
+</script>
+</body>
+</html>

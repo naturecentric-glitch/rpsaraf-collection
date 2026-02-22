@@ -1,0 +1,2 @@
+## 14. Working Peoples Movement’s Organisational Task
+An organisational form, stressing the need for maximum possible unity among the workers by acting on the principle of one undertaking-one union. Wherever one union is not practicable, immediate efforts should be made to unite all the existing unions into a united front on the basis of a common minimum programme.

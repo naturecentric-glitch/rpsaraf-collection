@@ -1,0 +1,6 @@
+## VIII. Immediate Tasks
+The fundamental reality of the fatal climate change crisis, now shaking earth, urgently demands the raising of peoples awareness about the fact that a deadly challenge—existence or non-existence—faces the humankind and all other bio-phenomena.
+Next, it requires the making of people conscious about the fact that the cause of the above said “life and death” challenge lies in the ongoing dehumanised corporate capitalist system and its inhuman operators who are motivated by only their self-interest and nothing else.
+Thirdly, it necessitates the awakening of people about the fact that a realistic solution to this dangerous challenge rests with the short-term and long-term Nature-Human oriented agenda.
+Fourthly, it asks for the organising of all those, who agree with the above stated three points, as part of the Nature-Human Centric Peoples Movement.
+Fifthly, it needs the forging of fraternal relations with all those who are involved in environmental and humanitarian movements and those who have grass-root connections in India and other countries in the world.
