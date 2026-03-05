@@ -1,0 +1,12 @@
+## South East Asia’s pro-China Communist Parties in Dilemma
+August 1981
+
+The 30th May 1981 issue of the Economic and Political Weekly contains a letter which says that “the main trend (within the Communist Party of Thailand, CPT) during the past year has been one of mass defections. It increased from 572 in 1978 to 1,479 in 1979, the figure for 1980 being in the same range.” It is difficult to say anything about the authenticity of the above-quoted figures. But it is a fact that, of late, reports have been appearing in various types of papers about defections from the CPT as well as other pro-China communist parties in South East Asia.
+
+This naturally gives rise to the question as to why the CPT, which had, a few years back, emerged as a great revolutionary force in that country, has come to this pass. The answer, as Marxism-Leninism points out, lies in this party’s ideological, political and organisational line. Its irrational thesis—which, on the one hand, holds US imperialism along with its Thai stooges (the comprador classes and their parties in Thailand) as the chief class enemy of the Thai people, and, on the other, follows China’s Teng ruling clique which has become an outstanding accomplice of US imperialism and actively collaborates with the Thai ruling clique in the “liberation” war against Cambodia’s pro-Russian Heng Samrin ruling clique—has led to all-round confusion in the party as well as among the Thai people.
+
+How can the revolutionary cadre and labouring masses digest the illogical proposition which sermons them to fight US puppets at home and support the US stooges abroad? From the time, the CPT has adopted this double-dealing theory, as symbolised in the class collaborationist Three World doctrine, it has been constantly going downhill.
+
+Similar situation prevails within South-East Asia’s other pro-China communist parties (in Burma, Malaysia, Indonesia, Philippines, etc.) all of which, including the CPT, had written a new chapter of history with their flesh and blood.
+
+We hope that the Marxist-Leninists within these parties will, according to concrete conditions, do everything possible to get rid of class collaborationist theories which misdirect the movement, obstruct the revolutionary initiative and thus help the class enemy.

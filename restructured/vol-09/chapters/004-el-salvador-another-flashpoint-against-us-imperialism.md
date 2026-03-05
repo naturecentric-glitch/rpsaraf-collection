@@ -1,0 +1,17 @@
+## El Salvador—another Flashpoint against US Imperialism
+
+In the growing world revolutionary struggle against US imperialism, El Salvador had reached the flashpoint. Its units of the recently united Farabundo Marti National Liberation Front have launched the final offensive to overthrow the pro-US ruling junta.
+
+The 5 million people of El Salvador—a small but most densely populated of Latin American countries—have, during the past 100 years, made great sacrifices to liberate themselves from the US stranglehold. Ever since the decline of indigo production and the rise of coffee plantations in the past century, a pro-US oligarchy has dominated the coffee-export oriented economy of this country. At present, 14 families own and control not only most of the plantations, but much of other land as well and most of what industry, banking and transport services there are.
+
+The 1930s world capitalist crisis, by causing a fall in the coffee prices, dislocated El Salvador’s entire economy. In 1931, a military junta seized power at the instigation of US imperialism. Thereafter, a communist-led uprising against the military junta took place, but could not succeed. Since then, marshal laws and military coups have become the permanent features of this land. The latest military coup took place in October 1979 under the US direction. The new military junta, as usual, promoted further oppression.
+
+In the wake of new repression, the different revolutionary groups formed a national revolutionary coordination front (CRM) around a common programme for the seizure of power and the establishment of a popular government. The four guerrilla organisations (FPL-FMT, ERP, FARN, the Communist Party) formed a front to coordinate the armed struggle. In the course of last year’s war, over 10,000 persons have been killed on both sides. Recently, the ambassador and the entire staff of the El Salvador’s embassy in Nicaragua had resigned and joined the revolutionary forces.
+
+The US imperialism is very much perturbed over the rising tempo of revolutionary movement in the Caribbean. In July 1979, the Sandinista revolutionary upheaval had swept away the pro-US Somoza dictatorship. Now, along with El Salvador, the Ejercito Guerrillero de los Pobres (the guerrilla army of the poor) in Guatemala has also embarked on the anti-US project.
+
+The US imperialism is trying its utmost to stem the revolutionary tide in its backyard. To justify its counter-revolutionary activity, it is carrying out the false propaganda that the government of El Salvador needs assistance to cope with the guerrillas backed by “foreign” forces. In the past too, it had done everything to suffocate anti-imperialist movements everywhere in Latin America—Guatemala in 1954, Cuba 1961, Dominican Republic 1965. It is bound to act when its puppets explode. There should be no illusion about this.
+
+History shows that, along with armed suppression, imperialism always strives to break the revolutionary unity through internal sabotage and disruption. Once the revolutionaries are able to defeat, along with consistent armed struggle, imperialism’s disruptive tactic, their victory becomes as sure as the day follows the night.
+
+February 1981

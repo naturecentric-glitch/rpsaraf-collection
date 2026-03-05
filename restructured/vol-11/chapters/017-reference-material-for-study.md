@@ -1,0 +1,11 @@
+## Reference Material for Study
+
+To meet the needs of the Indian revolutionaries, we start, with this issue, publishing in series the different theses, both negative as well as positive, on the Indian revolution. We are publishing these theses in full and in the same order as these had been printed in the respective papers or the documents of the concerned parties or groups.
+
+The Indian revolutionaries are very much in need of this material. All this is not available to them. This is interesting and useful material and needs deep observation. Because it will enable the revolutionaries to make a comparative study of various lines—thus raising their consciousness of class struggle, and two-line struggle and increasing their revolutionary ardour and ability in distinguishing the right from wrong. We hope that all the Indian revolutionaries, particularly the followers of each specific line, will go through this material very carefully.
+
+As to the question of judging a line, the only Marxist-Leninist criterion is whether it correctly analyses the given class contradictions, chiefly the principal one, and correctly works out the methods of resolving these contradictions—thus raising the class consciousness and the consciousness of two-line struggle. A line which fully conforms with this test is a correct line, while that which complies more than 50% with this test is a positive line having its own deviation, (either the right or "left"), and that which contradicts this test is a negative line, a line of class conciliation, counter-revolution.
+
+Hereunder, we are publishing two lines—one negative and one positive—each of which has been followed by our own brief comments in order to facilitate an all-sided study.
+
+(The first document titled New Situation and Our Tasks, initially published in Satya Narayan Singh group’s journal Red Flag (May 1977), has been reproduced as Annexure 2, and the second document titled The Present Situation and Our Immediate Tasks, originally printed in UCCRI (Moni Guha group)’s journal Spark, July-August 1977, has been reproduced as Annexure 3 at the end of this volume.)

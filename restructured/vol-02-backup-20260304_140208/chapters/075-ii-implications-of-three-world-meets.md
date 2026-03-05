@@ -1,0 +1,35 @@
+## II. Implications of Three World Meets
+
+The afore-mentioned three world meets represent a part of a series of attempts made by various international agencies to sort out a long simmering social problem (i.e., inequality and poverty) plaguing the nation-state system since its beginning. But none of the above three initiatives has provided a consistent analysis of the problem, its nature, cause and solution.
+
+The first two meets (i.e., WEF and UN summit), representing the theory and practice of corporate capitalism, emphasise the strategy of providing additional funds to the developing countries by remitting their old debts and by enhancing the present level of their development aid as a solution to the issue of poverty eradication. The same development strategy for the developing countries is also emphasised by the WB and the IMF.
+
+This development strategy springs from the belief that the cause of backwardness and poverty in the developing countries lies in the paucity of capital. It is true that the developing countries lack in capital and the latter is one of the important factors in development. But, 200 year long experience of this capital (i.e., the corporate or so-called private capital) shows that, while helping in an increase in production and employment, it widens the rich-poor gap by multiplying many times the former’s wealth and keeping the latter on the margin. Never has it deviated from the foregoing path.
+
+The corporate or the so-called private capital generally comes in two forms—corporate investment (i.e., foreign direct investment, FDI) and official aid (i.e., amount to be utilised through the state machine). The first form mainly helps the foreign and native corporate business, while giving marginal benefits to native workers in the matter of employment and to the native agriculture and business in relation to trade.
+
+The second form mainly benefits the native politicians and bureaucrats who appropriate a major share through corrupt means. Some part goes waste due to mismanagement. Only a meagre portion goes to benefit the people.
+
+The foreign funds (whether in the form of debt or FDI) have been opposed by the Left groups as counter- productive or anti- people capital. Now the Left is totally confused over the former’s role. Many ruling communist groups have turned into passionate customers of this capital. Only a small fringe goes on holding the old dogmatic position.
+
+It is interesting to note that there is no difference in the development concept, its aim, sectors and criteria of both the corporate (or market-based or Western liberal) capital and the communist (or state-led or Marxist) capital.
+
+Both define development in terms of an increase in material production, using the similar methods of measurement. Both have the same development aims and sectors of development. Our concept of development differs with both the corporate and the communist models (as explained in the next chapter).
+
+The historical experience of the corporate capital in the world does not provide a healthy picture in the sector of social justice. Leaving aside its first phase of capital accumulation (i.e., the phase of gun-boat piracy and colonialism), its social justice record in the 2nd phase has been further distressing as is obvious from the following facts.
+
+While unprecedented wealth has been accumulating in the hands of the rich in the developed countries, over 40% of the world population subsist from hand to mouth.
+
+According to a UN joint publication with the OECD, the IMF and the WB, there are 1.2 billion people pulling on less than $1 a day and an additional 1.6 billion living on less than $2 a day.
+
+Amazing is the disparity that is existing in the GNP of 192 countries. It is as low as $80 and as high as $45,360 a year.
+
+While both the developed and the developing countries claim that their policies are reducing poverty and removing income disparities, the gap between the rich and the poor countries and between the haves and the have-nots in each country is increasing. Today, the rich have more than at any time in history. Take the case of the billionaires of the world. The combined wealth of the 200 richest persons in the world is $1.1 trillions upwards. In 1999, Bill Gates wealth stood at $90 billion. Even today he ranks first among the world’s rich persons, with $60 billion worth. The second richest man, Larry Ellison, is worth $47 billion and Paul Alien worth $28 billion. There are about 482 billionaires in the world (ibid). Contrary to this, the combined incomes of 582 million people living in 43 least developed countries of the world are $146 billion during 1999 (ibid).
+
+The amount spent globally to deal with Y2K—the greatest trick ever played on humanity—is $400 billion. That is roughly the total debt owned by the world’s poorest countries. Three richest persons of the world have assets worth more than the combined GNP of the 26 of the world’s poorest countries. According to a new report on ‘global food insecurity’ from the FAO, hunger haunts 826 million people worldwide and 95% of them are in the developing countries. That study further tells that the depth of hunger varies between countries. The under-nourished in Haiti, for example, are 450 kilo-calories short of the minimum dietary requirements for good health compared with a difference of 200 kilo-calories in Indonesia. The World Watch Institute in Washington said, “The number of over-fed people on the planet is at the highest level. Data from WHO indicate that at least 1.1 billion people get too few calories to ward off hunger and 1.1 billion or more take too many calories.
+
+Shameful inequalities exist between rich and poor in America. In fact, the US leads the world in ‘inequality of incomes’. Here one percent of population owns more than that possessed by 95% of US population. The only difference between the US and other country’s poverty is that the poorest American enjoys higher living standards than the poorest European or Asian counterpart. On an average, income per person in America is 45% higher than in Europe and 20% higher than Japan. Still in US, one crore people today live in poverty.
+
+Wide gap exists in the GNP of rich and poor countries. While US, Canada, Australia and Britain have GNP of $29,080, $19,640, $20,870 and $20,650 respectively, Sri Lanka and India have GNP of $800 and $370 respectively (all 1997 figures).
+
+The third meet (i.e., World Social Forum) was to sort out a concrete programme on how to shape out a better world. But its discussions were organised under four broad headings, i.e., economic production, access to wealth, civil society and public arena and political power and ethics These were incoherent themes in terms of working out an alternative social system. However, the effort was highly praise-worthy which brought so many devoted activists—who genuinely aspired for an alternative agenda—under one roof.

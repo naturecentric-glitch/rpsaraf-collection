@@ -1,1 +1,0 @@
-## Programme And Constitution Of The Nature-Human Centric Peoples Movement

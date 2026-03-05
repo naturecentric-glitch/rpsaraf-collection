@@ -1,0 +1,16 @@
+{
+  "volume_number": 12,
+  "total_pages": 2,
+  "total_words": 235,
+  "total_articles": 1,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "R.P. Saraf Collected Works — Volume 12",
+      "filename": "001-rp-saraf-collected-works-volume-12.md",
+      "word_count": 235
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

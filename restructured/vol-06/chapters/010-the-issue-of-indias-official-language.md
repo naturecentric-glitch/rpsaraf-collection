@@ -1,0 +1,46 @@
+## The Issue of India’s Official Language
+
+(1) This question has been once again raised by the opposition DMK’s month long anti-Hindi agitation in Tamil Nadu and the ruling AIADMK’s anti-Hindi resolution in the Tamil Nadu assembly. Both these parties demand that English be accorded the status of official language in place of Hindi in India’s constitution till such time as all the national languages are also made official languages of the union government. The DMK’s agitation and the AIADMK’s resolution came as a sequel to a circular issued by the press information bureau to its Madras offices for the observation of the ‘Hindi week’. In 1965, there had been a powerful anti-Hindi agitation in Tamil Nadu which did disturb the state activity for months.
+(2) The language problem is one of the most serious issues facing India. Since 1947, this problem has constantly appeared on India’s scene in one form or the other—whether it was the formation of states on the linguistic basis or the demarcation of disputed boundaries, the question of link language or link script, means of instruction or medium of competitive examinations, etc.
+(3) Since its origin, the language, being a system of communication among the people and a very important element of social life, has occupied a very important place in every social set-up. In the present day world too, the problem of language continues to occupy an important place in different forms (e.g., the question of an international language, the question of different national languages in the UN and other international bodies, the question of some newly developing regional languages in various states, etc.), but it constitutes a crucial issue in the multi-lingual states. In multi-lingual India, the giganticity of its language problem can be seen from the fact that, according to the 1971 census, there are 1,652 mother tongues (belonging to four different families, i.e., the Indo-Aryan, Dravidian, Austro-Asiatic and Sino-Tibetan and having different stages of development); majority of which do not possess any literary tradition; about 210 of which have only a few speakers; over a score of which, each spoken by more than a million speakers from compact linguistic regions, have a history and tradition of centuries; and 15 of which have been recognised in the 8th schedule of the Indian Constitution, accounting for more than ¾ of India’s population. Obviously, such a multi-lingual diversity can be properly handled on the basis of a democratic and secular language policy. But the said two principles lack in India’s language policy as is evident from the following facts:
+(A) The first fact is that India’s language policy is partial towards Sanskrit—a language not spoken by anybody in India and confined to some educational institutions—and thus accords it the constitutional status of a national language and broadcasts its bulletins on the All India Radio. Why does a non-spoken language constitute one of the national languages and why does the All India Radio make daily broadcasts in such a language—this is something which no lingual logic can explain. If, for arguments sake, we accept the plea that Sanskrit had occupied a prominent place as a literary and court language in ancient India, then naturally the question arises as to why has such a status been denied to Persian which had been a literary and court language in medieval India and to Apabhramsa which had been a literary and court language in the reign of Ashoka (whose ‘chakra’ and ‘inscription of lions’ have been adopted by the national flag and national emblem respectively). This partiality towards Sanskrit, in other words, implies partiality towards Hindu religion which considers Sanskrit a heavenly language.
+(B) The second fact is that India’s language policy imposes Hindi with Devanagari script, spoken by 33% of the population in 9 states on 67% of the non-Hindi speaking population in 23 states. The Devanagari script is associated with Hindu religion as Arabic script is associated with Muslim religion.
+(C) The third fact is that India’s language policy, by its overemphasis on Hindi, has turned government’s three language formula into only a Hindi formula in the Hindi speaking states and thus led to its failure (as admitted in government’s new education policy document).
+(D) The fourth fact is that India’s language policy, by its special importance to Hindi, denies equal opportunity of development to other national languages recognised by the constitution.
+(E) The fifth fact is that India’s language policy refuses to give constitutional status to some languages (e.g., Nepali, Konkani, Santhali, Dogri, etc.) which qualify for such a status.
+
+any literary tradition; about 210 of which have only a few speakers; over a score of which, each spoken by more than a million speakers from compact linguistic regions, have a history and tradition of centuries; and 15 of which have been recognised in the 8th schedule of the Indian Constitution, accounting for more than ¾ of India’s population. Obviously, such a multi-lingual diversity can be properly handled on the basis of a democratic and secular language policy. But the said two principles lack in India’s language policy as is evident from the following facts:
+
+(A) The first fact is that India’s language policy is partial towards Sanskrit—a language not spoken by anybody in India and confined to some educational institutions—and thus accords it the constitutional status of a national language and broadcasts its bulletins on the All India Radio. Why does a non-spoken language constitute one of the national languages and why does the All India Radio make daily broadcasts in such a language—this is something which no lingual logic can explain. If, for arguments sake, we accept the plea that Sanskrit had occupied a prominent place as a literary and court language in ancient India, then naturally the question arises as to why has such a status been denied to Persian which had been a literary and court language in medieval India and to Apabhramsa which had been a literary and court language in the reign of Ashoka (whose ‘chakra’ and ‘inscription of lions’ have been adopted by the national flag and national emblem respectively). This partiality towards Sanskrit, in other words, implies partiality towards Hindu religion which considers Sanskrit a heavenly language.
+
+(B) The second fact is that India’s language policy imposes Hindi with Devanagari script, spoken by 33% of the population in 9 states on 67% of the non-Hindi speaking population in 23 states. The Devanagari script is associated with Hindu religion as Arabic script is associated with Muslim religion.
+
+(C) The third fact is that India’s language policy, by its overemphasis on Hindi, has turned government’s three language formula into only a Hindi formula in the Hindi speaking states and thus led to its failure (as admitted in government’s new education policy document).
+
+(D) The fourth fact is that India’s language policy, by its special importance to Hindi, denies equal opportunity of development to other national languages recognised by the constitution.
+
+(E) The fifth fact is that India’s language policy refuses to give constitutional status to some languages (e.g., Nepali, Konkani, Santhali, Dogri, etc.) which qualify for such a status.
+
+(4) From the above facts, it can be seen that India’s language policy, being biased towards Hindu religion, does not represent democratism and secularism.
+
+(5) Conforming to the historical development of India’s multi-lingual reality, a democratic and secular language policy in India should be based on the following principles.
+
+(A) To give equal opportunity of development to all languages in India especially the constitutionally recognised languages and impose no language on any section of the people against its will.
+
+(B) To recognise English and Hindi as twin official languages for communication between the centre and the states and among different States and the respective state languages in the states as the medium of instruction and administration.
+
+(C) To accept the right of every member in any elected organ (whether parliament or panchayat) to speak in the mother tongue and publish central publications in all constitutionally recognised languages.
+
+(D) To conduct all competitive examinations for all India services in all the constitutionally recognised languages.
+
+(E) To accord constitutional status to all such languages spoken by one lakh people living in a contiguous area.
+
+(F) To accept the peoples’ right of receiving education in their mother tongue.
+
+(G) To protect Urdu and its script in states and areas where it has been in traditional use.
+
+(H) To assist in the development of all under-developed languages, especially the tribal.
+
+(I) To reconstitute states on the linguistic basis and solve the problem of their boundary disputes by applying the twin principles of contiguity and the village as a unit.
+
+December 1986

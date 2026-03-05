@@ -1,0 +1,8 @@
+## Sarkaria Commission Indicts Government
+July 1985
+
+(1) This is obvious from the press conference addressed by R.S. Sarkaria in Bhubneswar some days ago in which he stated that central government had tried to hold back information and statistics sought by the Commission on the ground that this is classified and that as many as 13 state governments are yet to respond to questionnaire issued by the commission which is now on its extended term.
+
+(2) The Sarkaria Commission was set up to go into the question of centre-state relations, At that time, the ruling group had announced that, instead of raising angry controversies, all those who consider the present constitutional aspect of centre-state relations as inappropriate, may present their viewpoint before the Commission which, after eliciting all shades of opinion and delving into relevant facts, would make logical recommendations. The Commission was also expected to go into the centre-state aspect of Akali demands.
+
+(3) Against this background, it was the moral responsibility of the government to give due assistance to the Commission. On the contrary, the Commission has complained of neglect. This is one more instance of government’s basic characteristics of saying one thing and doing another. Already, a number of Commission reports (e.g., those by National Commission on Labour, National Commission on Agriculture, National Commission on Police, etc.) are gathering dust. Another Commission of enquiry into the November riots in Delhi, announced on April 11, 1985, is commencing its work only in July 1985. All this speaks for the fastness of the “government that works faster.”

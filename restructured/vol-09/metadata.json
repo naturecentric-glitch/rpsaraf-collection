@@ -1,0 +1,749 @@
+{
+  "volume_number": 9,
+  "total_pages": 576,
+  "total_words": 217068,
+  "total_articles": 106,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 758
+    },
+    {
+      "chapter_number": 2,
+      "title": "The Question of Revolutionary Unity",
+      "filename": "002-the-question-of-revolutionary-unity.md",
+      "word_count": 2539,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 3,
+      "title": "The ‘non’-Aligned Club’s Latest Deception",
+      "filename": "003-the-non-aligned-clubs-latest-deception.md",
+      "word_count": 535,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 4,
+      "title": "El Salvador—another Flashpoint against US Imperialism",
+      "filename": "004-el-salvador-another-flashpoint-against-us-imperialism.md",
+      "word_count": 493,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 5,
+      "title": "Libya-Chad Union—a New Tension Point in North Africa",
+      "filename": "005-libya-chad-union-a-new-tension-point-in-north-africa.md",
+      "word_count": 612,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 6,
+      "title": "Imperialism Creates Split inside Iran’s Ruling National Bourgeoisie",
+      "filename": "006-imperialism-creates-split-inside-irans-ruling-national-bourgeoisie.md",
+      "word_count": 555,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 7,
+      "title": "More on Poland’s All-round Crisis",
+      "filename": "007-more-on-polands-all-round-crisis.md",
+      "word_count": 603,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 8,
+      "title": "Teng Revisionist Clique’s Court Room Drama Ends",
+      "filename": "008-teng-revisionist-cliques-court-room-drama-ends.md",
+      "word_count": 614,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 9,
+      "title": "The “Farmers” Agitation",
+      "filename": "009-the-farmers-agitation.md",
+      "word_count": 451,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 10,
+      "title": "More on the Three World Theory",
+      "filename": "010-more-on-the-three-world-theory.md",
+      "word_count": 1915,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 11,
+      "title": "A Comment on the Programme of Pulla Reddy Group",
+      "filename": "011-a-comment-on-the-programme-of-pulla-reddy-group.md",
+      "word_count": 2441,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 12,
+      "title": "A Comment on the Proletarian Line (DV Group)",
+      "filename": "012-a-comment-on-the-proletarian-line-dv-group.md",
+      "word_count": 1028,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 13,
+      "title": "A Comment on UCCRI (Harbhajan Group)’s “Path of the Indian Revolution” (Draft)",
+      "filename": "013-a-comment-on-uccri-harbhajan-group-s-path-of-the-indian-revolution-draft.md",
+      "word_count": 2443,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 14,
+      "title": "More on Imperialism and the Doctrine of “Socialism in One Country”",
+      "filename": "014-more-on-imperialism-and-the-doctrine-of-socialism-in-one-country.md",
+      "word_count": 8678,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 15,
+      "title": "Proletarian Revolution, Transition from Feudalism to Capitalism, Commodity Production in India and the Basic Economic Contradiction of Capitalism",
+      "filename": "015-proletarian-revolution-transition-from-feudalism-to-capitalism-commodity.md",
+      "word_count": 1337,
+      "date": "March 1981"
+    },
+    {
+      "chapter_number": 16,
+      "title": "Statement by the Proletarian Group of A Revolutionary Viewpoint",
+      "filename": "016-statement-by-the-proletarian-group-of-a-revolutionary-viewpoint.md",
+      "word_count": 193,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 17,
+      "title": "Communique of 13-Parties International Meeting",
+      "filename": "017-communique-of-13-parties-international-meeting.md",
+      "word_count": 2641,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 18,
+      "title": "Teng Clique in the Valley of Turmoil",
+      "filename": "018-teng-clique-in-the-valley-of-turmoil.md",
+      "word_count": 1280,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 19,
+      "title": "26th CPSU Congress—a Congress of Bureaucratic Monopoly Capitalism",
+      "filename": "019-26th-cpsu-congress-a-congress-of-bureaucratic-monopoly-capitalism.md",
+      "word_count": 1171,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 20,
+      "title": "Reagan Clique’s Imperialist Bluff",
+      "filename": "020-reagan-cliques-imperialist-bluff.md",
+      "word_count": 148,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 21,
+      "title": "Imperialist War Clouds Spread Further",
+      "filename": "021-imperialist-war-clouds-spread-further.md",
+      "word_count": 1760,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 22,
+      "title": "Sino-Vietnam Clash—Product of Bourgeois Degeneration",
+      "filename": "022-sino-vietnam-clash-product-of-bourgeois-degeneration.md",
+      "word_count": 390,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 23,
+      "title": "Deaths of IRA Hunger-Strikers Again Show the Aggressive Nature of British Imperialism",
+      "filename": "023-deaths-of-ira-hunger-strikers-again-show-the-aggressive-nature-of-british.md",
+      "word_count": 360,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 24,
+      "title": "Indira Comprador Clique Bullies the Neighbours",
+      "filename": "024-indira-comprador-clique-bullies-the-neighbours.md",
+      "word_count": 298,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 25,
+      "title": "Indira Comprador Clique’s Latest Stunt",
+      "filename": "025-indira-comprador-cliques-latest-stunt.md",
+      "word_count": 161,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 26,
+      "title": "CPM’s Latest About-turn",
+      "filename": "026-cpms-latest-about-turn.md",
+      "word_count": 663,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 27,
+      "title": "CPM’s Double Standard",
+      "filename": "027-cpms-double-standard.md",
+      "word_count": 142,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 28,
+      "title": "New Division of Labour among Russian Stooges",
+      "filename": "028-new-division-of-labour-among-russian-stooges.md",
+      "word_count": 177,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 29,
+      "title": "The Three Worldists’ Divergence in Word and Deed",
+      "filename": "029-the-three-worldists-divergence-in-word-and-deed.md",
+      "word_count": 223,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 30,
+      "title": "Self-delusion of the Pulla Reddy Clique",
+      "filename": "030-self-delusion-of-the-pulla-reddy-clique.md",
+      "word_count": 598,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 31,
+      "title": "Formation of the ‘Communist Ghadar Party of India’",
+      "filename": "031-formation-of-the-communist-ghadar-party-of-india.md",
+      "word_count": 221,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 32,
+      "title": "Concrete Analysis of the Concrete Situation—the First Historical Initiative We Proletarians Need Today",
+      "filename": "032-concrete-analysis-of-the-concrete-situation-the-first-historical-initiative-we.md",
+      "word_count": 8371,
+      "date": "June 1981"
+    },
+    {
+      "chapter_number": 33,
+      "title": "By Firmly Upholding Proletarian Orientation, Train the Proletarian Forces for Revolution",
+      "filename": "033-by-firmly-upholding-proletarian-orientation-train-the-proletarian-forces-for.md",
+      "word_count": 1183,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 34,
+      "title": "Prepare Working Class for Struggle on Immediate and Ultimate Issues",
+      "filename": "034-prepare-working-class-for-struggle-on-immediate-and-ultimate-issues.md",
+      "word_count": 759,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 35,
+      "title": "Growing Differences among US-led Imperialist Bloc",
+      "filename": "035-growing-differences-among-us-led-imperialist-bloc.md",
+      "word_count": 431,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 36,
+      "title": "Anti-US Tremors in Central America",
+      "filename": "036-anti-us-tremors-in-central-america.md",
+      "word_count": 454,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 37,
+      "title": "Sharpening US-Russian Contention on Middle East Oil",
+      "filename": "037-sharpening-us-russian-contention-on-middle-east-oil.md",
+      "word_count": 596,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 38,
+      "title": "Russian Ruling Clique’s Myth and Reality",
+      "filename": "038-russian-ruling-cliques-myth-and-reality.md",
+      "word_count": 642,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 39,
+      "title": "Not a ‘Peace’ Treaty but a War Pact",
+      "filename": "039-not-a-peace-treaty-but-a-war-pact.md",
+      "word_count": 469,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 40,
+      "title": "Duplicity of China’s Teng Ruling Clique",
+      "filename": "040-duplicity-of-chinas-teng-ruling-clique.md",
+      "word_count": 495,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 41,
+      "title": "‘Peace Talks’ Hoax of Sino-Indo-Pak Ruling Cliques",
+      "filename": "041-peace-talks-hoax-of-sino-indo-pak-ruling-cliques.md",
+      "word_count": 433,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 42,
+      "title": "‘Non’-aligned Movement’s Twenty Years of Alignment",
+      "filename": "042-non-aligned-movements-twenty-years-of-alignment.md",
+      "word_count": 333,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 43,
+      "title": "Iran’s anti-Imperialist Revolution on the Brink",
+      "filename": "043-irans-anti-imperialist-revolution-on-the-brink.md",
+      "word_count": 534,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 44,
+      "title": "South East Asia’s pro-China Communist Parties in Dilemma",
+      "filename": "044-south-east-asias-pro-china-communist-parties-in-dilemma.md",
+      "word_count": 366,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 45,
+      "title": "Contention between Two Superpowers to Woo India’s Army",
+      "filename": "045-contention-between-two-superpowers-to-woo-indias-army.md",
+      "word_count": 611,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 46,
+      "title": "North East India’s Revolutionary Ferment",
+      "filename": "046-north-east-indias-revolutionary-ferment.md",
+      "word_count": 488,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 47,
+      "title": "Conversions and Khalistan—Disruptive Moves by Ruling Classes",
+      "filename": "047-conversions-and-khalistan-disruptive-moves-by-ruling-classes.md",
+      "word_count": 461,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 48,
+      "title": "CPI and CPM’s Servility to Russian Social Imperialism",
+      "filename": "048-cpi-and-cpms-servility-to-russian-social-imperialism.md",
+      "word_count": 643,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 49,
+      "title": "Pulla Reddy Group’s May Day “Revolutionary” Call",
+      "filename": "049-pulla-reddy-groups-may-day-revolutionary-call.md",
+      "word_count": 467,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 50,
+      "title": "UCCRI Style of “Revolutionary” Unity",
+      "filename": "050-uccri-style-of-revolutionary-unity.md",
+      "word_count": 413,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 51,
+      "title": "Reorganisation Committee’s “Clarity of Vision”",
+      "filename": "051-reorganisation-committees-clarity-of-vision.md",
+      "word_count": 568,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 52,
+      "title": "Capitalist Profit is Worker’s Unpaid Labour",
+      "filename": "052-capitalist-profit-is-workers-unpaid-labour.md",
+      "word_count": 1123,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 53,
+      "title": "Theories on Political Economics of Capitalism",
+      "filename": "053-theories-on-political-economics-of-capitalism.md",
+      "word_count": 10678,
+      "date": "September 1981"
+    },
+    {
+      "chapter_number": 54,
+      "title": "Wages, Prices, Unemployment, Civil Liberties and Imperialist War Danger—Five Current Major Issues of Class Struggle",
+      "filename": "054-wages-prices-unemployment-civil-liberties-and-imperialist-war-danger-five.md",
+      "word_count": 1391,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 55,
+      "title": "World Imperialist Crisis will Aggravate, Forecasts OECD",
+      "filename": "055-world-imperialist-crisis-will-aggravate-forecasts-oecd.md",
+      "word_count": 959,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 56,
+      "title": "Cancun Summit Reflects Different Imperialist Approaches on Overcoming the World Imperialist Crisis",
+      "filename": "056-cancun-summit-reflects-different-imperialist-approaches-on-overcoming-the-world.md",
+      "word_count": 781,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 57,
+      "title": "Melbourne Commonwealth Conference Declaration Serves Imperialism",
+      "filename": "057-melbourne-commonwealth-conference-declaration-serves-imperialism.md",
+      "word_count": 352,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 58,
+      "title": "Slave and Serf Relations Form Part of World Capitalist Order",
+      "filename": "058-slave-and-serf-relations-form-part-of-world-capitalist-order.md",
+      "word_count": 261,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 59,
+      "title": "Russian Economy in Trouble",
+      "filename": "059-russian-economy-in-trouble.md",
+      "word_count": 655,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 60,
+      "title": "Crisis in Poland—a Structural Crisis",
+      "filename": "060-crisis-in-poland-a-structural-crisis.md",
+      "word_count": 616,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 61,
+      "title": "Comecon Economy in Doldrums",
+      "filename": "061-comecon-economy-in-doldrums.md",
+      "word_count": 378,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 62,
+      "title": "China’s Teng Group’s “Socialism” in Action",
+      "filename": "062-chinas-teng-groups-socialism-in-action.md",
+      "word_count": 1272,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 63,
+      "title": "Reagonomics and Reagonodiplomacy in a Mess",
+      "filename": "063-reagonomics-and-reagonodiplomacy-in-a-mess.md",
+      "word_count": 663,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 64,
+      "title": "US and China Play Tricks in UN Secretary’s Election",
+      "filename": "064-us-and-china-play-tricks-in-un-secretarys-election.md",
+      "word_count": 309,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 65,
+      "title": "Vietnamese and Chinese Ruling Cliques Supply Workers’ Labour Power to Imperialism",
+      "filename": "065-vietnamese-and-chinese-ruling-cliques-supply-workers-labour-power-to-imperialism.md",
+      "word_count": 342,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 66,
+      "title": "Sadat’s Assassination Rooted in His Servility to Imperialism",
+      "filename": "066-sadats-assassination-rooted-in-his-servility-to-imperialism.md",
+      "word_count": 383,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 67,
+      "title": "Latest IMF Loan to Strengthen Western-type Imperialism",
+      "filename": "067-latest-imf-loan-to-strengthen-western-type-imperialism.md",
+      "word_count": 1163,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 68,
+      "title": "Indira Gandhi’s Fraud of Independence again Unmasked",
+      "filename": "068-indira-gandhis-fraud-of-independence-again-unmasked.md",
+      "word_count": 317,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 69,
+      "title": "No War Pact Fraud by Pakistan as well as India",
+      "filename": "069-no-war-pact-fraud-by-pakistan-as-well-as-india.md",
+      "word_count": 494,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 70,
+      "title": "Greater “State Autonomy”, a Mass Diversionary Slogan",
+      "filename": "070-greater-state-autonomy-a-mass-diversionary-slogan.md",
+      "word_count": 528,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 71,
+      "title": "Condemn and Sum-up Patna Killings of Revolutionaries by Landlords and Semicolonial-Semifeudal State",
+      "filename": "071-condemn-and-sum-up-patna-killings-of-revolutionaries-by-landlords-and.md",
+      "word_count": 810,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 72,
+      "title": "Vinod Misra and Pulla Reddy Groups of Three Worldists to Merge",
+      "filename": "072-vinod-misra-and-pulla-reddy-groups-of-three-worldists-to-merge.md",
+      "word_count": 299,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 73,
+      "title": "Rising anti-Super-Imperialist Power Wave in Europe",
+      "filename": "073-rising-anti-super-imperialist-power-wave-in-europe.md",
+      "word_count": 592,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 74,
+      "title": "Historical Character of Imperialism and Proletarian Revolution",
+      "filename": "074-historical-character-of-imperialism-and-proletarian-revolution.md",
+      "word_count": 10702,
+      "date": "December 1981"
+    },
+    {
+      "chapter_number": 75,
+      "title": "Our Urgent Tasks and Practical Activities",
+      "filename": "075-our-urgent-tasks-and-practical-activities.md",
+      "word_count": 1449,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 76,
+      "title": "Statement by the Provisional Central Committee of Proletari Group",
+      "filename": "076-statement-by-the-provisional-central-committee-of-proletari-group.md",
+      "word_count": 349,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 77,
+      "title": "Draft Programme of the Proletari Party",
+      "filename": "077-draft-programme-of-the-proletari-party.md",
+      "word_count": 6622,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 78,
+      "title": "Draft Rules of the Proletari Party",
+      "filename": "078-draft-rules-of-the-proletari-party.md",
+      "word_count": 3882,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 79,
+      "title": "Concerning Party’s Name",
+      "filename": "079-concerning-partys-name.md",
+      "word_count": 601,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 80,
+      "title": "Concerning Inclusion of Partial Demands in Programme",
+      "filename": "080-concerning-inclusion-of-partial-demands-in-programme.md",
+      "word_count": 285,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 81,
+      "title": "A Brief Note on the Draft Programme",
+      "filename": "081-a-brief-note-on-the-draft-programme.md",
+      "word_count": 1976,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 82,
+      "title": "A Comrade’s Draft Programme with Our Comments",
+      "filename": "082-a-comrades-draft-programme-with-our-comments.md",
+      "word_count": 5958,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 83,
+      "title": "Historical Process of the Development of Capitalism",
+      "filename": "083-historical-process-of-the-development-of-capitalism.md",
+      "word_count": 10875,
+      "date": "March 1982"
+    },
+    {
+      "chapter_number": 84,
+      "title": "Relationship between Illegal and Legal Work",
+      "filename": "084-relationship-between-illegal-and-legal-work.md",
+      "word_count": 2385,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 85,
+      "title": "Our Conception, Strategy, Task and Methods concerning Trade Union Work",
+      "filename": "085-our-conception-strategy-task-and-methods-concerning-trade-union-work.md",
+      "word_count": 2475,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 86,
+      "title": "A Comment on APL’s 8th Congress Report",
+      "filename": "086-a-comment-on-apls-8th-congress-report.md",
+      "word_count": 4166,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 87,
+      "title": "A Comment on CPM’s 11th Congress Resolution",
+      "filename": "087-a-comment-on-cpms-11th-congress-resolution.md",
+      "word_count": 3068,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 88,
+      "title": "A Comment on CPI’s 12th Congress Resolution",
+      "filename": "088-a-comment-on-cpis-12th-congress-resolution.md",
+      "word_count": 543,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 89,
+      "title": "A Comment on Documents of the Revolutionary Proletarian Platform",
+      "filename": "089-a-comment-on-documents-of-the-revolutionary-proletarian-platform.md",
+      "word_count": 4838,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 90,
+      "title": "On Two Documents of the Two CPI-ML Groups—One Led by Pulla Reddy and the Other by CRC",
+      "filename": "090-on-two-documents-of-the-two-cpi-ml-groups-one-led-by-pulla-reddy-and-the-other.md",
+      "word_count": 6420,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 91,
+      "title": "Contemporary Society, Classes and Revolution",
+      "filename": "091-contemporary-society-classes-and-revolution.md",
+      "word_count": 9251,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 92,
+      "title": "Criticism of PCC’s Draft Programme and Party Rules",
+      "filename": "092-criticism-of-pccs-draft-programme-and-party-rules.md",
+      "word_count": 910,
+      "date": "June 1982"
+    },
+    {
+      "chapter_number": 93,
+      "title": "Consistently Acquire and Spread Communist Consciousness through Words and Deeds",
+      "filename": "093-consistently-acquire-and-spread-communist-consciousness-through-words-and-deeds.md",
+      "word_count": 1814,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 94,
+      "title": "A Comment on the Programme of Bolshevik Leninist Group (Trotskyist)",
+      "filename": "094-a-comment-on-the-programme-of-bolshevik-leninist-group-trotskyist.md",
+      "word_count": 4018,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 95,
+      "title": "A Comment on the Programme of Communist League (Trotskyist)",
+      "filename": "095-a-comment-on-the-programme-of-communist-league-trotskyist.md",
+      "word_count": 2680,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 96,
+      "title": "A Comment on The Voice of Naxalbari",
+      "filename": "096-a-comment-on-the-voice-of-naxalbari.md",
+      "word_count": 1483,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 97,
+      "title": "Super “Revolutionary” Ravings of Peoples Voice – I",
+      "filename": "097-super-revolutionary-ravings-of-peoples-voice-i.md",
+      "word_count": 6729,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 98,
+      "title": "On the Document Titled “Doctrine of Socialism in One Country”",
+      "filename": "098-on-the-document-titled-doctrine-of-socialism-in-one-country.md",
+      "word_count": 9040,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 99,
+      "title": "The Epoch of Imperialism and Proletarian Revolution",
+      "filename": "099-the-epoch-of-imperialism-and-proletarian-revolution.md",
+      "word_count": 7094,
+      "date": "September 1982"
+    },
+    {
+      "chapter_number": 100,
+      "title": "Question of Enhancing Proletarian Consciousness",
+      "filename": "100-question-of-enhancing-proletarian-consciousness.md",
+      "word_count": 1206,
+      "date": "December 1982"
+    },
+    {
+      "chapter_number": 101,
+      "title": "Super “Revolutionary” Ravings of Peoples Voice – II",
+      "filename": "101-super-revolutionary-ravings-of-peoples-voice-ii.md",
+      "word_count": 2672,
+      "date": "December 1982"
+    },
+    {
+      "chapter_number": 102,
+      "title": "On the Two Documents of the Mass Line",
+      "filename": "102-on-the-two-documents-of-the-mass-line.md",
+      "word_count": 3860,
+      "date": "December 1982"
+    },
+    {
+      "chapter_number": 103,
+      "title": "“Revolutionary” Logic of Revolutionary Proletarian Platform",
+      "filename": "103-revolutionary-logic-of-revolutionary-proletarian-platform.md",
+      "word_count": 13069,
+      "date": "December 1982"
+    },
+    {
+      "chapter_number": 104,
+      "title": "Annexure 1: Communique to the Marxist-Leninists, the Workers and the Oppressed of All Countries",
+      "filename": "104-annexure-1-communique-to-the-marxist-leninists-the-workers-and-the-oppressed-of.md",
+      "word_count": 5452
+    },
+    {
+      "chapter_number": 105,
+      "title": "Annexure 2: Unite to Oppose the Autocratic Indira Government and to March Forward to Build a New Democratic India",
+      "filename": "105-annexure-2-unite-to-oppose-the-autocratic-indira-government-and-to-march.md",
+      "word_count": 512
+    },
+    {
+      "chapter_number": 106,
+      "title": "Annexure 3: Facts Speak for Themselves",
+      "filename": "106-annexure-3-facts-speak-for-themselves.md",
+      "word_count": 2173
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T20:29:45.491756",
+  "reorganization_note": "Restructured to match PDF Table of Contents (102 articles + Foreword + 3 Annexures = 106 entries). Duplicates removed, split sections merged."
+}

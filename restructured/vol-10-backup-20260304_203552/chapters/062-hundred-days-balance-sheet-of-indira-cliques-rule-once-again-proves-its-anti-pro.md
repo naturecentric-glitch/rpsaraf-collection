@@ -1,0 +1,25 @@
+## Hundred Days Balance-sheet of Indira Clique’s Rule Once Again Proves Its anti-Proletarian and anti-People Nature
+
+What has been the balance-sheet of Indira clique’s 100 days rule? All available evidence points out that, on the one hand, the living conditions of the proletariat and the labouring masses have further worsened, while, on the other, the situation of the imperialists, comprador bureaucratic capitalists and feudals has further improved.
+
+The living conditions of the proletariat and the labouring classes have further worsened due to the soaring prices, runaway inflation, mounting unemployment, downward plunge of the foreign exchange reserves, widening scarcity of the essential commodities, like the kerosene and diesel, the increasing ghastly attacks on Harijans and Adivasis, the flourishing number of murders, dacoities and thefts, etc.
+
+The situation of the imperialists, comprador bureaucratic capitalists and feudals has further improved due to the granting of more concessions and facilities to them (such as various economic deals with the Russian social imperialism, assurances to the Jimmy Carter’s special envoy, Clark Clifford, and British Foreign Secretary, Peter Carrington, for providing ‘more stable’ atmosphere to their official and unofficial investment, signing of new economic and technical ventures with French finance capital, the decision to bolster Indo-US cooperation in the Indo-US Business Council, new economic agreement with the EEC, granting of more licences to comprador bureaucratic capitalism, sanctioning of collaboration deals between foreign monopoly capital and the comprador bureaucratic capital, providing of diesel, kerosene, fertiliser, etc., to feudals at subsidised rates, etc.
+
+The condition of Indira clique has further consolidated with the dropping of all criminal cases against Indira Gandhi and her henchmen and the broadening of Indira clique’s power base with the dissolution of the 9 state assemblies and the ousting of ‘opposition’ governments. It hardly needs any reminder that the Indira clique has, a 100 days before, cheated the people in the name of bettering the people’s life and improving the law and order situation.
+
+What does this balance-sheet demonstrate?
+
+This firstly shows that the comprador Indira ruling clique, just like other comprador-revisionist ruling cliques, is thoroughly anti-proletariat and anti-people, and only upholds the interests of imperialism (giving first place to Russian social imperialism), comprador bureaucratic capitalism and feudalism. That is why, during its own and its predecessors’ 30 years rule, the condition of the proletariat and the labouring masses has continuously worsened, while that of imperialists, comprador bureaucratic capitalists and feudals has constantly flourished.
+
+This secondly shows that the Indian state is a state representing the interests of the alliance of imperialism, comprador bureaucratic capitalism and feudalism. As long as this state continues, no matter whosoever may form a government, whether at the centre or in any state, is bound to serve the interests of the said three classes and to suppress those of the proletariat and the labouring masses.
+
+This thirdly shows that the CPI and CPM quacks’ thesis characterising the 1947 ‘independence’ as genuine independence and emphasising to provide relief to the people by forming governments in the states or at the centre are clear-cut deceptions which, by preaching reformism, divert the people from the path of class struggle, and snatch the initiative from their hands to place it in the lap of their enemies. These revisionist illusions cover up the Marxist-Leninist truth that every state is an organ of class rule and serves only the interests of its ruling classes by suppressing those of other classes.
+
+This fourthly shows that, as long as this reactionary Indian state exists, neither the ruling classes—imperialism, comprador bureaucratic capitalism and feudalism—can be overthrown nor the proletariat and the labouring masses can realise their genuine aspirations for genuine independence and democracy.
+
+This fifthly shows that the fundamental task facing the Indian proletariat and the labouring masses is not to reform this reactionary state through parliamentary election, but to smash it by armed struggle and to establish in its place a people’s state led by the proletariat, which will, after completing its democratic tasks, lead to the dictatorship of the proletariat and the establishment of the socialist society wherein all class exploitation and oppression is ended.
+
+This fundamental task can alone be achieved by organising the political party of the proletariat in India. Only by joining and building such a party, which our proletarian group is striving to build, can our proletariat and the labouring masses attain their lofty goal.
+
+April 1980

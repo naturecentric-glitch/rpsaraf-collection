@@ -1,0 +1,17 @@
+## The ‘non’-Aligned Club’s Latest Deception
+
+Still another conference of the 93 foreign ministers of the ‘non’-aligned countries, held at Delhi from February 9th to 14th, 1981, confirms that ‘non’-alignment is, and has been since its inception in September 1961, a mere deception to hide the comprador nature of the pro-imperialist regimes in the world. Anybody who has gone through the proceedings of this meeting and the contents of its Delhi Declaration, can easily see that the whole process had been marked by a struggle between the pro-US and pro-Russian regimes on different controversial international questions. Russia’s armed intervention in Afghanistan, Vietnam’s armed capture of Cambodia, US-backed Iraq’s attack on Iran, US and Russian military activity in the Indian ocean, North-South dialogue to create a “new world economic order”, etc.
+
+On the first problem, while the pro-US bloc (such as Singapore, Malaysia, etc.) tried to push through the outright condemnation of Russia’s armed intervention, the pro-Russian bloc (such as Cuba, Vietnam, India, etc.) struggled to justify Russia’s action due to external threats (from US, China, Pakistan) to Afghanistan.
+
+The compromise was arrived at the demand for the withdrawal of foreign troops from Afghanistan, without naming Russia. The second problem was also resolved in a similar manner, demanding the withdrawal of foreign troops from Cambodia, without naming Vietnam.
+
+On the third problem, each bloc tried to conceal its real intention. While the pro-US bloc was in favour of Iraq (because it is serving the US bloc), the pro-Russian bloc was anti-Iraq. In fact, like the US bloc, the Russian bloc too is anti-Iran, because the ruling national bourgeoisie of Iran has so far taken a line of equi-distance from both the super-imperialist powers. None of the two pro-imperialist blocs did try to brand the aggressor. The matter was resolved by an appeal for stopping the war and resolving the issue at the conference table.
+
+On the fourth problem, while the pro-Russian bloc tried to censure US imperialism for establishing its military base at Diego Garcia, the pro-US bloc strove to criticise Russian social imperialism for its increasing naval activity in the Indian Ocean. The compromise was struck by appealing to all big powers to keep their forces away from the Indian Ocean and to consider it as a zone of peace.
+
+On the fifth problem, the same old sinister propaganda—that the imperialist countries should pledge to make a prosperous world by generously helping the underdeveloped countries—was reiterated. Obviously, all the above-said decisions confounded just and unjust. The protagonists of ‘non’-alignment (Russian social imperialism, Chinese revisionism, US imperialism, etc.) claim that the ‘non’-aligned movement is a positive factor which furthers the cause of peace and prosperity in the world. But anything which conciliate to correct and incorrect is an unprincipled thing. And an unprincipled thing cannot be a positive phenomenon.
+
+‘Non’-alignment stands for class compromise as the driving force of history as opposed to class struggle as the motive force of social development. Corresponding to its reactionary standpoint, it mixes up truth and falsehood in its ‘non’-aligned consensus. In fact, ‘non’-alignment is an imperialist and revisionist device to conceal neocolonialism. Thus, it is a negative movement which must be exposed and opposed to the full.
+
+February 1981

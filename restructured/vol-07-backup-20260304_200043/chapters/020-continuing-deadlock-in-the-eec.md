@@ -1,0 +1,10 @@
+## Continuing Deadlock in the EEC
+March 1984
+
+(1) This is obvious from the just concluded two day meeting (19-20 March 1984) of the Presidents and Prime Ministers of the 10 community countries at Brussels—a meeting which, after 25 hours of talks, failed to bring about any agreement. On the one side was Britain and on the other the rest of the nine. The previous summit at Athens in December 1983 had also failed to resolve the issue before the community.
+
+(2) The issue before the community is that it is faced with serious financial difficulties. There are three ways to solve this issue. One is to raise the community’s own resources. The other is to raise the budget contributions of its members. And the third one is to decrease community’s unnecessary expenditure, if any.
+
+(3) Britain, which gets less benefits than its financial contributions, advocates a cut down in community’s huge expenditure on agricultural subsidies which consume 2/3 of the community’s budget (the main beneficiaries being France, Italy, Greece and Ireland) and demands a share reduction in its own budgetary contribution from £1.2 billion to £300 million, while suggesting an increase in the share of contributions of the main beneficiaries. The proposed British figure concerning its own contribution (£300 million) is totally unacceptable to the remaining nine members. One proposal reducing the British share to £590 million and the other promising Britain a rebate for five years suggested by the nine were also rejected by Britain. Later, France and Italy announced to block the refund of Britain’s 1983 share of rebate amounting to £450 million, which may incite Britain to take counter measures. Consequently, the deadlock, which had emerged at Athens, continues in the 26 year old community.
+
+(4) The said deadlock reminds one of the EEC’s founding declaration which proclaimed that, within a decade or so, the community would constitute itself into a one political-economic unit. But, what to say of becoming a single unit, its members are still wrangling on the question of their respective budget contributions—the reason lying in their divergent monopoly bourgeois interests.

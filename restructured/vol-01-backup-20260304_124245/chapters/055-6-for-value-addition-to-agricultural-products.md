@@ -1,0 +1,11 @@
+## 6. For Value Addition To Agricultural Products
+
+It is necessary to develop agro-processing industries (big, medium and small) for value addition to agricultural produce in and around villages. This is the most crucial matter for adopting the method of diversification of crops in place of paddy-wheat rotation pattern in Punjab agriculture, the restoration and future development of Punjab agriculture and also for building a balanced and viable economy of Punjab.
+
+Punjab, with its food grains surplus, is quite fit for food-processing industries of various types. It is also suited for growing most of the horticultural crops, which, apart from their raw value, can be processed into various varieties of juices. This involves the creation of an adequate infrastructure for the export of processed foodstuff and fruit juices, including the availability of adequate power, setting up of cold storages, starting of processing facilities, like packaging, caning and bottling, freezing and dehydration to attain value-addition for food articles as well as fruits.
+
+Fresh vegetables and fruits can be supplied even in various parts of the country provided there is satisfactory arrangement of transport. They can also be sent to Europe though chartered flights. All this requires the dissemination of timely and proper information among the farmers. They would have to be informed about the prices of various types of fruits and vegetables prevailing in different markets in the country to enable them to choose the right selling point. Likewise, they would have to be supplied with the information about the prices of various outside markets in Europe through fax or phone. Here, the state government is required to play the desired role.
+
+To develop agro-industry on a sound footing, it is necessary to take the following steps:
+To give industry status to agro-industry
+To provide adequate funds for developing infrastructure by improving transport network and upgrading storage (including cold ones) and handling facilities for foodgrains, fruits and vegetables within a prescribed time to minimise post-harvest losses

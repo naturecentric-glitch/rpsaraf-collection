@@ -1,0 +1,26 @@
+## 8. For Changing Agrarian Structure
+
+A major constrain on agricultural equity (and also productivity) in Punjab is the continuously diminishing size of the landholdings. This makes them incapable of producing an income to meet the average needs of an ordinary family—thus turning them non-viable. At present, the total number of such holdings (with an area less than four acres) in the state is about two-third of the total land holdings, that is, two-third of farmers in the state are marginal and small farmers, living on subsistence level. If agricultural workers (mostly living below the poverty line) are added to them, they all make up over 80 percent of the rural population in Punjab.
+
+Given our general perspective, it is necessary to remove this constraint in a way that, on the one hand, makes our landholdings viable units (capable of using all modern means of production), and, on the other, safeguards the interests of the marginal and small farmers. This should, in our view, be achieved by preparing the marginal and small farmers (with units less than four acres) in different regions to restructure themselves into three broad types of agrarian sub-structures.
+
+(a) Private farms—with the productive capacity of 10 acres of irrigated, 2-crop land, varying according to the quality of land in different areas—may be formed by farmers having land adjacent to one another; or even by one small or marginal farmer having his 10 acres unit formed by securing the land on contract or lease basis from the small and marginal farmers. Such farms be given special farm subsidies on inputs used and investments made and low interest loans against mortgage of land as collateral. These units should be knitted into genuine marketing cooperatives to reduce their marketing cost and increase marketing gains.
+
+(b) Cooperative farms—with the productive capacity of 100 acres of irrigated, 2-crop land, varying according to the quality of land in different areas—may be formed by small and marginal farmers with the adjoining lands. Such farms should engage themselves both in the farming as well as marketing operations. It should be legally laid down that no farmer with a unit larger than 4-acre size would be allowed to become its member for enjoying institutional benefits. Experience shows that rich farmers often become dominant in these bodies and exploit them for their advantages. The labour will mainly be provided by the members on hired basis. Outside labour will be employed only in special cases. Cooperative farming should be based on a new law, which makes it a peoples-based movement and totally stops all sorts of bureaucratic interference.
+
+c) Contract cultivation should be promoted by the central and the state governments. By contract cultivation is meant cultivation of a specific crop by the small and marginal farmers under a contract with an industrialist (who needs a given special quality agricultural commodities for exports) or an agro-industrial unit working in their vicinity (requiring particular agricultural products for processing). This arrangement, on the one hand, ensures the ownership and the control of small and marginal farmers over their lands, and, on the other, enables them to become nearly viable. However, the contract cultivation can only become viable if the government (central or state) acts as a legal guarantor, ensuring the farmers that their interests would not be allowed to suffer at the hands of the big industrialists.
+
+The contract cultivation suits most to the cooperative farms and the 10-acre irrigated farms, formed by the small and marginal farmers. The contract cultivation can be operational in all crops, including medicinal plants, bio-diversity, agro-forestry and conservation. There are many areas where private and public sector industry can develop it. Already sugarcane and tobacco industries in India are engaged in contract cultivation. China, Thailand and many other countries have developed industry-agriculture linkage in many of their regions.
+
+d) As regards the rich and middle farm-holdings, their owners should be allowed to continue with their farming operations in the usual manner.
+
+e) As regards the agricultural workers, their miserable conditions demand the taking of certain ameliorative measures to improve their lot. These are:
+1. Fixation of minimum wages and its strict implementation.
+2. Resettlement of those landless who had earlier got lands under land reforms, bhoodan, gramdan, etc., but not settled yet.
+3. Vacant lands not earmarked for any public purpose should be allotted to the remaining landless.
+4. Social security for drinking water, education and health services.
+5. Implementation of a rural house site-cum-house construction scheme.
+6. Each agricultural worker to be ensured for Rs 50,000, with equal contribution from the concerned state and the centre.
+7. Old age pension scheme for agricultural workers.
+
+The restructuring of the agrarian structure on the above lines will make the agricultural process more productive and equitable.

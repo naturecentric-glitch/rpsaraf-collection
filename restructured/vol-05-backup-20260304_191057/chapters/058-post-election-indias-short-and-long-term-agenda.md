@@ -1,0 +1,117 @@
+## Post-Election India’s Short and Long-Term Agenda
+
+### I
+
+(1) The 10th general election, like the 9th one, has brought forth a Lok Sabha where no single party enjoys an absolute majority.
+
+(2) An unclear verdict, in our view, means that the Indian voter had not given a mandate to a single party. In other words, it implies that the Indian voter had refrained from endorsing any single party’s theme song as India’s national agenda and thus signalled to all major national parties for coordination in preparing an appropriate nation building model. Some may differ with our interpretation according to their various perceptions. But how do the matters stand?
+
+(3) Looking some 18 months back, the then NF government, supported by the BJP and the Left Front misread the reality of the hung 9th Lok Sabha as a mandate for anti-Congressism and thus adopted an all-out confrontationist style on major national issues. The result was the acceleration of tensions all-around among the people, within the ruling alliance partners and inside the ruling NF and the government’s own break-up.
+
+(4) The succeeding Chandra Shekhar government, supported by the Congress, while verbally stressing the need for a cooperative style, actually launched a subtle offensive against the NF-Left combine, on the one hand, and tried to appease the Congress and the BJP leadership, on the other. This style failed not only in evolving a national coordinated approach towards major issues, but also in preventing the sharpening of tension between the SJP and its main supporter, the Congress, and in halting government’s own downfall.
+
+(5) Previous to that, the five year rule of Rajiv Gandhi, the 2½ year government of Janata Party and the 14 year regime of Indira Gandhi, all based on conflictual modes, had failed to click on India’s national problems.
+
+(6) Naturally, the question arises as to why the confrontationist style—where the opposed viewpoint is silenced by hook or by crook—has been proving unproductive to handle our national issues. This, in our view, is due to three reasons. One, the confrontationist style is becoming irrelevant in a world where the interdependence of countries and consequently the globalisation of the major human problems (i.e., environment, nuclear weapons, war and peace, space, oceanography, depleting natural resources, etc.) demand new forms of cooperation for tackling contentious national and intra-national issues. Internationalisation, especially in the formative stage of the world community, is generally incompatible with the confrontationist style, commonly linked to the traditional historical approaches, like clanism, tribalism, casteism, communalism, racism, nazism, communism, nationalism, etc. Two, this style is unsuitable to handle our systemic troubles because, having been the specific methodology of authoritarianism and hegemonic Nehruvian model, it itself had made a major contribution in the generation of these troubles. Three, it is unfit to deal with our current problems because, being the principal style of our major national parties and their politics of power and vote bank, it has been already complicating our ongoing difficulties.
+
+(7) The confrontationist style has not been a peculiarity of our country alone. In almost all the third world countries, emerging out of the agrarian structures, it has been the chief operational mode of the concerned national parties—a mode hardly beneficial to nation building in our times, especially in the plural societies, like India. India’s national process is just short of the brink, as can be seen from the all-sided crisis, now engulfing our nation. Here, it is useful to remember that style is as important as the theory and the structure—each of which plays the main role with the other two in the complementary position at one time in a given process and all the three in combination constitute the totality of that process.
+
+### II
+
+(8) Now, learning from our own and other’s national experiences, will our major national parties bid farewell to their quarrelsome way? Will the ruling Congress get rid of its four decade old mindset regarding one-party dominated rule as an ideal democratic system? It is generally hard to shun the old ways of doing things. Only a thorough understanding of the utility of the new and the futility of the old coupled with a firm determination can enable one to cross the hurdle.
+
+(9) Apart from their confrontationist reflex, five major obstructions stand in the way of forging a national consensus among our major national parties. Firstly, their historical approaches—Congress’ Nehruvian socialism or Gandhian Hindu humanism, BJP’s integral Hindu humanism, Janata Dal’s Lohiaism, Left Front’s dialectical and historical materialism and SJP’s JP-brand socialism—differ with each other. Secondly, their concepts of nationalism adopt divergent approaches towards religion. The Congress national concept links the state with all religions and castes, particularly the majority one, according to the given situation. The BJP national concept accepts Hindutva versus the rest. The NF-Left Front concept recognises backward castes versus the advanced ones. The SJP is more or less near the Congress category. Thirdly, each one of the major national parties projects its own manifesto as the panacea for national ills and is in no mood to compromise on its respective slogans—like the Mandir, the Mandal, the one party rule stability, anti-foreign capital, pro-public sector, etc. Fourthly, the major national parties and their respective governments are generally dominated by power brokers and black money holders whose sole aim is to attain and retain power by fair means or foul. Fifthly, the over-inflated egos of the leaders of the various national parties continuously create dissensions among them. Sixthly, there has been a lack of well-informed public opinion which is often swayed by populism, communalism, casteism, obscurantism, etc.
+
+(10) Where will we go from here? Some indications are already available. The continuous ‘Draft Sonia’ campaign shows that the Congress coterie is fully conscious of maintaining its continuous stranglehold on structures of power. The Prime Minister’s first address to the nation indicates that the Nehruvian model—with a few changes in economic policy as enunciated by Rajiv Gandhi—will remain the sheet-anchor of the new Congress government. The weightage given to the Congress caucus in the cabinet formation denotes that the power brokers themselves have become the controllers of the government’s decision making process. The home minister’s statement on dialogue with the Kashmiri and Khalistani militants—demanding the laying down of their arms and their acceptance of the basic position of the Indian constitution before the negotiations expresses that the old Congress line of confrontation in Kashmir and Punjab will go on. The finance minister’s comment on the Indian economy, warning the people of tightening their belts without indicating the government’s economic policy priorities, reflects that the unproductive expenditure on the over-spent administration, loss bearing projects, populist schemes, etc., will continue to haunt our tottering economy. The BJP’s demagogic position on the issue of Babri Masjid and the first activity of the UP cabinet under the leadership of the BJP President, M.M. Joshi, to visit the disputed Ayodhaya Ram Mandir, demonstrates that the Masjid-Mandir dispute may again vitiate the communal atmosphere and cause tension between the UP and central governments. The JD hawkish group’s continuous flaunting of its Mandalised casteism under the label of social justice is likely to revive caste tensions in certain areas. The question of IMF loans and the rationalising of the public sector can create bad blood between the Congress government and the NF-Left combine.
+
+(11) These initial pointers, if allowed to move forward and develop into trends, are likely to further worsen our already critical national process.
+
+(12) Every process, however critical, is soluble—this is the general rule in nature as well as society. It may get resolved either by a positive or a negative way. India’s colonial process in 1947 was resolved through a minus calculus. The lessons of that tragic historical experience are always worth remembering, especially at a time of national crisis, like the present one.
+
+(13) As a matter of fact, the national crisis, we are today facing, is even more serious than the 1947 one. In one sentence, it may be summarised as chaos in our political process, bankruptcy in our economic process, degeneration in our cultural process and our country’s low rating in the international process. To halt this negative course of our national process, certain options are still available to us. The most appropriate one, in our opinion, is the internationalist democratic option which, in conformity to the world reality—i.e., the reality of globalisation born out of the phenomenon of the interdependence of countries—suggests an interdependent national democratic model for nation building. Corresponding to its nature, it is bound to be characterised by its own priorities.
+
+### III
+
+(14) The first priority of the interdependent national democratic model should be to uphold the internationalist democratic or rational humanist approach. That is, an approach which views all our national problems from the internationalist democratic angle—an angle visualising a ‘common future’ for all mankind and stressing the solution of all intra-national problems through dialogue and discussion.
+
+(15) The second priority of the interdependent national democratic model should be to find out proper solutions to India’s burning problems, i.e., the crisis in the balance of payments position; price rise; the ethnic secessionist movements in Kashmir, Punjab and Assam; the Babri Masjid-Ram Mandir dispute; and the Mandalised job reservation issue.
+
+(A) The crisis in the balance of payments position originating from the excess of our imports over our exports—is, in brief, a crisis of our lack of capital in the foreign domain, i.e., the lack of foreign exchange reserves with which we purchase our needed goods from the international market. It is the outcome of wrong economic policies pursued by various central governments over the years. The foreign exchange reserves can generally be procured through the following means: increasing exports; reducing imports; inviting direct foreign investment; repatriation from Indians abroad; selling our assets and borrowings. The first four means cannot provide instant relief. The fifth one is unproductive. So, the only viable alternative is to go in for IMF loan—soft as well as long term credit. Some of the conditions attached to the IMF loan, such as reduction in wasteful expenditure, stopping the fiscal imbalance, efficient and productive use of capital, liberalisation of the Indian economy, etc., are sound suggestions, worth implementing. The condition on devaluation, through irksome in normal economic health, is now a need of our seriously ailing economy, despite devaluation’s sick effects, like antibiotic drugs. The contentious condition concerning stoppage of all subsidies can be resolved by confining their application to the weaker sections alone.
+
+The precept of ‘tightening the belts’ should start from the top—where all ministers, MPs, MLAs, etc., should voluntarily make a 50% cut in their salaries and allowances—in order to motivate the people for sacrifices.
+
+The long-run solution to our balance of payments problem is to expand exports of manufactured goods and services and reduce exports, especially the petroleum products. To attain this goal, the first and foremost need is to remove the distortions of the Indian economy.
+
+(B) The problem of price rise too is a product of the inefficient management of our national economy.
+
+The immediate solution lies in ensuring a balance between the supply and demand of the essential commodities, stopping the rise in the administrative prices, providing better distribution facilities, using the existing laws to stop hoarding, smuggling, creation of artificial scarcity, etc., supervision of the price behaviour by joint committees consisting of official, producers’, sellers’ and consumers’ representatives at various levels and reducing the money supply.
+
+The long-term solution rests with the ending of the fiscal imbalance of the Indian economy.
+
+(C) The problem of the ethnic secessionist movements cannot be resolved, as shown by national and international experience, through armed force. Hence, the reasonable course for sorting out this problem lies in dialogue and negotiations.
+
+As regards Kashmir and Punjab, talks should be opened with all relevant groups, including the militants, on the basis of granting a meaningful autonomy to these two states (as envisaged in the 1950 and 1952 Delhi-Kashmir agreements). Also, the Kashmiris should be assured that if Pakistan agrees to an Indo-Pak confederation proposal, then autonomous Kashmir along with defence would constitute the two subjects to be managed by the confederal structure. Similar efforts should be made to handle the Assam question.
+
+(D) The issue of Babri Masjid-Ram Mandir dispute has already caused great harm to our intra-ethnic relations. Fresh efforts need to be made for its peaceful solution. Firstly, the contesting parties should, once again, be requested to settle the matter through mutual talks. Secondly, they should be persuaded to accept the judicial verdict, because, in a plural society, only judiciary can be a proper forum for resolving the intra-ethnic conflicts. And, thirdly, if no agreement is arrived at, a national referendum should be held whether India is to be a theocratic or secular state (a state not linked to any religion or caste and committed to protect all religious or ethnic institutions as they did exist in 1947).
+
+(E) The question of Mandalised job reservation for OBCs should be resolved through the economic criterion. This criterion should be applicable to all types of reservations, including the reservations for SCs and STs whose total reservation quota, however, should stand intact, i.e., 22.5 percent.
+
+The resolution of the above ethnic conflicts (C, D and E) will enable us to reduce our expenditure on central and state para-military forces, i.e., about Rs 2,000 crore, and provide us a peaceful social environment to put our whole energy into productive use. An interdependent world does not require intra-ethnic conflicts.
+
+(16) The third priority of the interdependent national democratic model should be to end all types of tensions with India’s neighbours, especially Pakistan and China. To do so, it is, firstly, necessary that India proposes to Pakistan a no war treaty along with the signing of the nuclear NPT. Secondly, it is necessary that India next suggests to Pakistan a dialogue on Kashmir and then puts forth the proposal for the setting up of an Indo-Pak confederation on an equal basis with defence and Kashmir as the two confederal subjects. Thirdly, it is necessary to start meaningful talks on the border dispute with China immediately. Fourthly, it is necessary to eliminate all irritants in our relations with Nepal, Bhutan, Sri Lanka, Bangladesh, etc. Later, the Indo-Pak confederation can be extended to the SAARC countries with their approval.
+
+The establishment of Indo-Pak confederation would end regional conflicts, stop arms race, strengthen democracy and socialism, weaken communalism, boost economic development, help in environmental improvement, etc.
+
+The settlement of Indo-Pak disputes and the border problem with China will enable us to reduce our defence expenditure by 50%, i.e., about Rs 10,000 crore—a great boost to India’s capital-starving economy.
+
+An interdependent world does not require a confrontationist foreign policy and thus diminishes the priority of defence.
+
+(17) The fourth priority of the interdependent national democratic model should be to modify our political system, now based on revivalist secularism and centralisation.
+
+As regards revivalist secularism (a big contributory factor in the perpetuating of communalism, casteism, etc.), it should be replaced by a genuine secularism which delinks the state from religion, caste, race, etc.
+
+As regards centralisation, India should, firstly, become a genuine federal union, i.e., a union of states with a centre having only four subjects, viz., foreign affairs, defence, currency and communications, along with residuary powers. Secondly, it should decentralise all decision making powers at all levels. Thirdly, it should introduce genuine electoral reforms, making the electoral process free from money and muscle power and communalism and casteism, namely, the state funding of all types of elections, the introduction of the method of election, based on proportional representation in the central and state legislatures and below that on the constituency basis; the securing of more than 50% of polled votes by a successful candidate; the granting of the right to recall in single member constituencies; the holding of an elective office only for two terms; the granting of the right of negative vote; etc.
+
+neighbours, especially Pakistan and China. To do so, it is, firstly, necessary that India proposes to Pakistan a no war treaty along with the signing of the nuclear NPT. Secondly, it is necessary that India next suggests to Pakistan a dialogue on Kashmir and then puts forth the proposal for the setting up of an Indo-Pak confederation on an equal basis with defence and Kashmir as the two confederal subjects. Thirdly, it is necessary to start meaningful talks on the border dispute with China immediately. Fourthly, it is necessary to eliminate all irritants in our relations with Nepal, Bhutan, Sri Lanka, Bangladesh, etc. Later, the Indo-Pak confederation can be extended to the SAARC countries with their approval. The establishment of Indo-Pak confederation would end regional conflicts, stop arms race, strengthen democracy and socialism, weaken communalism, boost economic development, help in environmental improvement, etc.
+
+The settlement of Indo-Pak disputes and the border problem with China will enable us to reduce our defence expenditure by 50%, i.e., about Rs 10,000 crore—a great boost to India’s capital-starving economy.
+
+An interdependent world does not require a confrontationist foreign policy and thus diminishes the priority of defence.
+
+(17) The fourth priority of the interdependent national democratic model should be to modify our political system, now based on revivalist secularism and centralisation.
+
+As regards revivalist secularism (a big contributory factor in the perpetuating of communalism, casteism, etc.), it should be replaced by a genuine secularism which delinks the state from religion, caste, race, etc.
+
+As regards centralisation, India should, firstly, become a genuine federal union, i.e., a union of states with a centre having only four subjects, viz., foreign affairs, defence, currency and communications, along with residuary powers. Secondly, it should decentralise all decision making powers at all levels. Thirdly, it should introduce genuine electoral reforms, making the electoral process free from money and muscle power and communalism and casteism, namely, the state funding of all types of elections, the introduction of the method of election, based on proportional representation in the central and state legislatures and below that on the constituency basis; the securing of more than 50% of polled votes by a successful candidate; the granting of the right to recall in single member constituencies; the holding of an elective office only for two terms; the granting of the right of negative vote; etc.
+
+Federalism and decentralisation will end the domination of power brokers and black money holders and give a genuine sense of participation to the people.
+
+Communalism, casteism, secessionism, etc., cannot be eliminated without changing revivalist secularism and centralisation.
+
+An interdependent world requires a genuine democracy having nothing to do with money and muscle power.
+
+(18) The fifth priority of the interdependent national democratic model should be to make the Indian economy highly productive and fairly equitable by removing all its distortions.
+
+The fundamental distortion is that, while the national economies have become interdependent, the Indian economy based on the two pillars of import substitution and state sector, continues to be inward oriented. The solution lies in making the Indian economy directed towards the global market through an economic strategy based on export promotion, liberalisation, open door policy towards the world capital, making the rupee a convertible currency, etc. In the new historical context of our world, the economic perspective or goal is not self-reliance but globalisation.
+
+The second important distortion is that our economic process is not in conformity with the ecological process. The solution lies in making the two processes interdependent.
+
+The third distortion is that the Indian economy is mainly guided by populism or vote bank politics rather than the economic rules. The solution lies in permitting the economic process to run according to sound economic principles.
+
+Other economic distortions include: fiscal imbalance; resources crunch; high capital/output ratio; high cost economy and low quality output; technological lag; low productivity; big disparities between the haves and have-nots; poverty, unemployment and price rise; unproductive expenditure, wastage, corruption and black money; etc. The solution lies in making the Indian economy democratic, competitive and efficient through conceptual, structural and methodological changes (for details, see page 439 of this volume: India’s Economic Agenda in the New Historical Era).
+
+(19) The sixth priority of the interdependent national democratic model should be to eradicate all types of communal, casteist, parochial sycophantic and corrupt norms of behaviour. To do so, it is necessary that the Indian education, art and literature cultivate a humanistic approach, good norms of behaviour and vocational training.
+
+(20) The seventh priority of the interdependent national democratic model should be to reject opportunist politics and uphold principled politics. Rejecting the opportunist politics means to reject all ideas and norms which breed opportunism and counter those persons who project such ideas and norms. Upholding the principled politics means to uphold rational ideas and norms and support those persons who stand for such ideas and norms.
+
+Efforts should be made to unite all the value based persons, irrespective of their party affiliations, on the basis of a common approach towards India’s major national priorities.
+
+This democratic unity—sometimes on one, sometimes on more and sometimes on all major national priorities—can take various forms and finally develop into a value based democratic movement—a foremost requirement of our country in the new historical era.
+
+s
+s
+s
+
+(21) The above short and long-term measures, if implemented, are likely to pull our national process out of the mire of negativism and put it on a positive course. The time is running out. Delay can be harmful for our national cause.
+
+27.06.1991

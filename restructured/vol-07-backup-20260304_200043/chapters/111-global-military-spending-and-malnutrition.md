@@ -1,0 +1,4 @@
+## Global Military Spending and Malnutrition
+Trade Union Record, 05.02.1985
+
+Global military spending in 1985 will reach the staggering amount of $ 1,000 billion, the head of the UN offices in Geneva said. At the same time, the number of seriously under-nourished people will rise from 450 million to 510 million in the next 5 years, reaching beyond 600 and 700 million by the end of the century. Malnutrition is expected to effect 1.3 billion people in the year 2000. The nightmarish increase in arms spending was using up resources of all kinds to the detriment of mankind global development, the environment, and the well-being of billions of people. The current nuclear arsenal of 50,000 bombs was equal to 16 billion tons of TNT or 3½ tons of high explosives for every man, woman and child. The arsenals of five nuclear powers together equalled a million Hiroshima bombs.

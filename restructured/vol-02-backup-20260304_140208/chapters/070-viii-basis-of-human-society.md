@@ -1,0 +1,3 @@
+## VIII. Basis Of Human Society
+
+Looking at the entire process of humankind’s bio-social evolution and a close study of natural and social sciences makes it evident that humankind has always existed as a part of the universal process of nature and has moved and changed due to a 2-sided interaction—that between nature (including the interactions among various natural processes) and human society and that within the human society itself among its different human social units (including the human social unit of the individual). This (i.e., the said concept) highlights two broad forces—that of nature and that of human society—for the existence, movement and change of human society.

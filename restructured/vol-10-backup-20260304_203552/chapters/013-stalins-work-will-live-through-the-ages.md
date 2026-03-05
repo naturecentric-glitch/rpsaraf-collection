@@ -1,0 +1,18 @@
+## Stalin’s Work will Live through the Ages
+March 1979
+
+This year marks the 100th birth anniversary of Stalin—an outstanding Marxist-Leninist of this epoch—who exerted a very powerful influence on the development of the communist movement both in the Soviet Union and the world.
+
+Stalin dedicated his entire life to the cause of Marxism-Leninism, proletariat, revolution and socialism. He began his revolutionary activities at an early age, and tempered and matured in the class struggle waged by the Bolsheviks under Lenin. With his revolutionary thinking and practical activity, he soon became one of the leading figures of the Russian Bolshevik Party and a close comrade-in-arms of Lenin. He made a great contribution to the triumph of the October Socialist Revolution and the building of socialism in the Soviet Union. He consistently implemented proletarian internationalism and persistently struggled for the strengthening of the international communist movement, both during the period of Comintern (1919-43) and of the Cominform (1948-53).
+
+Stalin’s contributions to the proletarian cause are innumerable. But the most outstanding one is that he defended Leninism, both in theory and practice, to the end and enriched it further. He waged uncompromising struggle against all types of renegades—Trotskyites, Bukharinites, Zinovievites, Browderites, Titoites and other swindlers. It was under his leadership that the Soviet and world people played the leading role in defeating Hitlerite fascism—raising the communist prestige skyhigh.
+
+As long as Stalin was alive, the basic principles of Marxism-Leninism—the leading role of the proletarian party, the dictatorship of the proletariat, the path of violent revolution, proletarian internationalism—were given full play by the proletarian parties everywhere. As a result, the dictatorship of the proletariat won brilliant victories in the Soviet Union, the proletarian revolution succeeded in many countries and the national liberation struggle forged ahead like a torrent—shaking the whole capitalist world.
+
+After Stalin’s death, the Khrushchev revisionists usurped the party and state leadership through a coup. They launched the most vicious attack against Stalin on the basis of slanders and false accusations. By doing so, their aim was to overthrow Marxism-Leninism and to pave the way for revisionism. Time has fully exposed their revisionist intrigue. But, despite the revisionist conspiracy, Marxism-Leninism stands as the beaconlight showing the way forward to the world people. Whatever the ups and downs on its path, it remains an ever-fresh, invincible and scientific doctrine to know and change the world.
+
+Today revisionism has split into various currents—the Yugoslav, Euro-Communist, Chinese and Russian—all of whom attack Stalin as the embodiment of Marxism-Leninism. So, the question of the attitude towards Stalin had been, and remains, an important question of principle and a line of demarcation between Marxism-Leninism and all varieties of revisionism. All the renegades furiously attack Stalin, while all the revolutionaries zealously defend him.
+
+The work of Stalin will live through the ages. It cannot be obliterated, because it has become an integral part of Marxism-Leninism. As long as world lives, Stalin’s work will be always remembered by the coming generations.
+
+In commemorating the 100th birth anniversary of Stalin, this journal calls upon all its active supporters and sympathisers to conscientiously learn from Stalin’s work, defend the purity of Marxism-Leninism by waging an uncompromising struggle against the principal class enemy through to the end.

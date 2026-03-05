@@ -1,0 +1,13 @@
+## US Imperialism Twists the Arm of Indira Comprador Clique
+
+Since 1969, when the ruling Indira comprador clique began to tilt towards Russian social imperialism, the relationship between this clique and US imperialism has not been a cordial one. It did not improve even when the Indira clique remained out of government during March 1977 to December 1979 due to US imperialism’s more favourable treatment of the then ruling Morarji comprador clique.
+
+After Indira clique’s reassumption of office in January 1980, the US ruling Carter clique has, through its special diplomatic envoys, economic and trade delegations and ‘important’ concessions (such as supplying the fuel for Tarapur atomic power plant), tried to halt the Indira clique’s inclination towards Russian social imperialism’s global policy, especially on the two important contemporary international questions of Afghanistan and Cambodia. But this has made no significant effect on the approach and functioning of the Indira clique which continues to broadly endorse the position of Russian social imperialism all along the line.
+
+Getting provoked at Indira clique’s ‘defiant’ behaviour, the Carter administration has now suddenly terminated the ongoing negotiations with the government of India on the application of the Multilateral Trade Agreement (MTA) concerning export subsidies and the countervailing duties. As a result of this decision, the US can henceforth levy the so-called countervailing duties on India’s exports even without the formal resort to the ‘injury test’, that is, whether these imports are causing serious damage to its domestic industries. Thus, India’s goods will become dearer and uncompetitive in the US markets and the trade gap will further widen against India’s interests.
+
+In contrast to this humiliating way of dealing with the pro-Russian comprador, the Indira clique, the imperialist Carter has been giving the most favourable treatment to its own agent, the Teng-Hua revisionist clique whose merchandise are free from all countervailing duties and can go to every US market without any let or hinderance.
+
+This imperialist action of the Carter clique is a usual part of its counter-revolutionary world strategy which, through intimidation, interference, intrigue, concession, aggression, etc., aims at the establishment of US world hegemony. It is like an arm-twisting of the Indira clique—a forewarning to the latter of further stringent imperialist measures in case it does not surrender before the US imperialist dictate. Also, it is nothing unusual for the Indira clique, because the comprador-revisionist cliques are habitual of imperialism’s insulting treatment.
+
+August 1980

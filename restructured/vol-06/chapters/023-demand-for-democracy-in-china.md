@@ -1,0 +1,17 @@
+## Demand for Democracy in China
+December 1986
+
+(1) The above demand is put forward by the Chinese students who have been holding demonstrations in Shanghai, Beijing and other big cities since November this year. These demonstrations have been the biggest expression of mass solidarity since 1976 when a big mass assembled in Beijing’s Tiananmen Square after the removal of wreaths placed there in honour of Prime Minister Zhou En-lai who had died in January that year.
+
+(2) Students have played a significant role in all major events of the 20th century in China—the 1911 democratic revolution, the May 1919 cultural movement (from which emerged the great Chinese leader, Mao Tse-tung), the 1949 peoples’ democratic revolution and the 1966 great cultural revolution.
+
+(3) Probably, four main reasons seem to have given rise to the current students’ demonstrations. Firstly, the transformation from a planned economy to a commodity one requires liberal changes in the state structure which, with minor alterations, continues to concentrate power in the Polit Bureau and Central Committee of the Chinese Communist Party (CPC). Secondly, the post-Mao Chinese leadership, in order to broaden its mass base, has propagated the slogan that there can be no modernisation without democratisation—thus giving the people, including the students, the clue for voicing their demands. Thirdly, the idea often expressed by the CPC that the state power is soon going to be handed over to the younger generation has stirred the privileged section of students into action for securing a better place in the new setup. Fourthly, the widened disparities created by the commodity economy have incited the under-privileged sections of students to express their pent-up grievances
+
+(4) For the present, the response of the authorities, unlike previous similar occasions has been one of conciliation and persuasion. They have not tried to use force at any place and time. The policy of restraint on the part of authorities springs from their perception that the student unrest does not demand the end of the communist rule. If ever that happens and the partial concessions fail to defuse the agitation, then the communist regime will crack down on the students and crush the agitation with full force.
+
+(5) How will the current students’ agitation in China end, nothing can be said in the light of present facts. If it ends in victory, it will give a boost to the movement for democracy in China. If it is suppressed, then the yearning for democracy, of which it itself is an expression, will go on till it finds another expression at the appropriate time.
+
+previous similar occasions has been one of conciliation and persuasion. They have not tried to use force at any place and time. The policy of restraint on the part of authorities springs from their perception that the student unrest does not demand the end of the communist rule. If ever that happens and the partial concessions fail to defuse the agitation, then the communist regime will crack down on the students and crush the agitation with full force.
+
+(5) How will the current students’ agitation in China end, nothing can be said in the light of present facts. If it ends in victory, it will give a boost to the movement for democracy in China. If it is suppressed, then the yearning for democracy, of which it itself is an expression, will go on till it finds another expression at the appropriate time. 
+December 1986

@@ -1,0 +1,10 @@
+## Indira Comprador Clique Bullies the Neighbours
+May 1981
+
+The above clique is again at its old game. This time, it has adopted its gunboat policy towards Bangladesh by threatening the latter’s naval patrol alleged to be proceeding to the New Moore island (a newly emerged land in the Bay of Bengal) which the said clique considers as its hereditary belonging. India’s official media has designated the Bangladesh action as one more step in its “sustained anti-India campaign”.
+
+This bullying posture has always been a characteristic style of the Indira clique. Since its latest accession to power in January 1980, it has continuously scared India’s neighbours one after the other. Last year, it first twisted the arm of Bhutan which has, by supporting the Pol Pot regime as opposed to the present Heng Samrin regime recognised by the Indira clique, taken a divergent line from this clique on the question of Cambodia. On this, India’s foreign secretary, T.N. Kaul, openly threatened Bhutan by the usual reiteration of India’s sovereignty over the latter. This big power chauvinist statement was condemned by the public opinion and press in Nepal which characterised it as being equally dangerous for Nepal. This too was resented to by the Indira clique and consequently India’s ambassador to Nepal lodged an official protest with the Nepalese government. Also last year, the Indira clique charged Pakistan of surreptitiously instigating communal riots in India. Recently, it has accused Pakistan of creating a war psychosis in the subcontinent.
+
+Encouraged by Russian social imperialism, the Indira clique is following a domineering line against India’s small neighbours. This is a reactionary line which harms the interests of the proletariat and labouring masses in India and serves those of Russian social imperialism and its economic and political blocs in India.
+
+May 1981

@@ -1,0 +1,124 @@
+## Future Of India And Pakistan Lies In Cooperation
+February 1995
+
+### I
+
+1. Is the traditional politics of cold war, followed by India and Pakistan in the post-1947 period, an answer to the problems faced by these two countries? The facts show that it has caused more problems than it has solved.
+
+2. One of the resultant problems has been the problem of armed conflict. The two countries have already fought three wars, while the fourth one seems to be lurking on the horizon. If, despite the international pressure, the two countries happen to go for another armed encounter, it will, with its nuclear dimensions, lead not only to unprecedented human and material destruction but also their destabilisation.
+
+The whole world is worried about the increasing tension between India and Pakistan. Of the nearly eighty actual and potential flashpoints in the world today, the Indo-Pak one occupies the number two position and falls under the most dangerous category. It has the potential of turning South Asia as the most unfortunate region of the world’s first nuclear war.
+
+3. The second problem resulting from the Indo-Pak politics of cold war has been the distortion of the development priorities of the two countries. Both have placed militarisation at the top of their national agendas. According to a rough estimate, India has spent about Rs 6,00,000 crore on its defence and the four wars it fought with the two neighbours—Pakistan and China (including Rs 1,000 crore spent on anti-LTTE operations in Sri Lanka, as 100 crore on sending military help to Maladivian government to overcome foreign sponsored trouble and the expenditure on the para-military forces in the past 47 years). Pakistan is estimated to have roughly spent Rs 2,50,000 crore on its defence and its three wars with India, in the same period. It can be imagined how much benefit would have occurred to the people of the two countries had even the one-third of that defence expenditure been spent on development by each government.
+
+Indian defence expenditure, on an average, formed over 20 percent of the post-1947 budgets (around 3.5 percent of its GDP), while that of Pakistan constituted about 30 percent of its budgets (around 3.5 percent of its GDP) in the same period. India has been daily spending about Rs 5 crore on its military operations in Jammu-Kashmir (including the expenditure on Siachen) for the last 5 years. Pakistan might have been incurring an expenditure of about Rs one crore daily on its Siachen operations and aid to Kashmiri militants. Obviously, this heavy military spending has been a severe strain on their respective meagre financial resources.
+
+As per the 1994 UNDP report, militarisation has been grievously hurting the Indo-Pak people. Funds needed to tackle social problems are diverted to buy arms although chances of dying from malnutrition and preventable diseases are 33 times greater than those of dying in a war of external aggression.
+
+While the two countries have been spending billions of dollars on arms for territorial security, personal and collective human security within their borders has been getting worse. Security has been related more to nation-states than to people. Yet security in daily human lives—security from the threats of hunger, disease, unemployment, crime, social conflict, political oppression and environmental hazards has always been an abiding concern of most people.
+
+Human security is not a concern with weapons, it is a concern with human life and dignity.
+
+India has since been the biggest arms importer in the Third World. Pakistan too comes in the list of big arms importing developing countries. It was arms imports of this extent and the galloping defence expenditure that made it imperative for India and Pakistan to negotiate more and more foreign borrowings and resort to bigger and bigger deficit financing. The burgeoning foreign debt necessitated for the securing of more loans in order to pay the annually rising interest payments. The increasing deficit financing has introduced inflationary spiral in their economies. The chronic inflation has, in turn, made the Indian and the Pakistani economies high cost economies, thus retarding their exports and causing their perpetual balance of payments crisis.
+
+Curtailing the defence expenditure has since become the essential need of the Indian and the Pakistani economies. According to expert opinion, the defence budgets of India and Pakistan are over-expended and need drastic pruning, taking into consideration their present security needs. But their politics of cold war rules out all options of curtailing their defence expenditures and opts for only perpetuating powerful military machines.
+
+Military expenditure has become an end in itself for India and Pakistan whose policies are, in turn, pushing the neighbouring countries into competitive expenditure on security.
+
+It would not be inaccurate to say that military expenditure has been one of the most important causes for their under-development. Because, it distorts all their priorities—political, economic, cultural, diplomatic, etc.
+
+4. The third problem resulting from the Indo-Pak politics of cold war has been the throttling of their bilateral trade, causing a great loss to their economies.
+
+From 1947 onwards, the trade between the two countries remained almost nil for four decades. A few years ago, it was worth Rs 150 crore. However, the actual trade between them through a third party (via Dubai, Singapore and smuggling, etc.) was to the tune of Rs 5,000 crore.
+
+Pakistan has plenty of sugar and fertilisers to export to India and in turn import from it wheat and cement. At official level, New Delhi and Islamabad together had identified some 400 items for trade purposes.
+
+If normalcy is restored in their tense relations, the Indo-Pak trade can, according to trading circles, go up to Rs 10,000 crore—thus immensely benefitting the economies and peoples of the two countries.
+
+5. The fourth problem resulting from the Indo-Pak politics of cold war has been the neglect of the question of human resources development in both the countries. Nearly bottom 40 percent and 30 percent of the total populations of India and Pakistan continue to live below the poverty line respectively. Perennial unemployment and chronic price rise have been continually increasing their burden. The poor of the two countries have waited too long to see better times. But the grandiose declarations about the poverty elimination made by the leaders of the two countries have always resulted in the diametrically different results. The absolute number of the poor in each country today exceeds its 1947 total population.
+
+essential need of the Indian and the Pakistani economies. According to expert opinion, the defence budgets of India and Pakistan are over-expended and need drastic pruning, taking into consideration their present security needs. But their politics of cold war rules out all options of curtailing their defence expenditures and opts for only perpetuating powerful military machines. Military expenditure has become an end in itself for India and Pakistan whose policies are, in turn, pushing the neighbouring countries into competitive expenditure on security. It would not be inaccurate to say that military expenditure has been one of the most important causes for their under-development. Because, it distorts all their priorities—political, economic, cultural, diplomatic, etc.
+
+4. The third problem resulting from the Indo-Pak politics of cold war has been the throttling of their bilateral trade, causing a great loss to their economies. From 1947 onwards, the trade between the two countries remained almost nil for four decades. A few years ago, it was worth Rs 150 crore. However, the actual trade between them through a third party (via Dubai, Singapore and smuggling, etc.) was to the tune of Rs 5,000 crore. Pakistan has plenty of sugar and fertilisers to export to India and in turn import from it wheat and cement. At official level, New Delhi and Islamabad together had identified some 400 items for trade purposes. If normalcy is restored in their tense relations, the Indo-Pak trade can, according to trading circles, go up to Rs 10,000 crore—thus immensely benefitting the economies and peoples of the two countries.
+
+5. The fourth problem resulting from the Indo-Pak politics of cold war has been the neglect of the question of human resources development in both the countries. Nearly bottom 40 percent and 30 percent of the total populations of India and Pakistan continue to live below the poverty line respectively. Perennial unemployment and chronic price rise have been continually increasing their burden. The poor of the two countries have waited too long to see better times. But the grandiose declarations about the poverty elimination made by the leaders of the two countries have always resulted in the diametrically different results. The absolute number of the poor in each country today exceeds its 1947 total population.
+
+With the rising population and the diversion of financial resources towards unproductive channels, the investments in education, health and other social services could not be made up to the desired limits. Whatever meagre amount had been employed, much of it has gone into corruption. All this had resulted in the deterioration of the social services, both qualitatively and quantitatively. Obviously, without the development of social services (i.e., drinking water, food, shelter, education, health, employment, etc.), no dent can be made into the poverty problem.
+
+According to the 1994 report of the UNDP, India ranks 136 and Pakistan 134 among the 173 countries on the “human development index” (a scale of measuring poverty, ignorance and disease) and both come under the category of the least developed countries.
+
+The 1993 UNDP report shows that the number of absolute poor in India was 423 million (or 49 percent), while it comprised 36 million (or 30 percent) in Pakistan. The literacy rate was 48.2 percent in India and 34.8 percent in Pakistan. The literacy rates of India and Pakistan continue to be the lowest in the world. By the turn of the century, India would have the largest number of illiterates in the world. About 70 million children in India and 11 million in Pakistan below the age of 5 years are malnourished. About 750 million people in India and 150 million in Pakistan are without adequate facility of sanitation. The number of those having no access to safe water was about 754 million in India and 60.9 million in Pakistan.
+
+India’s expenditure on education and health for the two year period 1988-90, as per the 1993 UNDP report, was 6.4 percent of its GDP, while its defence expenditure for the same period stood at nearly 8 percent of the GDP. The corresponding figures for Pakistan pertaining to the same years were 7.9 percent and 13 percent of its GDP.
+
+Some international agencies have, on the basis of their latest findings, disclosed that 55 percent of the South Asian people are poor as compared to 47 percent in sub-Saharan Africa and 20 percent in China. If the category of ‘extremely poor’ is taken into account, India’s percentage remains as high as 33 percent; China’s comes down to 8 percent and sub-Saharan Africa’s to 30 percent.
+
+6. The fifth problem resulting from the Indo-Pak politics of cold war has been the criminalisation of the political processes of the two countries respectively. The various forms of criminalisation include: the entry of criminals in the political process, the increasing politician-police-criminal nexus, emergence of power brokers and extra-constitutional centres, all-pervading corruption, the violation of the rule of law by the people in authority.
+
+About 10 percent of the legislators in the country are estimated to be composed of shady elements of various hues. The entire power is mediated by various types of power brokers and extra constitutional centres at different levels who claim proximity to the ruling party’s top leaders.
+
+Most of the political activity is carried out with black money, generated by crime. All legislators begin their careers with an act of perjury so far as they tender their false election expense accounts to the returning officers. In every state, politician-police-criminal bands operate with impunity. In Himachal Pradesh, UP, Madhya Pradesh and Assam, it exists between politicians, police and timber contractors who have illegally felled millions of hectares of forest. In South Bihar, it is run through the coal transport mafias. In Gujarat, Karnataka, Andhra Pradesh, Maharashtra and elsewhere through illicit liquor distillers, in big cities through real estate dealers, drug traffickers and smugglers and in the countryside through dacoits and goondas who use their gangs to rig elections. Almost everyone who can supply money or muscle power to help a politician win an election acquires an honourable position and gets immunity from the law for any wrong doing. The unending series of scams, scandals and swindles have served to reinforce the conviction that those in power are locked in this single pursuit, always trying to lend a measure of legitimacy to fraud and wheeling-dealing.
+
+### II
+
+7. The record of the past 47 years shows that the politics of cold war has, with its damaging implications and imperatives, produced highly negative results for both the people of India and Pakistan. This record is so disgusting that not even the cold war operators of the two countries can justify it by any standard. Each side rationalises it by saying that the confrontationist course has been thrust upon it by the other party and that there is no other option before it. The main opinion makers—the mainstream political parties, media, intelligentsia, fundamentalist forces (religious, economic and political), etc.—continue to promote this path. The result is that the majority of people in both countries remain influenced by the cold war politics. But unless this politics is eliminated root and branch, the day by day worsening problems of India and Pakistan cannot be resolved.
+
+### III
+
+8. Where does lie the root of the politics of cold war?
+
+9. The underlying cause resides in the national theories of the two countries—the pan-Islamic theory of Pakistan (which makes all non-Muslim groups and all Muslim outgroups—Shias, Ahmadias, Zikris, etc.—like second class citizens as has been the case in Pakistan) and the majoritarian Indian nationalism (which, while verbally conceding equal rights to the minorities, actually discriminates against them as has been happening in India). It were these fundamentally different principles of Hindu and Muslim nation building theories—one propounded by M.K. Gandhi and the other by M.A. Jinnah—that resulted in the disruption of building a common and single national movement in pre-1947 India, put the Hindu and the Muslim communities on a confrontationist path and finally brought about the 1947 partition of India.
+
+10. The short-term cause of the cold war politics rests with the Jammu-Kashmir problem—a problem, which having arisen from the 1947 partition, given rise to the continuous Indo-Pak hostility and caused three Indo-Pak wars, remains one of the biggest flashpoints in the world. India’s Jammu-Kashmir case rests on the argument that the state, having constitutionally and legally acceded to India, forms an inalienable part of the Indian Union, while Pakistan contends that, having arisen from the 1947 partition, marked by a Muslim tinge and running as a conflict between India and Pakistan for all the time, it is a dispute.
+
+11. The above stated two opposed conceptions on nationalism and Jammu-Kashmir have generated two different visions of India and Pakistan respectively. The Indian vision has been holding that, due to inter-ethnic and intra-religious tensions, a second version of the Bangladeshi experiment is going to be repeated in Pakistan, sooner than later and hence India should firmly facilitate the ongoing disintegrating process in Pakistan. The Pakistani vision has been maintaining that India cannot, because of its communal, casteist, ethnic and lingual conflicts, hold together for long and that soon its inherent imbalances will torn it asunder and thus Pakistan should necessarily help the continuing destabilising process in India.
+
+12. It is this vision that has given rise to the policy of cold war on both sides—a policy that knows no bounds and continues unabated. The continuity of this vision and its related policy for so long has resulted in the conditioning of a confrontationist mindset in the two rival countries. If this vision and its related policy continue, it can drag the two countries towards one of the two possibilities—either to a fourth Indo-Pak war with its nuclear dimensions or the destabilisation of the two countries due to accumulated external and internal tensions. Each of the two possibilities is frightening and can extract a very high price from the people of India and Pakistan.
+
+### IV
+
+13. To part with an old mindset is not an easy task. Because, it has far reaching implications. It means to give up not only an attitude or frame of mind but also its theory, vision, style and structure. If these social factors happen to be ruling phenomena, then it also means to part with the privilege of authority. And in the present consumerist and acquisitive culture, only rare persons would opt for principle instead of power or office.
+
+14. The discarding of an old mindset by a community generally occurs by adopting a whole set of new agenda in place of the old one. This shift is preceded by a change in peoples psyche which forms the basis of a fundamental social transformation. The change in public psyche in favour of a new agenda, sometimes results in systemic collapse (e.g., the Soviet Union), or a leadership change, either peacefully or violently (as in Czechoslovakia and Romania). Thus, in order to end the Indo-Pak politics of cold war, the most important task facing all democratic and sensible people in India and Pakistan is to bring a change in public psyche by motivating and mobilising the masses in favour of a new social agenda.
+
+### V
+
+15. In the post-cold war situation when the different countries of the world are taking peace initiatives to resolve their internal and external conflicts, both Indian and Pakistani advocates of the cold war politics are, instead of winding up their confrontationist wares, attempting to renew their respective cold war policies by new modifications. A sizable anti-Pak section is, by emphasising India’s future with the US, propagating for a strategic alliance with US. Another faction (mainly Left and its allies) is pleading for closeness with China or with both China and Russia. The fundamentalists are putting forth an independent course of development on traditional lines, claiming to build the country strong through military power.
+
+16. All these viewpoints ignore two international ground realities. One is that no country is, in the post cold war period, likely to adopt a partisan approach on any festering bilateral dispute (contrary to the case in the cold war days) and is generally expected to take a stand on the basis of its own interests. This is why India is not, in view of its image of a cold warrior, considered fit for Security Council membership and why Pak is being discarded by its traditional allies—US, China, Iran, etc.—on the Jammu-Kashmir question. The other is that the economic strength has, in the post-cold war period, acquired relatively more respectability than the military power among the nations of the world.
+
+17. The new world situation is not congenial to any country which resorts to strong arm tactics and military building.
+
+18. Thus, the cold war politics, while harming the internal development of any country, does not help it even on the international scale.
+
+### VI
+
+19. The future of India and Pakistan depends on their adoption of realistic agendas respectively. They need to be based on two prevailing realities. One is that the post-1947 national processes of both India and Pakistan started from an agenda of confrontation and still that agenda remains to guide them. Thus, the primary task facing the two countries is to rectify the distortion in their respective national processes. The other is that the newly emerged interdependence of countries and the newly found environmental imbalance caused by the ignorance of man, demands the working out of a new concept of social development.
+
+### A
+
+20. The first reality requires that the politics of cold war pursued by India and Pakistan be ended. Here, the two main questions, i.e., the Jammu-Kashmir problem and the issue of minorities in each country, that have marred the post-1947 Indo-Pak relations, be properly addressed.
+
+21. As regard the Jammu-Kashmir problem, the most reasonable and viable solution (that takes into account the public aspirations and moods and the present and future interests of the people of India, Pakistan and Jammu-Kashmir) is the granting of full autonomy to each of the eight ethnic-regional groups in both parts of the state under a joint Indo-Pak control which should hold only state’s defence, foreign affairs and currency.
+
+22. As regards the problem of minorities, the two countries should for the time being, make a joint pledge ensuring equal rights to the former and to look into and remedy the complaint of discrimination. As a long-term measure, either the SAARC or a joint Indo-Pak-Bangladesh minorities’ commission, be created to safeguard the minorities’ rights. A closer cooperation between India and Pakistan on the basis of Jammu-Kashmir would lead to the ending of regional conflicts, stopping of arms race, strengthening of democracy, boosting of economic development, improving of environment, etc., in all the countries of South Asia and open the gate of their social progress.
+
+### B
+
+23. The second reality asserts that the new concept of social development, basing itself on the fundamental principle of sustainability, should, on the one band, strive to restore balance between nature and man, and on the other establish harmony between different social units of mankind by removing all social barriers (i.e., national, racial, ethnic, religious, lingual, gender, socially unequal).
+
+24. As regards the restoring of balance between nature and man, this would call for a complete change in man’s entire approach and practice towards nature. Every type of human activity is to be related to the protection and conservation of nature and any human action causing distortion in nature strictly forbidden. A mechanism from the international down to the village level in which the entire mankind is, in varying degrees, involved, be worked out by the UN Commission on Environment and Development.
+
+25. As regards the establishing of harmony between different human social units, this would require at least five main steps. The first step is to seek a new concept of economic or material development which places equal emphasis on the maximisation of productivity within sustainable limits and on its proper distribution.
+
+26. The second step is to establish equity within countries and between countries. But it is an equity in a fair distribution of resources and products and not equity in equal distribution. This would require the ending of all types of inequality. The third step is to change the concept of security from military to social security. This would require a system of collective armed security for each country either on a regional or global basis, leading to curtailment of expenditure on national defence. The fourth step is to elaborate a new partnership between the developed and the developing countries on a sharing of world resources on a fair and proper basis. The fifth step is to update the UN structure for the management of global issues.
+
+27. These steps make it imperative for all the nations to cooperate with each other and solve all disputes through a cooperative spirit.
+
+### VII
+
+28. What we need to keep in view today is the fact that all nations are, in varying forms, moving towards a partnership—finally leading to the emergence of a single world community. The sooner India and Pakistan give up the 1947 mental blockade and the sooner they catch hold of the reality of their common future, the better for the people of India, Pakistan and the world.
+
+29. Some one may ask: Is it an opportune time to take up the issue of Indo-Pak relations which are at their nadir during the past two decades? Perhaps, it is the most appropriate time, because one extreme gives rise to its opposite.
+
+20-02-1995

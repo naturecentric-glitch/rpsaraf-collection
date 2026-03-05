@@ -1,0 +1,71 @@
+## Key Points in Our Present Mass Explanation
+
+(1) The above question arises from the quickly changing political scene in India—a trend which began in March this year, has got accelerated by the outcome of the Haryana assembly elections and continues in full swing.
+
+(2) Briefly, this quickly changing political scene is that the recent exposure of the weaknesses of the Indian social order (namely, constitutional crisis; corruption scandals; growing fundamentalism and terrorism; worsening law and order situation, particularly in Punjab; rising prices and mounting unemployment; centre’s increasing imposition on the rights of the states; enhanced tension between India and its neighbours; defeat of the Congress-I in recent assembly elections; Rajiv Gandhi’s bureaucratic and authoritarian behaviour, etc.) have shaken the existing Indian state, government, ruling party and its leadership—leading to the sharpening of struggle between various political forces.
+
+On the one hand, it has ignited the latent struggle inside the Congress-I and, on the other, accelerated the contention between the Congress-I and the traditional opposition parties. In this two-sided struggle, the ruling Rajiv group is being confronted by the newly emerging V.P. Singh Congressite group, on the one side, and by the traditional opposition groups, on the other. The Rajiv group is being openly supported by one superpower, i.e., Russia, which wields a great political influence among the two Indian Communist Parties, while it is being clandestinely opposed by the other superpower, i.e., the US, which is secretly counselling the pro-US elements, scattered among various political parties, to come together in opposition to the ruling Rajiv group. Among the masses, the Rajiv group is fastly getting isolated; the V.P. Singh Congressite group is rapidly gaining mass support, while the opposition groups have lacked in taking a joint initiative due to continuous political bickering among them. The Rajiv group continues to command a majority in Parliament; the V.P. Singh Congressite group has so far succeeded only in rallying a small number of Congress-I MPs, while the opposition groups constitute about l/5 of the Lok Sabha’s total strength. Thus, despite Rajiv group’s mass isolation and moral degradation, its legal position, for the time being, remains secure.
+
+The lacking in the present situation—which has prevented the masses in openly coming out against the Rajiv group—is that there is no viable alternative to replace the latter. While the V.P. Singh Congressite group goes on chanting the Congress hymns, the opposition groups remain divided on the degree of their unity and its organisational shape (including personality conflicts). The non-left parties stress a confederation of all opposition groups on the basis of a minimum programme, but the left parties emphasise an issue to issue unity and consider the confederation idea as undesirable and impracticable. The CPM politbureau, in its June 7-8 meeting, stated that ‘‘the reality which cannot be ignored is that, while the left and other secular opposition parties agree on a number of issues on which united action is possible, their perceptions are different on vital questions of policy.”
+
+Whatever may happen—whether the V.P. Singh Congressite group gains the upper hand in its struggle against Rajiv group or some other Congress leader replaces Rajiv or the latter opts for a mid-term poll and whether the traditional opposition groups unite into one confederation or constitute two broad alliances (namely, the left and the non-left)—a new balance of forces is going to replace the old in the coming days.
+
+(3) In this rapidly changing political scene, it is necessary for us to explain our political approach towards diverse new and old political forces and political problems now facing the Indian people and include the following key points in our mass explanation.
+
+Firstly, it is necessary to explain the real cause of the present crisis which, in our view, is a product of both the long-term and short-term causes. The long-term causes are concerned with history and constitution.
+
+Historically, the post 1947-India is a creation of the communal division of united India into two states, India and Pakistan. This communal birthmark of the Indian state, despite its subsequent secular declarations, continues to reflect, off and on, in its discriminatory behaviour towards the minorities.
+
+Constitutionally, the Indian state is characterised by the centralisation of authority—resulting in political authoritarianism, economic concentration and cultural chauvinism. The short-term
+
+majority in Parliament; the V.P. Singh Congressite group has so far succeeded only in rallying a small number of Congress-I MPs, while the opposition groups constitute about l/5 of the Lok Sabha’s total strength. Thus, despite Rajiv group’s mass isolation and moral degradation, its legal position, for the time being, remains secure.
+
+The lacking in the present situation—which has prevented the masses in openly coming out against the Rajiv group—is that there is no viable alternative to replace the latter. While the V.P. Singh Congressite group goes on chanting the Congress hymns, the opposition groups remain divided on the degree of their unity and its organisational shape (including personality conflicts). The non-left parties stress a confederation of all opposition groups on the basis of a minimum programme, but the left parties emphasise an issue to issue unity and consider the confederation idea as undesirable and impracticable. The CPM politbureau, in its June 7-8 meeting, stated that ‘‘the reality which cannot be ignored is that, while the left and other secular opposition parties agree on a number of issues on which united action is possible, their perceptions are different on vital questions of policy.”
+
+Whatever may happen—whether the V.P. Singh Congressite group gains the upper hand in its struggle against Rajiv group or some other Congress leader replaces Rajiv or the latter opts for a mid-term poll and whether the traditional opposition groups unite into one confederation or constitute two broad alliances (namely, the left and the non-left)—a new balance of forces is going to replace the old in the coming days.
+
+(3) In this rapidly changing political scene, it is necessary for us to explain our political approach towards diverse new and old political forces and political problems now facing the Indian people and include the following key points in our mass explanation.
+
+Firstly, it is necessary to explain the real cause of the present crisis which, in our view, is a product of both the long-term and short-term causes. The long-term causes are concerned with history and constitution. Historically, the post 1947-India is a creation of the communal division of united India into two states, India and Pakistan. This communal birthmark of the Indian state, despite its subsequent secular declarations, continues to reflect, off and on, in its discriminatory behaviour towards the minorities. Constitutionally, the Indian state is characterised by the centralisation of authority—resulting in political authoritarianism, economic concentration and cultural chauvinism. The short-term causes comprise of Rajiv group’s anti-people policies—breeding poverty, price rise, unemployment, etc., its snobbish behaviour towards the President, administrative services, Congress-I leaders and workers, opposition parties, common people, etc., and its shielding of corruption, bribery, etc.
+
+Secondly, it is necessary to explain that mass interests would further advance if the ruling Rajiv group is replaced by any other group, be it V.P. Singh Congressite group or some other formation of the traditional opposition groups. Its replacement would to some extent lead to the weakening of the forces of authoritarianism, bureaucratism and hereditary rulership. The group coming to the top is likely to take certain positive measures in order to consolidate its mass position. In this regard, we should raise the demand that, in view of mass doubt about Rajiv’s integrity, he should seek a fresh mandate from the people.
+
+Thirdly, it is necessary to explain that mass interests would be better served if a viable national alternative comprising of all the groups opposed to the ruling Rajiv group comes into being. Still if two or three alliances opposed to the ruling Rajiv group emerge, the masses should back up the alliance which stands for the broadest possible unity and is based on a more democratic minimum programme. In no case should they support an alliance whose any action, direct or indirect, helps the ruling Rajiv group in retaining political power.
+
+Fourthly, it is necessary to explain that mass interests would become more secure if the masses become fully aware of their demands which they should project as the programmatic basis for opposition unity or as the action plan for any national alternative. These demands are given at the end of this article.
+
+Fifthly, it is necessary to explain that the long-term interests of the Indian people and the basic problems facing the world people can be properly resolved by establishing an international democracy in place of the present national democracy (advocated by the nationalist parties) which is unable to solve the basic world problems, including those of India.
+
+July 18, 1987
+
+---
+
+## Mass DeManDs
+
+1. Establishment of peoples’ control and the ending of bureaucratic set-up by making the administrative services responsible to the popularly elected peoples’ organs from the village, tehsil and district to the central level.
+2. Provision of the constitutional right to work, the right to need based wage, the right to maintenance in old age and also in the case of sickness or complete or partial disability, the right to have 35 hours working week, the right to housing and legalisation of all unauthorised Mazdoor Bastis, the right to free universal education up to the secondary stage, the right to have free medical aid.
+3. Giving of all democratic rights to the services (also police), including the right to participate in political activities and to stand for election to all elected bodies.
+4. Giving of trade union rights to the armed forces.
+5. Participation of the elected representatives of workers in the management, both in the state and private sectors.
+6. Reorganisation of the agrarian sector with the help of elected committees composed of agricultural labourers and poor peasants, liquidation of usurious loans, insurance of crops, proper prices of agricultural products, modernising of the agrarian sector through various technological and organisational changes and ending of all forms of bondage in this sector.
+7. Abolition of social disabilities from which scheduled castes and tribes suffer and making of social oppression cognisable and punishable by law.
+8. Safeguarding of the land, forest and cultural rights of the tribals.
+9. Ending of all discrimination against religious minorities.
+10. Developing of the literature, art and culture of every nationality towards international brotherhood and ensuring of better living conditions for workers of literature, art, culture, science, etc., abolition of all restrictions on cultural activities excepting the obscene culture.
+11. Development of all languages in India, recognition of English and Hindi as twin official languages at the centre and the respective state languages in the states and the acceptance of the right to receive education in mother tongue.
+12. Giving of wider political, economic and cultural powers to the states.
+13. To reconstitute states on the linguistic basis and solve the problem of their boundary disputes by applying the twin principles of contiguity and the village as a unit.
+14. Fixing of the voting age at 18 years; every voter to have an identity card; expenditure of all contesting candidates in every type of election—parliamentary, assembly, corporation, municipality, town area, panchayat—to be borne by the election commission and the introducing of the right to recall of elected representatives by the majority of electors.
+15. Ensuring the independence of judiciary by introducing the method of election of judges by the people for a period of 10 years and providing simple, cheaper and speedier justice.
+16. Handing over of broadcasting and telecasting operations to an autonomous body, free from the government control.
+17. Abolition of all such laws (e.g., MISA, ESMA, Anti-Terrorist Act, Disturbed Areas Act, etc.) and all such clauses of the CrPC (e.g., 144) which impose restrictions on the liberties of the people; prohibition to use clauses 107/151 of the CPC against the political workers; stopping of mail interceptions and telephone tappings by the state intelligence agencies; no arrest except by a court warrant; release of all types of political detenues; withdrawal of all pending cases and arrest warrants against political and trade union workers; abolition of capital punishment.
+18. Reforming of the jail system with a view to make prisoners as better citizens.
+19. Provision of equal rights to all citizens, irrespective of sex, creed, race or nationality.
+20. Developing of capital by making it more efficient, democratic and productive.
+21. Modernisation of the industrial sector.
+22. Reorganisation of the present tax system by proceeding from the principle of capacity to bear the burden.
+23. Implementation of an effective price policy in the interests of the common people.
+24. Establishment of a confederation of the SAARC countries, especially of India, Pakistan, Bangladesh, Nepal and Bhutan.
+25. Ensuring of equal status to all nation-states, big or small, in the existing international bodies (such as UNO and its agencies) as well as in any future international set up; ending of the veto powers vested in the five permanent members of the security council.
+26. Working for world peace and the establishment of a world system of collective security under which all countries can live in peace and justice.
+27. Upholding of human rights everywhere in the world.

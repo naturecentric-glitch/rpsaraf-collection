@@ -1,0 +1,460 @@
+{
+  "volume_number": 8,
+  "total_pages": 422,
+  "total_words": 165051,
+  "total_articles": 75,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "COLLECTED WORKS OF R.P. SARAF (Volume VIII)",
+      "filename": "001-collected-works-of-rp-saraf-volume-viii.md",
+      "word_count": 28
+    },
+    {
+      "chapter_number": 2,
+      "title": "COLLECTED WORKS OF R.P. SARAF (Volume VIII)",
+      "filename": "002-collected-works-of-rp-saraf-volume-viii.md",
+      "word_count": 38
+    },
+    {
+      "chapter_number": 3,
+      "title": "F O R E W O R D",
+      "filename": "003-f-o-r-e-w-o-r-d.md",
+      "word_count": 1265
+    },
+    {
+      "chapter_number": 4,
+      "title": "C O N T E N T S",
+      "filename": "004-c-o-n-t-e-n-t-s.md",
+      "word_count": 707
+    },
+    {
+      "chapter_number": 5,
+      "title": "From A Revolutionary Viewpoint to Proletarian Viewpoint",
+      "filename": "005-from-a-revolutionary-viewpoint-to-proletarian-viewpoint.md",
+      "word_count": 7696
+    },
+    {
+      "chapter_number": 6,
+      "title": "The First Congress of the Proletariat Party",
+      "filename": "006-the-first-congress-of-the-proletariat-party.md",
+      "word_count": 9632
+    },
+    {
+      "chapter_number": 7,
+      "title": "Party Manifesto",
+      "filename": "007-party-manifesto.md",
+      "word_count": 995
+    },
+    {
+      "chapter_number": 8,
+      "title": "Party Rules",
+      "filename": "008-party-rules.md",
+      "word_count": 2144
+    },
+    {
+      "chapter_number": 9,
+      "title": "19 February 1983",
+      "filename": "009-19-february-1983.md",
+      "word_count": 59
+    },
+    {
+      "chapter_number": 10,
+      "title": "The Practice and Theory of Stalinism and Mao Tse-tung Thought",
+      "filename": "010-the-practice-and-theory-of-stalinism-and-mao-tse-tung-thought.md",
+      "word_count": 2110
+    },
+    {
+      "chapter_number": 11,
+      "title": "The Present Situation and the Policy of the Proletariat Party",
+      "filename": "011-the-present-situation-and-the-policy-of-the-proletariat-party.md",
+      "word_count": 232
+    },
+    {
+      "chapter_number": 12,
+      "title": "A Brief Review of the Communist Movement in India",
+      "filename": "012-a-brief-review-of-the-communist-movement-in-india.md",
+      "word_count": 83
+    },
+    {
+      "chapter_number": 13,
+      "title": "The Historical Background of Our Party",
+      "filename": "013-the-historical-background-of-our-party.md",
+      "word_count": 59
+    },
+    {
+      "chapter_number": 14,
+      "title": "The General Tactics of Our Party",
+      "filename": "014-the-general-tactics-of-our-party.md",
+      "word_count": 1793
+    },
+    {
+      "chapter_number": 15,
+      "title": "Proceedings of the Congress",
+      "filename": "015-proceedings-of-the-congress.md",
+      "word_count": 6570
+    },
+    {
+      "chapter_number": 16,
+      "title": "Programme of the Proletariat Party",
+      "filename": "016-programme-of-the-proletariat-party.md",
+      "word_count": 6456
+    },
+    {
+      "chapter_number": 17,
+      "title": "General Tactics of the Proletariat Party",
+      "filename": "017-general-tactics-of-the-proletariat-party.md",
+      "word_count": 690
+    },
+    {
+      "chapter_number": 18,
+      "title": "Manifesto of the Proletariat Party in India",
+      "filename": "018-manifesto-of-the-proletariat-party-in-india.md",
+      "word_count": 2728
+    },
+    {
+      "chapter_number": 19,
+      "title": "The Present Situation and Policy of the Proletariat Party in India",
+      "filename": "019-the-present-situation-and-policy-of-the-proletariat-party-in-india.md",
+      "word_count": 1342
+    },
+    {
+      "chapter_number": 20,
+      "title": "Rules of the Proletariat Party in India",
+      "filename": "020-rules-of-the-proletariat-party-in-india.md",
+      "word_count": 3947
+    },
+    {
+      "chapter_number": 21,
+      "title": "A Brief Review of the Communist Movement in India",
+      "filename": "021-a-brief-review-of-the-communist-movement-in-india.md",
+      "word_count": 1857
+    },
+    {
+      "chapter_number": 22,
+      "title": "Historical Background of the Proletariat Party in India",
+      "filename": "022-historical-background-of-the-proletariat-party-in-india.md",
+      "word_count": 621
+    },
+    {
+      "chapter_number": 23,
+      "title": "On the Practice and Theory of Stalinism and Mao Tse-tung Thought—Approach of the Proletariat Party",
+      "filename": "023-on-the-practice-and-theory-of-stalinism-and-mao-tse-tung-thoughtapproach-of-the.md",
+      "word_count": 11309
+    },
+    {
+      "chapter_number": 24,
+      "title": "Three Interrelated Strategic Tasks—Party Building, Winning Over Proletarian Majority and Forming Broadest Possible United Front",
+      "filename": "024-three-interrelated-strategic-tasksparty-building-winning-over-proletarian-majori.md",
+      "word_count": 748
+    },
+    {
+      "chapter_number": 25,
+      "title": "Role of Inefficiency in Russia’s Economy",
+      "filename": "025-role-of-inefficiency-in-russias-economy.md",
+      "word_count": 1231
+    },
+    {
+      "chapter_number": 26,
+      "title": "Russian Ruling Party’s Words and Deeds",
+      "filename": "026-russian-ruling-partys-words-and-deeds.md",
+      "word_count": 708
+    },
+    {
+      "chapter_number": 27,
+      "title": "Challenge to US Hegemony in Central America",
+      "filename": "027-challenge-to-us-hegemony-in-central-america.md",
+      "word_count": 1180
+    },
+    {
+      "chapter_number": 28,
+      "title": "China’s Ailing Economy",
+      "filename": "028-chinas-ailing-economy.md",
+      "word_count": 394
+    },
+    {
+      "chapter_number": 29,
+      "title": "Williamsburg Summit of Seven Big Imperialist Powers",
+      "filename": "029-williamsburg-summit-of-seven-big-imperialist-powers.md",
+      "word_count": 627
+    },
+    {
+      "chapter_number": 30,
+      "title": "Sixth UN Conference on Trade and Development",
+      "filename": "030-sixth-un-conference-on-trade-and-development.md",
+      "word_count": 1245
+    },
+    {
+      "chapter_number": 31,
+      "title": "Imperialist Control of the “Third World” Trade",
+      "filename": "031-imperialist-control-of-the-third-world-trade.md",
+      "word_count": 480
+    },
+    {
+      "chapter_number": 32,
+      "title": "Imperialist Control of the “Third World” Finance",
+      "filename": "032-imperialist-control-of-the-third-world-finance.md",
+      "word_count": 664
+    },
+    {
+      "chapter_number": 33,
+      "title": "The New International Economic Order",
+      "filename": "033-the-new-international-economic-order.md",
+      "word_count": 846
+    },
+    {
+      "chapter_number": 34,
+      "title": "US and Russia are Endangering Mankind’s Existence",
+      "filename": "034-us-and-russia-are-endangering-mankinds-existence.md",
+      "word_count": 632
+    },
+    {
+      "chapter_number": 35,
+      "title": "Militarisation Damaging US Economy",
+      "filename": "035-militarisation-damaging-us-economy.md",
+      "word_count": 363
+    },
+    {
+      "chapter_number": 36,
+      "title": "Kurd National Movement",
+      "filename": "036-kurd-national-movement.md",
+      "word_count": 327
+    },
+    {
+      "chapter_number": 37,
+      "title": "Kurd National Movement",
+      "filename": "037-kurd-national-movement.md",
+      "word_count": 532
+    },
+    {
+      "chapter_number": 38,
+      "title": "FRETILIN’s Heroic Struggle",
+      "filename": "038-fretilins-heroic-struggle.md",
+      "word_count": 449
+    },
+    {
+      "chapter_number": 39,
+      "title": "Rift in the Palestine Liberation Organisation",
+      "filename": "039-rift-in-the-palestine-liberation-organisation.md",
+      "word_count": 1078
+    },
+    {
+      "chapter_number": 40,
+      "title": "New Reflections from Iran",
+      "filename": "040-new-reflections-from-iran.md",
+      "word_count": 656
+    },
+    {
+      "chapter_number": 41,
+      "title": "Capitalist Takeover Upheaval in India",
+      "filename": "041-capitalist-takeover-upheaval-in-india.md",
+      "word_count": 1230
+    },
+    {
+      "chapter_number": 42,
+      "title": "Vijayawada Meeting of “Opposition” Leaders",
+      "filename": "042-vijayawada-meeting-of-opposition-leaders.md",
+      "word_count": 690
+    },
+    {
+      "chapter_number": 43,
+      "title": "Morarji Desai’s “Moral Integrity” Challenged",
+      "filename": "043-morarji-desais-moral-integrity-challenged.md",
+      "word_count": 873
+    },
+    {
+      "chapter_number": 44,
+      "title": "CPC-CPM Accord—an Unprincipled Act",
+      "filename": "044-cpc-cpm-accordan-unprincipled-act.md",
+      "word_count": 570
+    },
+    {
+      "chapter_number": 45,
+      "title": "Current Imperialist Crisis— A Fundamental Political-Economic Crisis",
+      "filename": "045-current-imperialist-crisis-a-fundamental-political-economic-crisis.md",
+      "word_count": 6021
+    },
+    {
+      "chapter_number": 46,
+      "title": "Introduction to PCC’s Five Latest Resolutions",
+      "filename": "046-introduction-to-pccs-five-latest-resolutions.md",
+      "word_count": 574
+    },
+    {
+      "chapter_number": 47,
+      "title": "The Problem of Revolutionary Unity (or United Front)",
+      "filename": "047-the-problem-of-revolutionary-unity-or-united-front.md",
+      "word_count": 3002
+    },
+    {
+      "chapter_number": 48,
+      "title": "The Present Method of Work among the Proletariat and its Class Allies",
+      "filename": "048-the-present-method-of-work-among-the-proletariat-and-its-class-allies.md",
+      "word_count": 1229
+    },
+    {
+      "chapter_number": 49,
+      "title": "The Issue of World Imperialist War Today",
+      "filename": "049-the-issue-of-world-imperialist-war-today.md",
+      "word_count": 2615
+    },
+    {
+      "chapter_number": 50,
+      "title": "The Question of Election",
+      "filename": "050-the-question-of-election.md",
+      "word_count": 1160
+    },
+    {
+      "chapter_number": 51,
+      "title": "Some Facts for the Consideration of the Conference of ‘AILRC’",
+      "filename": "051-some-facts-for-the-consideration-of-the-conference-of-ailrc.md",
+      "word_count": 4607
+    },
+    {
+      "chapter_number": 52,
+      "title": "A Comment on the Draft Manifesto of the ‘AILRC’",
+      "filename": "052-a-comment-on-the-draft-manifesto-of-the-ailrc.md",
+      "word_count": 1653
+    },
+    {
+      "chapter_number": 53,
+      "title": "KAL’s Tragedy—a Crime Equally Shared by Russia and US",
+      "filename": "053-kals-tragedya-crime-equally-shared-by-russia-and-us.md",
+      "word_count": 908
+    },
+    {
+      "chapter_number": 54,
+      "title": "Longevity Crisis in Russia and Its Controlled Bloc",
+      "filename": "054-longevity-crisis-in-russia-and-its-controlled-bloc.md",
+      "word_count": 790
+    },
+    {
+      "chapter_number": 55,
+      "title": "Reality about Russia’s Cheap ‘Socialist’ Credit",
+      "filename": "055-reality-about-russias-cheap-socialist-credit.md",
+      "word_count": 564
+    },
+    {
+      "chapter_number": 56,
+      "title": "Polish Ruling Group Changes Its Dress",
+      "filename": "056-polish-ruling-group-changes-its-dress.md",
+      "word_count": 848
+    },
+    {
+      "chapter_number": 57,
+      "title": "Mass Upheaval against pro-US Pinochet Group",
+      "filename": "057-mass-upheaval-against-pro-us-pinochet-group.md",
+      "word_count": 752
+    },
+    {
+      "chapter_number": 58,
+      "title": "Three Years of Iran-Iraq war",
+      "filename": "058-three-years-of-iran-iraq-war.md",
+      "word_count": 729
+    },
+    {
+      "chapter_number": 59,
+      "title": "The pro-Imperialist War in Chad",
+      "filename": "059-the-pro-imperialist-war-in-chad.md",
+      "word_count": 709
+    },
+    {
+      "chapter_number": 60,
+      "title": "Hundreds of Fretilin Fighters Tortured and Executed by the pro-US Suharto Group",
+      "filename": "060-hundreds-of-fretilin-fighters-tortured-and-executed-by-the-pro-us-suharto-group.md",
+      "word_count": 330
+    },
+    {
+      "chapter_number": 61,
+      "title": "A Distressing Situation in Punjab",
+      "filename": "061-a-distressing-situation-in-punjab.md",
+      "word_count": 6120
+    },
+    {
+      "chapter_number": 62,
+      "title": "Sad anti-Tamil Riots in Sri Lanka",
+      "filename": "062-sad-anti-tamil-riots-in-sri-lanka.md",
+      "word_count": 1495
+    },
+    {
+      "chapter_number": 63,
+      "title": "A Comment on the Draft Programme of RCP, India",
+      "filename": "063-a-comment-on-the-draft-programme-of-rcp-india.md",
+      "word_count": 4678
+    },
+    {
+      "chapter_number": 64,
+      "title": "Three Marxist-Leninist Contemporary Historical Theories: Capitalism / Imperialism, Proletarian Revolution and Communism - I",
+      "filename": "064-three-marxist-leninist-contemporary-historical-theories-capitalism-imperialism-p.md",
+      "word_count": 10348
+    },
+    {
+      "chapter_number": 65,
+      "title": "Three Marxist-Leninist Contemporary Historical Theories Capitalism / Imperialism, Proletarian Revolution and Communism - II",
+      "filename": "065-three-marxist-leninist-contemporary-historical-theories-capitalism-imperialism-p.md",
+      "word_count": 6971
+    },
+    {
+      "chapter_number": 66,
+      "title": "Concentrate on Mass Awakening and Mass Organising against Imperialist War",
+      "filename": "066-concentrate-on-mass-awakening-and-mass-organising-against-imperialist-war.md",
+      "word_count": 1894
+    },
+    {
+      "chapter_number": 67,
+      "title": "Structural Nature of Imperialism",
+      "filename": "067-structural-nature-of-imperialism.md",
+      "word_count": 5939
+    },
+    {
+      "chapter_number": 68,
+      "title": "US Invasion of Grenada, another Bandit-like Imperialist Act",
+      "filename": "068-us-invasion-of-grenada-another-bandit-like-imperialist-act.md",
+      "word_count": 290
+    },
+    {
+      "chapter_number": 69,
+      "title": "US Invasion of Grenada, another Bandit-like Imperialist Act",
+      "filename": "069-us-invasion-of-grenada-another-bandit-like-imperialist-act.md",
+      "word_count": 1416
+    },
+    {
+      "chapter_number": 70,
+      "title": "US and Russia Step-up Conditions for Nuclear War",
+      "filename": "070-us-and-russia-step-up-conditions-for-nuclear-war.md",
+      "word_count": 4463
+    },
+    {
+      "chapter_number": 71,
+      "title": "PCC Resolution—January 7-8, 1984",
+      "filename": "071-pcc-resolutionjanuary-7-8-1984.md",
+      "word_count": 5
+    },
+    {
+      "chapter_number": 72,
+      "title": "The Question of Enhancing the Dialectical Consciousness of Our Party (or On Party Education)",
+      "filename": "072-the-question-of-enhancing-the-dialectical-consciousness-of-our-party-or-on-party.md",
+      "word_count": 2801
+    },
+    {
+      "chapter_number": 73,
+      "title": "On the Historical Interpretation of Russia’s Existing Model",
+      "filename": "073-on-the-historical-interpretation-of-russias-existing-model.md",
+      "word_count": 2281
+    },
+    {
+      "chapter_number": 74,
+      "title": "Building the Soviet Economy in the Socialist Direction",
+      "filename": "074-building-the-soviet-economy-in-the-socialist-direction.md",
+      "word_count": 11768
+    },
+    {
+      "chapter_number": 75,
+      "title": "R.P. Saraf (1924-2009)",
+      "filename": "075-rp-saraf-1924-2009.md",
+      "word_count": 207
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

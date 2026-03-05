@@ -1,0 +1,17 @@
+## Reorganisation Committee’s “Clarity of Vision”
+
+To enable our readers to see the level of the proletarian class consciousness of the said Committee, we are reproducing hereunder a letter from this Committee as published in the Weekly Frontier of July 25, 1981. Though the letter speaks for itself, its most striking feature is that the Reorganisation Committee’s toppers could distinguish between their anti-Three World platform and the pro-Teng groups’ Three World standpoint only after their ‘joint call’ was severely criticised in their own ranks as well as by other Marxist-Leninists.
+
+August 1981
+
+s s s
+
+“A meeting of 13 organisations including a representative of the Reorganisation Committee, CPI (ML), was held from 30 January to 2 February 1981. After the meeting a joint call to the people was issued which was published in newspapers and other publications.
+
+“On close analysis the joint call reflects the influence of the Three Worlds Theory in the Indian context and does not put the perspective of new democratic revolution in the proper light. It is neither a call for united action based on issues nor for reorganising the party based on ideological political issues.
+
+“In reply to the call for unity among the CPI (ML) groups by Nagbhushan Patnaik (Frontier, Autumn Number) and Vinod Misra (November 15, 1980), the RC had categorically stated that today, nationally and internationally, unity of the genuine Marxist-Leninists can be built up only by fighting against the onslaught on Mao Tse-tung’s basic teachings by the present CPC leadership and various other trends, and against the counter-revolutionary Three Worlds Theory. While we are for joint actions based on issues with other groups issuewise, we are of the firm opinion that these united actions should not be mixed up with question of party unity.
+
+“The RC calls upon the genuine elements who had participated in the meeting and signed the call to reconsider it in view of the above points. While signing the joint call, the RC feels, the representative of RC and other genuine elements were influenced by the strong urge for unity; they took a step which instead of helping to unite the genuine Marxist-Leninist forces will only create confusion and blunt the fight against revisionists and opportunists who parade themselves using the name of CPI (ML) and so-called revolutionary groups. The representative of the RC has made self-criticism for having signed such a joint call.
+
+“The present phase of new democratic revolution is the phase of civil war. Now we have to strive for building a united front of the four classes based on worker-peasant alliance under the leadership of the working class. The building up of the united front is a process which gets strengthened and consolidated with the development of armed struggle and area-wise seizure of political power. With the development of this struggle we do not rule out the possibilities of any or both the superpowers and other imperialists directly intervening in our country when the phase of civil war changes to the phase of national war and consequently the nature of united front will also change. A patriotic front will have to be built up on such occasions. The united fronts in both the phases of New Democratic Revolution will be built up firmly under the leadership of working class and its vanguard party. Such a united front should not be confused with united actions based on specific issues taken up locally.”

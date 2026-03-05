@@ -1,0 +1,44 @@
+## Unemployment—Its Definition, Types, Reason And Solution
+Paper presented at the conference on unemployment held in Jodhpur from 29 to 31 October, 2004
+
+### I
+
+The question of the definition of unemployment does not exist in one standard concept / definition in social sciences. The International Labour Organisation (ILO) statisticians in 1954 had defined it as follows:
+
+1. Persons in unemployment consist of all persons above a specified age who, on the specified day or for a specified week, were in the following categories:
+a) workers available for employment whose contract of employment had been terminated or temporarily suspended and who were without a job and seeking work for pay or profit;
+b) persons who were available for work (except for minor illness) during the specified period and were seeking work for pay or profit, who were never previously employed or whose most recent status was other than that of employee, i.e., former employers, etc. or who had been in retirement;
+c) persons without a job and currently available for work who had made arrangements to start a new job at a date subsequent to the specified period;
+d) persons on temporary or indefinite lay-off without pay.
+
+2. The following categories of persons are not considered to be unemployed:
+a) persons intending to establish their own business or farm, but who had not yet arranged to do so, who were not seeking work for pay or profit;
+b) former unpaid family workers not at work and not seeking work. But, according to economists, this definition—which stresses two main characteristics of the unemployed, viz., (a) ‘not working’ and (b) ‘seeking work’—does not help in the less developed countries where the under-employed are partially employed.
+
+3. Taking into account the above definition, we can say that, in simple language, unemployment denotes total absence of work for those who are not working at any job, but who are actively seeking work and lack of work for those who are marginally working but searching for a full-time job. Thus, an unemployed is the one who is not working and actively seeking work or who is partially working, but searching for a full-time job.
+
+4. When applied to society, unemployment signifies unused human labour or wastage of human resources which could not be employed in any productive work
+
+5. Thus, unemployment is harmful not only to the unemployed individuals but also to society.
+
+### II
+
+As regards the specific types of unemployment, it exists in the developed countries, according to different varieties of economists, in the following forms: high wage-rate, cyclical, frictional, structural and technological (or pertaining to rationalisation), while, in the less developed countries, it is found, apart from the above-stated forms, in such forms as disguised, seasonal and adverse movements in the terms of trade.
+
+Coming to the reason behind its rise and treatment, each type of unemployment has its specific cause and solution, according to the propounder of each form.
+
+High wage-rate unemployment, according to classical and neo-classical economists, is caused by the rise in wages which raise the cost of production and thus result in the slackening of effective demand. They believe that unemployment is not a feature of industrial capitalism, but its deviation which is only a passing phenomenon that can be quickly set right by lowering the wage rate.
+
+Cyclical unemployment, according to Keynes, emerges when there is lack of effective demand to absorb the entire stock of goods produced in an economy. The deficiency in demand itself originates from man’s inherent tendency of saving more and spending less. This leads to decrease in investment and consequently to reduction in employment. It is called cyclical, because business depressions occur at more or less regular intervals (e.g., the recent recessions of 1969-70, 1974-75 and 1980-82). This type of unemployment can be removed by raising the rate of investment mainly through deficit financing—thus placing more money in the hands of the people and creating more demand.
+
+Frictional unemployment, according to the concerned economists, occurs when, in a growing and dynamic economy in which the demand for labour and its supply are more or less in correspondence, the closure of old declining industries gives rise to unemployed workers who either shift to places of newly rising industries or learn new trades in order to get employment in the latter. The factors responsible for frictional unemployment are: breakdowns in machinery and equipment, shortage of materials, immovability of labour, lack of workers’ technical level, etc. (e.g., the shifting of workers from the closing industries of the second world war to peacetime industries). Frictional unemployment can be minimised by providing quick retraining facilities to the unemployed workers, opening labour exchanges, arranging adequate social measures to help the unemployed during the transition and regulating in an orderly manner the pace of technological change.
+
+Structural unemployment, according to the related economists, is caused when the growth of manpower resources is faster than the growth of physical capital resources—leading to long-term unemployment. This type of unemployment mainly pertains to the less developed countries where labour outstrips the physical capital. The current long-term unemployment trends even in the developed countries show that the growth of physical capital is not matching the growth of the working force. The shortage of physical capital can be met by an efficient use of its available resources eliminating wasteful expenditure, increasing the rate of savings and investment, raising loans at home and abroad, rationalising taxation, etc.
+
+Technological unemployment (or unemployment pertaining to rationalisation), according to its authors, appears when (a) a new technology displaces an old technology or (b) a new technique of management replaces an old technique of management, while the production technology remains the same. Technological unemployment is more painful when the gap between the new and old technology is so great as to render valueless the old technique of labour—thus forcing the workers to seek employment in unskilled occupations or to remain unemployed if they cannot find alternate employment. The unemployment caused by the change in management technique creates similar problems if new employment opportunities are not created to absorb the unemployed. Rapid economic growth is at one time the cause and at other times the cure for technological unemployment.
+
+Disguised unemployment, according to its composers, is concerned with the less developed countries, particularly their rural sector. Rural unemployment has two aspects—seasonal and perennial. The seasonal unemployment occurs when population engaged in agriculture remains idle for at least 5-7 months during the slack agricultural season. The perennial unemployment is a chronic phenomenon in an under-developed agriculture. In 1945, Mandelbaum estimated that nearly 27 percent of active rural workers in Greece, Yugoslavia, Poland, Rumania and Bulgaria were redundant. In 1951, a UN study noted that for many regions of India and Pakistan and for certain parts of Philippines and Indonesia, the surplus rural population cannot be less than 20-25 percent. The said estimate about India is related to the period when 100 million people were engaged in Indian agriculture (Indian Census, 1951). Now, when their number has risen to 171 million (Indian Census 1981), it means that over 40 percent population in Indian agriculture (i.e., two persons in a five member rural family) is redundant. Apparently everyone seems to be employed, but, in fact, all are under-employed. This type of unemployment is a consequence of the shortage of physical capital or other complementary resources (i.e., low rate of capital growth, high capital-output ratio, etc.). It can be cured by expanding the stock of physical capital or units of production so that additional jobs are created to absorb the surplus population.
+
+Seasonal unemployment, according to its creators, is found in both the developed and less developed countries. It is caused due to the seasonal character of certain occupations. For instance, ice-cream factories and boatmen’s services in Britain have an effective demand during summer. Other examples of seasonal industry are the rice mills and sugar factories, etc. Agriculture in the less developed countries is 100 percent a seasonal profession.
+
+Unemployment due to adverse movements in trade, according to the economists, often arises in the less developed countries when, due to decline in the prices of their primary commodities, there occurs a fall in their employment level. This type of unemployment can be rectified by diversifying the production and export of commodities of the less developed countries.

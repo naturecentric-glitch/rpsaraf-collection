@@ -1,0 +1,53 @@
+## A Comment on the Draft Manifesto of the ‘AILRC’
+
+### 1
+
+This draft was presented before the delegates’ session of the All-India League of Communist Revolutionaries (AILRC) yesterday. Being the basic document of the said organisation, it attracted a good deal of attention from all the participants who wanted its threadbare discussion. However, the organisers of the Conference, immediately after the introduction of the said document, announced that no general discussion would be allowed on it due to the shortage of time and that delegates could propose only the amendments to it in writing. There was a strong demand from some participants for a few minutes time to enable them to raise certain important points concerning the Draft Manifesto. But it was rejected by the organisers. Consequently, the Draft was adopted without any discussion. This undemocratic procedure forced us to make this comment and circulate it among the participants.
+
+### 2
+
+The chief, general mistake of this Draft is that it does not uphold the Marxist-Leninist theory of proletarian culture created by Marx, Engels and Lenin. This is evident from the fact that not even once the Draft refers to the proletarian culture—the most advanced culture of our times upheld by the Marxist-Leninists all over the world ever since the beginning of Marxism—and further, not even once it mentions the proletarian class—the most advanced, leading class of our times, according to Marxism-Leninism. Contrary to Marxist-Leninist thesis that culture in a class society bears a class character, the Draft Manifesto upholds the bourgeois theory of “people’s culture” (para 5, line 35; para 6, line 2; para 10, line 8) and the bourgeois theory of ‘national culture’ (para 7, line 8; para 12, line 9) and from this premise plunges into one distortion of Marxism-Leninism after another.
+
+### 3
+
+Its first distortion of Marxism-Leninism begins with its opening sentence (that is, ours is an epoch of revolutions) which distorts Lenin’s fundamental theory that “Ours is an epoch of imperialism and proletarian revolution.” It not only distorts Lenin’s fundamental theory, but refers to revolutions in manner, robbing them of their class nature.
+
+Its second distortion of Marxism-Leninism is that, by making the countries, the nations and the peoples as the revolutionary forces of the day (para 1, lines 2-4), it negates the Marxist-Leninist theory of classes, class struggle and the leading role of the proletariat in our times. Referring to the general concept of people, Marx had said: “Population is an abstraction if I leave out, for example, the classes of which it is composed. These classes in turn are an empty phrase if I am not familiar with the elements on which they rest, e.g., wage labour, capital, etc. These later in turn pre-suppose exchange, division of labour, prices, etc.” (Grundrisse, Penguin 1973, P 100).
+
+Its third distortion of Marxism-Leninism is that, by categorising imperialism (para 1, lines 6-7) into “aggressive” (Soviet social imperialism) and “declining” (US imperialism), it refutes the Marxist-Leninist theory of characterising all varieties of imperialism as equally aggressive and warlike, about which Lenin had said: “Present-day democracy will remain true to itself, only if it joins neither one nor the other imperialist bourgeoisie, only if it says that ‘the two sides are equally bad’, and if it wishes the defeat of the imperialist bourgeoisie in every country. Any other division will in reality be national liberal and will have nothing in common with genuine internationalism.” (Under a False Flag...).
+
+Its fourth distortion of Marxism-Leninism is that, by posing India as a social system and its classes as full-fledged (national) classes (para 2), it opposes Lenin’s theory of ‘Imperialism—the Highest Stage of Capitalism’, a theory which emphasises that imperialist system is a one single international system and that consequently its classes—the monopoly bourgeoisie and the proletariat—are international classes.
+
+Its fifth distortion of Marxism-Leninism is that, by locating the cause of the failure of the communist movement in India in its revisionist line of “peaceful transition to socialism” (para 3), it ignores the Marxist-Leninist theory that the basic cause of the proletarian failures lies in the incorrect analysis of classes and class struggle, an analysis from which also follow the methods of struggle of the given classes.
+
+### 3
+
+Its first distortion of Marxism-Leninism begins with its opening sentence (that is, ours is an epoch of revolutions) which distorts Lenin’s fundamental theory that “Ours is an epoch of imperialism and proletarian revolution.” It not only distorts Lenin’s fundamental theory, but refers to revolutions in manner, robbing them of their class nature.
+
+Its second distortion of Marxism-Leninism is that, by making the countries, the nations and the peoples as the revolutionary forces of the day (para 1, lines 2-4), it negates the Marxist-Leninist theory of classes, class struggle and the leading role of the proletariat in our times. Referring to the general concept of people, Marx had said: “Population is an abstraction if I leave out, for example, the classes of which it is composed. These classes in turn are an empty phrase if I am not familiar with the elements on which they rest, e.g., wage labour, capital, etc. These later in turn pre-suppose exchange, division of labour, prices, etc.” (Grundrisse, Penguin 1973, P 100).
+
+Its third distortion of Marxism-Leninism is that, by categorising imperialism (para 1, lines 6-7) into “aggressive” (Soviet social imperialism) and “declining” (US imperialism), it refutes the Marxist-Leninist theory of characterising all varieties of imperialism as equally aggressive and warlike, about which Lenin had said: “Present-day democracy will remain true to itself, only if it joins neither one nor the other imperialist bourgeoisie, only if it says that ‘the two sides are equally bad’, and if it wishes the defeat of the imperialist bourgeoisie in every country. Any other division will in reality be national liberal and will have nothing in common with genuine internationalism.” (Under a False Flag...).
+
+Its fourth distortion of Marxism-Leninism is that, by posing India as a social system and its classes as full-fledged (national) classes (para 2), it opposes Lenin’s theory of ‘Imperialism—the Highest Stage of Capitalism’, a theory which emphasises that imperialist system is a one single international system and that consequently its classes—the monopoly bourgeoisie and the proletariat—are international classes.
+
+Its fifth distortion of Marxism-Leninism is that, by locating the cause of the failure of the communist movement in India in its revisionist line of “peaceful transition to socialism” (para 3), it ignores the Marxist-Leninist theory that the basic cause of the proletarian failures lies in the incorrect analysis of classes and class struggle, an analysis from which also follow the methods of struggle of the given classes.
+
+Its sixth distortion of Marxism-Leninism is that, by overstating the strength of the subjective factors in India (that is, “Revolution came to the forefront of the agenda in Indian politics.”; “With it, Marxism-Leninism......asserted itself, defeating the revisionist trend within the Indian communist movement and standing forth as the champion of the interests of the toiling masses, not only against the country’s ruling combine but also against its external masters, the neo-colonialists led by the US and social imperialism of Russia”; “......making the prospects of a victorious revolution brighter”—para 4), it violates the Marxist-Leninist theory of always corresponding the subjective with the objective.
+
+Its seventh distortion of Marxism-Leninism is that, by characterising “our culture” as “ugly compound” (para 5, lines 4-5) and by issuing the call “for fostering of genuine people’s culture” (para 5, line 5 from below), it opposes the Marxist-Leninist theory of the proletarian culture.
+
+Its eighth distortion of Marxism-Leninism is that, by stating the “existence since ancient times a distinct strain of people’s culture in opposition to reactionary ideology and culture” (para 6, lines 1-3), it again opposes the Marxist-Leninist theory of the class nature of every type of culture.
+
+Its ninth distortion of Marxism-Leninism is that, by advertising the notion “to discover and nourish the genuinely popular elements in our national culture” (para 7, lines 7-8) and by mis-stating the fact of “already certain welcome efforts in the right direction have begun in certain parts of the country since a decade and more” (when during the given period the Marxist-Leninist movement in India had split into various factions), it rejects the Marxist-Leninist theory of proletarian culture which is based on the principle of international nature of the proletarian culture and the principle of presenting the exact reality.
+
+Its tenth distortion of Marxism-Leninism is that, by laying down the condition for “the various organisations which become constituent units of the League” to commit themselves “to the cause of new democratic revolution in India” and “uphold…Mao Tse-tung Thought…as the Marxism-Leninism of the present epoch” (para 8, lines 1-6), it contradicts the Marxist-Leninist theory of proletarian culture which upholds the world proletarian revolution and stands to build the broadest possible united front against imperialism and its accomplices. By making the acceptance of Mao Tse-tung Thought as a precondition, it strives to turn the AILRC into a Maoist group instead of a proletarian cultural movement.
+
+Its eleventh distortion of Marxism-Leninism is that, by presenting a vague concept of its aim, style of work and unity (paras 9 and 10), it departs from the Marxist-Leninist theory of classes and class struggle—a theory which clearly states as to against which class the struggle is directed and which class or classes are the revolutionary forces—without whose correct knowledge, no revolutionary consciousness can be created among the proletariat and other labouring masses. The futility of its said vague concept is evident from its failure to unite even a dozen or so Maoist groups in India during the past 15 years.
+
+Its twelfth distortion of Marxism-Leninism is that, by striving “to create a genuine, national, democratic revolutionary culture” (para 12, line 9), it shuts out the international content of the Marxist-Leninist theory of proletarian culture.
+
+### 4
+
+Summarising all that has been said above, one can only conclude that the Draft Manifesto discards Marxism-Leninism and projects bourgeoisism.
+
+October 1983

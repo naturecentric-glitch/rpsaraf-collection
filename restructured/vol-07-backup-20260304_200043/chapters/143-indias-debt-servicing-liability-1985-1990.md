@@ -1,0 +1,4 @@
+## India’s Debt Servicing Liability (1985-1990)
+Patriot, 31.01.1985, P 2
+
+India’s debt servicing liability between 1985 and 1990 will be of the order of $11.3 billion, the bulk of which would be for official creditors, including IMF. The debt servicing (principal and interest) will rise from $1,694.8 million in 1985 to $1,966.4 million in 1989 and $1,811 million in 1990, according to world debt tables published by the World Bank. Thus, the 7th plan will coincide with the heaviest debt servicing for India with the total debt (disbursed) outstanding at $21.4 billon at the end of 1983. India’s debt servicing payments crossed the $1 billion mark in 1979 and rose to $1.5 billion in 1984. The debt servicing ratio was, however, only 11.4% as a percentage of exports in 1984 as compared to 13 to 14% in the mid 70’s. In the sixth plan period (1980-85), India is estimated to have added over $8 billion to its outstanding external debt.

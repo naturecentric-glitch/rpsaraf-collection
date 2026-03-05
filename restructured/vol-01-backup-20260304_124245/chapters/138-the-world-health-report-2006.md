@@ -1,0 +1,3 @@
+## The World Health Report 2006
+
+The report under the heading “Working together for health” contains an expert assessment of the current crisis in the global health workforce and ambitious proposals to tackle it over the next ten years, starting immediately. The report reveals an estimated shortage of almost 4.3 million doctors, midwives, nurses and support workers worldwide. The shortage is most severe in the poorest countries, especially in sub-Saharan Africa, where health workers are most needed. Focusing on all stages of the health workers’ career lifespan from entry to health training, to job recruitment through to retirement, the report lays out a ten-year action plan in which countries can build their health workforces, with the support of global partners.

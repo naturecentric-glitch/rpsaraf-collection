@@ -1,0 +1,67 @@
+## New Economic & Political Situation In Asia—Its Tendencies And Prospects Of Development Concerning Bilateral And Multi-Sected Cooperation
+
+### (A) Asia’s Geographical Setting
+
+Asia is the biggest continent of the world, with 1/3rd of the total land area of the globe. From North to South, it extends more than 5,000 miles, from well above the Arctic Circle to below the Equator. From East to West, it extends far more than 5,500 miles. Its coast line is some 35,000 miles in length. On the one hand, it includes Himalayas (the highest mountain on Earth), and on the other, it also has an area of vast desert and wasteland. Almost every variety of climate occurs in Asia. In population, Asia comprises about 3/5th of the world. It is a home of most of the world’s ancient civilisations. The earliest world civilisations were those in Egypt, Mesopotamia, Persia, the Indus Valley and the North-Eastern China. China and India are the world’s oldest continuous civilisations.
+
+### (B) Rise Of Modern Asia
+
+The rise of modern Asia on the global arena has, after having lived under the colonial yoke for about three centuries, been a phenomenal development in the post-second world war era. The way was, firstly, paved by the weakened position of the European imperial countries, resulting from their very heavy losses in the second world war and, secondly, by the strength gained by the freedom movements in the first half of the 20th century.
+
+During the past five decades, an awakened Asia has played a key role in world affairs. It has come to be, in many ways, a centre of global interactions. Most of its regions (e.g., the Middle East or West Asia, East Asia or Far East, South-East Asia, and South Asia) and countries (like China, Korea, Vietnam, Japan, India, Indonesia, Pakistan, Bangladesh, etc.) have been in the midst of international events in one way or the other.
+
+### (C) Asia In World Politics
+
+Asia involves countries which have several similarities as well as many diversities. In the context of world geo-politics, Asia may be divided into five major areas. That is Far East/East Asia, South-East Asia, South Asia, West Asia/Middle East, and Central Asia (former Soviet Republics).
+
+In the post-cold war scenario, Asia has come to be a major centre of international diplomacy. The settlement of the Cambodian problem and the emergence of peace process in West Asia have been welcome developments. Yet the Iraq-Kuwait dispute and the UN action against Iraq; the ethnic conflicts in several Asian countries such as (Afghanistan, Sri Lanka, Burma, Bangladesh, India, etc.); the Indo-Pak dispute on Jammu-Kashmir; the strained relations between China and Taiwan, East Timor-Indonesia confrontation; the conflict on the Spratlys islands between China and some of the ASEAN countries; North Korea-South Korea confrontation; the US-Japan defence pact; recent upheaval against Suharto in Indonesia; the confrontation between Mahathir and Ibrahim in Malaysia; the struggle between reformists and the fundamentalists in some Middle Eastern countries; the discontent in Tibet; the conflict between Japan and Russia over the Kuriel islands; the rise of fundamentalism in some countries; and the collapse of the Soviet Union—have worked, and continue to act, as limitations on the role of Asia in world affairs.
+
+### (D) Asia In World Economy And Ongoing Economic Crisis
+
+Asia has made great strides in the economic sphere during the past five decades. Japan, China, Korea, Taiwan, Hong Kong and the ASEAN countries have blazed a new trail in the world economy. Japan has become a super economic power. China is fastly moving to gain a highly distinguished position of being the number one economic power in the world. ASEAN countries too have been able to set up a new economic record. Sixteen months ago, the entire world was of the unanimous view that the East and the South-East Asia is soon going to be the future of world economic growth. But, since July 1997, these countries are facing a severe financial-cum-economic crisis.
+
+Starting from the Asian countries—Thailand and Indonesia—it then spread to Korea and later affected the whole range of countries in the Eastern and the South-Eastern region. In the latter part of 1997, it spread to Russia and then in 1998 affected more or less all the countries—thus turning into a global financial crisis.
+
+Many reasons have been advanced for this crisis. But the two stand out markedly. That is, the one propounded by the IMF, World Bank, the US and the like, and the other promoted by the Leftists.
+
+IMF says, it is not free markets that are to blame for today’s woes but the concerned countries failure to breakup monopolies, curb corruption and exchange rates and bank lending for speculation.
+
+The Leftists argue that it is the opening up of the economy to the capital or the free play of the market that has led to the crisis.
+
+However, a close look at the present-day world economy and its historical experience shows that the short-term cause of the crisis rests with the speculator controlled unregulated currency and stock markets where gambling and trickery rule the roost. This anarchism distorts the balance between supply and demand of various financial factors—i.e., currency and share prices versus the psychological mood of the buyers and sellers. The long-term cause lies in the rising world inequality (where 4/5th of the world resources go to 1/5th of the world population and 1/5th to 4/5th of the world’s dispossessed ones). This imposes a constraint on the purchasing power of the overwhelming number of people—thus bringing forth the fundamental market distortion between supply and demand and resulting in recession.
+
+The experts say that the crisis is not going to end soon. They have forecast a sharp fall in the global economy for the next year. But the ASEAN reports suggest that its members are on the way to recovery.
+
+Whatever happens to the global economy or any of its national contingents, it is necessary that the world takes a serious view of the anarchic working of the financial markets and the sub-human level of social inequality. Urgent steps are needed to regulate the disorderly currency and stock markets through an internationally agreed, democratic, open and transparent law and mechanism, while just reforms are needed to establish a fair economic and social equality in the world. Asia would not be found wanting in this endeavour.
+
+### (E) Future Of Asia
+
+Today Asia stands awakened. The Asian states are fully aware of the risks involved in the continuation of mutual tensions and conflicts. They fully realise the benefits that can be secured through mutual cooperation and collaboration. The growing popularity of the concept of regional cooperation for development is indeed a healthy trend. The progress of the ASEAN, growth of SAARC, emergence of ECO, the developed economic-technological power of Japan, the growing economic position of China, the developing Sino-Japanese ties, the emergence of Sino-Vietnamese detente, the Sino-Taiwanese agreements, the increasing public awareness for peace and the desire to keep Asia free from power rivalry—are definitely the factors which point towards an increasing role of Asia in the future course of world development. However, there is an urgent need demanding of Asian states to overcome their differences and settle their disputes through peaceful means, to actively develop more meaningful cooperation among themselves, and join hands to press the demand for the democratisation of UN and other international institutions.
+
+The question of bilateral and multi-sected economic cooperation among the countries of different regions in Asia has a great potential for development. This is apparent from an informal look at Asia’s five major regions.
+
+For instance, the West Asian region, with its rich oil deposits and similar geographical features, common culture and shared past, etc., is quite eligible for regional economic cooperation. But five main constraints to economic cooperation and political stability—i.e., Iraq/US-British confrontation; Israeli/Palestinian peace process; Israeli/Syrian conflict over Golan heights; Israeli armed forces in Southern Lebanon; and Gulf Arab countries/Iran dispute over three islands—stand as roadblocks. Until they are cleared, it is difficult to initiate the process of regional economic cooperation.
+
+Similarly, the Central Asian region, with its vast oil and gas deposits and common physiography, culture and history also constitutes a possibly flourishing economic area. But various global economic pulls, involving the US, Russia, EC, China, Turkey, Iran and Pakistan, are hindering this development.
+
+social equality in the world. Asia would not be found wanting in this endeavour.
+
+### (E) Future Of Asia
+
+Today Asia stands awakened. The Asian states are fully aware of the risks involved in the continuation of mutual tensions and conflicts. They fully realise the benefits that can be secured through mutual cooperation and collaboration. The growing popularity of the concept of regional cooperation for development is indeed a healthy trend. The progress of the ASEAN, growth of SAARC, emergence of ECO, the developed economic-technological power of Japan, the growing economic position of China, the developing Sino-Japanese ties, the emergence of Sino-Vietnamese detente, the Sino-Taiwanese agreements, the increasing public awareness for peace and the desire to keep Asia free from power rivalry—are definitely the factors which point towards an increasing role of Asia in the future course of world development. However, there is an urgent need demanding of Asian states to overcome their differences and settle their disputes through peaceful means, to actively develop more meaningful cooperation among themselves, and join hands to press the demand for the democratisation of UN and other international institutions.
+
+The question of bilateral and multi-sected economic cooperation among the countries of different regions in Asia has a great potential for development. This is apparent from an informal look at Asia’s five major regions.
+
+For instance, the West Asian region, with its rich oil deposits and similar geographical features, common culture and shared past, etc., is quite eligible for regional economic cooperation. But five main constraints to economic cooperation and political stability—i.e., Iraq/US-British confrontation; Israeli/Palestinian peace process; Israeli/Syrian conflict over Golan heights; Israeli armed forces in Southern Lebanon; and Gulf Arab countries/Iran dispute over three islands—stand as roadblocks. Until they are cleared, it is difficult to initiate the process of regional economic cooperation.
+
+Similarly, the Central Asian region, with its vast oil and gas deposits and common physiography, culture and history also constitutes a possibly flourishing economic area. But various global economic pulls, involving the US, Russia, EC, China, Turkey, Iran and Pakistan, are hindering this development.
+
+Likewise, South Asian region, with its large human and material resources and similar geo-physical, cultural and historical characteristics is fully qualified to be a major economic power, provided it satisfactorily resolves the Jammu-Kashmir dispute between India and Pakistan, the two big South Asian players.
+
+The South-East Asian region has already set an example of economic cooperation in Asia since its inception in 1967. It has many economic achievements to its credit, like emphasis on human resources development, prudent public finance characterised by low fiscal deficit, promotion of agricultural development, high savings rate and successful infrastructural development. Its main failings have been the existence of authoritarian regimes, lack of democratic rights, neglect of natural resources protection, flourishing corruption, bad management of external debt (particularly short-term loans) and capital account convertibility. By drawing correct lessons from its positive and negative past performance, there is every likelihood of ASEAN resurgence.
+
+The East Asian region, including high economic performers, like Japan, China (Hong Kong), South Korea and Taiwan, is economically the most advanced region in Asia. If the countries of this region manage to constitute a common market, it may perhaps develop into the most prosperous economic zone in the world. The main hurdles are: North Korea/South Korea divide, China/Taiwan conflict, Japan-US Security Pact and Japan’s closeness to the US, Japanese-North Korean misgivings, Sino-Japanese differences, etc.
+
+As the biggest continent of the world, Asia should come forward to play its due role in the global management and development. But this is only possible if it strengthens the political unity and the economic development of the Asian countries. Resurgence of Asia does not mean any sort of hegemony over other countries. It simply implies the constructive channelisation of all its resources, both natural and human, to the strengthening of the global process of peace and security, empowerment of the people, productive, equitable and sustainable development and a humane culture.
+
+24-11-1998

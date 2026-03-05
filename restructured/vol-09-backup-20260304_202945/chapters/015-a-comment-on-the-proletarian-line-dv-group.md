@@ -1,0 +1,33 @@
+## A Comment on the Proletarian Line (DV Group)
+
+The above-said journal (October-November 1980) contains an editorial entitled, “October and November Revolution: Some Problems Facing International Communist Movement”. From this editorial, a few paras are being reproduced hereunder. A study of these paras shows the state of confusion prevailing within the leadership of this group.
+
+1. “CPI and its leadership could not have a correct understanding and practice of Marxism-Leninism throughout its life, barring few exceptions. That it could build a mass revolutionary movement and participated in the national movement is due to its revolutionary programme. But it could not establish the hegemony of the proletariat because of its wrong understanding and practice including wrong strategy and tactics.” (P 1, para 3).
+
+Here, on the one hand, it says that the CPI could not have a correct understanding and practice of Marxism-Leninism throughout its life, barring a few exceptions, and, on the other, says that it could build a mass revolutionary movement and participated in the national movement due to its revolutionary programme. Just consider: Can an incorrect understanding of Marxism-Leninism lead to the formulation of a “revolutionary programme” and to the building of a “mass revolutionary movement”?
+
+Further, on the one hand, it says that the CPI could build a mass revolutionary movement due to its revolutionary programme, and, on the other, says that it could not establish the hegemony of the proletariat because of its wrong understanding and practice including wrong strategy and tactics.
+
+Again think: If the CPI had a revolutionary programme, then how could its strategy and tactics be wrong and if it could build a mass revolutionary movement, then how could not it establish the hegemony of the proletariat.
+
+2. “His (Mao Tse-tung’s) contribution as the leader of the CPC and the Chinese revolution is unique in all fields, that is, ideological, political, military, organisation and practical. His ideas in this respect are known as Mao Tse-tung Thought. They continue to be alive and Mao Tse-tung Thought has come to stay. This does not mean that he was free from shortcomings either in thinking or in practice, especially in the last part of his life. They must be assessed, criticised and correct lessons should be drawn. The CPC leadership is seized of the matter. It has expressed its opinions on most of the subjects. More details are being awaited, which are likely to be available soon. Notwithstanding this, we can conclude that mistakes of a serious nature were committed during this period, which goes to show that even outstanding leaders of international communist movement are fallible.” (P 2, para 1).
+
+Here, on the one hand, it says that Mao Tse-tung Thought has come to stay, and, on the other, says that serious mistakes were committed during his period. Obviously, the two points contradict each other.
+
+3. “We have been upholding the cultural revolution in China which has been initiated and guided by Mao, from 1966 onwards. The present Chinese leadership thinks that Mao’s assessment of the situation was wrong and there was no need for a cultural revolution, which brought disaster to China, and impeded its development. We think that the problem has two aspects, theory and practice. As far as the theory is concerned, we are one with Mao.” (P 2, para 2)...”There were some serious mistakes of a serious nature on economic front (during the cultural revolution) which retarded the development of the country. Thus it (the cultural revolution) has, instead of serving the interests of socialist revolution, retarded it.” (P 3, para 1).
+
+Here, on the one hand, it says that, theoretically, the cultural revolution was correct, but practically it retarded the socialist revolution. It goes without saying that a correct thing cannot, hamper the social practice.
+
+4. “Soviet Union had taken a different path, the path of modern revisionism and social imperialism. It was not difficult to realise this because of its aggressive wars against Czechoslovakia (1968) and Afghanistan (1979-80), together with its global strategy and connected activities. But it is difficult to understand the restoration of capitalism in small states, from which the information is scanty. We should have sufficient and correct information before we come to a conclusion that capitalism has been restored in a given country. More often, acting as party or state on the dictates of Soviet Union becomes a reliable basis for such characterisation.” (P 5, para 4).
+
+Here, on the one hand, it says that it is difficult to understand the restoration of capitalism in small states (all of which are in the stranglehold of Russian social imperialism), and, on the other, says that party or state acting on the dictates of Soviet Union becomes a reliable base for characterising it as capitalistic.
+
+5. “Iran, after completing its revolution against US imperialism, is fighting against its restoration. It is now fighting Iraqi aggression backed by Soviet Union, afraid of the consequences of direct intervention, is penetrating into Iran through Iraq. Therefore, Iran’s struggle for independence and liberation is not only directed against Iraq but also against Soviet social imperialism and US imperialism.” (P 6, para 1).
+
+No doubt, the Russian social imperialism is doing everything to bring Iran within its fold. But in its aggression against Iran, Iraq is at present acting as an hireling of US imperialism.
+
+6. “The struggle for independence by non-communist revolutionary forces is a present-day feature which has to be taken into account by all communist revolutionaries. The Three Worlds Theory as advocated by Mao, proved to be correct by the developments that are taking place. The present Chinese leadership is correctly applying this theory.” (P 6, para 1).
+
+Here, it says that the present-day feature to be taken note of by the communist revolutionaries is the struggle for independence by the non-communist revolutionary forces. This proves the correctness of the theory which is being correctly applied by the present Chinese leadership. This means that the non-communist revolutionary forces, that is, the non-proletarian classes (the petty bourgeoisie, the national bourgeoisie, etc., along with their respective political parties) are at present playing the chief role in pushing forward history and not the proletariat and its political party.
+
+February 1981

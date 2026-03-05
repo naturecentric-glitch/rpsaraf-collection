@@ -1,0 +1,478 @@
+{
+  "volume_number": 6,
+  "total_pages": 554,
+  "total_words": 219705,
+  "total_articles": 67,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 1585
+    },
+    {
+      "chapter_number": 2,
+      "title": "From Proletarian Viewpoint to Internationalist Democratic Viewpoint",
+      "filename": "002-from-proletarian-viewpoint-to-internationalist-democratic-viewpoint.md",
+      "word_count": 429,
+      "date": "June 1986"
+    },
+    {
+      "chapter_number": 3,
+      "title": "Minutes of the Second Congress of the Internationalist Democratic Party",
+      "filename": "003-minutes-of-the-second-congress-of-the-internationalist-democratic-party.md",
+      "word_count": 25976,
+      "date": "June 1986"
+    },
+    {
+      "chapter_number": 4,
+      "title": "Document Adopted at the Second Congress of the Internationalist Democratic Party",
+      "filename": "004-document-adopted-at-the-second-congress-of-the-internationalist-democratic-party.md",
+      "word_count": 15486,
+      "date": "June 1986"
+    },
+    {
+      "chapter_number": 5,
+      "title": "Ideological-Political-Organisational Report of the Second Congress",
+      "filename": "005-ideological-political-organisational-report-of-the-second-congress.md",
+      "word_count": 9262,
+      "date": "June 1986"
+    },
+    {
+      "chapter_number": 6,
+      "title": "Introduction to Party Programme and Rules (Drafts)",
+      "filename": "006-introduction-to-party-programme-and-rules-drafts.md",
+      "word_count": 1045,
+      "date": "September 1986"
+    },
+    {
+      "chapter_number": 7,
+      "title": "Programme of the Internationalist Democratic Party (Draft)",
+      "filename": "007-programme-of-the-internationalist-democratic-party-draft.md",
+      "word_count": 14690,
+      "date": "September 1986"
+    },
+    {
+      "chapter_number": 8,
+      "title": "Rules of the Internationalist Democratic Party (Draft)",
+      "filename": "008-rules-of-the-internationalist-democratic-party-draft.md",
+      "word_count": 4369,
+      "date": "September 1986"
+    },
+    {
+      "chapter_number": 9,
+      "title": "Popularise Party's Plan for India's Democratisation",
+      "filename": "009-popularise-partys-plan-for-indias-democratisation.md",
+      "word_count": 849,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 10,
+      "title": "The Issue of India's Official Language",
+      "filename": "010-the-issue-of-indias-official-language.md",
+      "word_count": 1437,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 11,
+      "title": "The Issue of National Anthem",
+      "filename": "011-the-issue-of-national-anthem.md",
+      "word_count": 798,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 12,
+      "title": "The Issue in Punjab",
+      "filename": "012-the-issue-in-punjab.md",
+      "word_count": 1870,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 13,
+      "title": "Crisis in Punjab Gets Deeper",
+      "filename": "013-crisis-in-punjab-gets-deeper.md",
+      "word_count": 997,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 14,
+      "title": "The Issue of Gorkhaland",
+      "filename": "014-the-issue-of-gorkhaland.md",
+      "word_count": 1074,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 15,
+      "title": "Linguistic Turmoil in Goa",
+      "filename": "015-linguistic-turmoil-in-goa.md",
+      "word_count": 414,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 16,
+      "title": "Tripura Insurgency Intensifies",
+      "filename": "016-tripura-insurgency-intensifies.md",
+      "word_count": 728,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 17,
+      "title": "Assam Accord in Danger",
+      "filename": "017-assam-accord-in-danger.md",
+      "word_count": 691,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 18,
+      "title": "Private Mail Censorship—An Undemocratic Move",
+      "filename": "018-private-mail-censorshipan-undemocratic-move.md",
+      "word_count": 548,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 19,
+      "title": "Supreme Court Declares Unlawful the Practice of Ordinance Raj",
+      "filename": "019-supreme-court-declares-unlawful-the-practice-of-ordinance-raj.md",
+      "word_count": 658,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 20,
+      "title": "Hazardous Firms Liable to Compensate Victims",
+      "filename": "020-hazardous-firms-liable-to-compensate-victims.md",
+      "word_count": 436,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 21,
+      "title": "Indian Economy's 1986 Performance Unsatisfactory",
+      "filename": "021-indian-economys-1986-performance-unsatisfactory.md",
+      "word_count": 332,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 22,
+      "title": "Karachi's Ghastly Ethnic Riot",
+      "filename": "022-karachis-ghastly-ethnic-riot.md",
+      "word_count": 549,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 23,
+      "title": "Demand for Democracy in China",
+      "filename": "023-demand-for-democracy-in-china.md",
+      "word_count": 572,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 24,
+      "title": "Andrei Sakharov's Release",
+      "filename": "024-andrei-sakharovs-release.md",
+      "word_count": 524,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 25,
+      "title": "Big Powers Gain Dominant Say in UN Budget",
+      "filename": "025-big-powers-gain-dominant-say-in-un-budget.md",
+      "word_count": 493,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 26,
+      "title": "Reagan Faces Crisis of Public Confidence",
+      "filename": "026-reagan-faces-crisis-of-public-confidence.md",
+      "word_count": 700,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 27,
+      "title": "Settlement Chances of Tamil Problem Increase in Sri Lanka",
+      "filename": "027-settlement-chances-of-tamil-problem-increase-in-sri-lanka.md",
+      "word_count": 865,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 28,
+      "title": "Call for a Government of National Unity in Afghanistan",
+      "filename": "028-call-for-a-government-of-national-unity-in-afghanistan.md",
+      "word_count": 851,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 29,
+      "title": "Less Developed Countries Owe Over One Trillion Dollar Debt",
+      "filename": "029-less-developed-countries-owe-over-one-trillion-dollar-debt.md",
+      "word_count": 663,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 30,
+      "title": "Cuba Faces Serious Economic Difficulties",
+      "filename": "030-cuba-faces-serious-economic-difficulties.md",
+      "word_count": 443,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 31,
+      "title": "World Economic Growth Sluggish in 1986-87",
+      "filename": "031-world-economic-growth-sluggish-in-1986-87.md",
+      "word_count": 539,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 32,
+      "title": "“All or Nothing” Approach of Superpowers on Disarmament",
+      "filename": "032-all-or-nothing-approach-of-superpowers-on-disarmament.md",
+      "word_count": 1019,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 33,
+      "title": "Russia Follows China in Opening Its Door to Western Capital",
+      "filename": "033-russia-follows-china-in-opening-its-door-to-western-capital.md",
+      "word_count": 2118,
+      "date": "December 1986"
+    },
+    {
+      "chapter_number": 34,
+      "title": "Reshaping India's Unfair Electoral Process",
+      "filename": "034-reshaping-indias-unfair-electoral-process.md",
+      "word_count": 890,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 35,
+      "title": "Dim Prospects for the 1987 Global Economy",
+      "filename": "035-dim-prospects-for-the-1987-global-economy.md",
+      "word_count": 1386,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 36,
+      "title": "Programme and Constitution of the Internationalist Democratic Front (IDF) (Draft)",
+      "filename": "036-programme-and-constitution-of-the-internationalist-democratic-front-idf-draft.md",
+      "word_count": 2577,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 37,
+      "title": "Programme and Constitution of the Internationalist Front against Reactionary Wars (IFARW) (Draft)",
+      "filename": "037-programme-and-constitution-of-the-internationalist-front-against-reactionary-war.md",
+      "word_count": 2384,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 38,
+      "title": "The Issue between the President and the Prime Minister",
+      "filename": "038-the-issue-between-the-president-and-the-prime-minister.md",
+      "word_count": 1017,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 39,
+      "title": "A Partial Commission's Unscrupulous Report",
+      "filename": "039-a-partial-commissions-unscrupulous-report.md",
+      "word_count": 666,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 40,
+      "title": "Babri Masjid Issue",
+      "filename": "040-babri-masjid-issue.md",
+      "word_count": 2746,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 41,
+      "title": "Both Communist Parties Again in a Dilemma",
+      "filename": "041-both-communist-parties-again-in-a-dilemma.md",
+      "word_count": 697,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 42,
+      "title": "War Scare between India and Pakistan",
+      "filename": "042-war-scare-between-india-and-pakistan.md",
+      "word_count": 1322,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 43,
+      "title": "What Should be India's Response to Pak A-Bomb",
+      "filename": "043-what-should-be-indias-response-to-pak-a-bomb.md",
+      "word_count": 2115,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 44,
+      "title": "Relation between Religion and Politics",
+      "filename": "044-relation-between-religion-and-politics.md",
+      "word_count": 3166,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 45,
+      "title": "The Slogan of a Presidential Form of Government",
+      "filename": "045-the-slogan-of-a-presidential-form-of-government.md",
+      "word_count": 1681,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 46,
+      "title": "The Problem of Unemployment",
+      "filename": "046-the-problem-of-unemployment.md",
+      "word_count": 6343,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 47,
+      "title": "Exposure of the Weaknesses of an Unfair Social Order; Time for Stock-taking",
+      "filename": "047-exposure-of-the-weaknesses-of-an-unfair-social-order-time-for-stock-taking.md",
+      "word_count": 7452,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 48,
+      "title": "Key Points in Our Present Mass Explanation",
+      "filename": "048-key-points-in-our-present-mass-explanation.md",
+      "word_count": 2196,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 49,
+      "title": "Programme and Constitution of the Internationalist Democratic Workers Federation (Draft)",
+      "filename": "049-programme-and-constitution-of-the-internationalist-democratic-workers-federation.md",
+      "word_count": 4747,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 50,
+      "title": "Programme and Constitution of the Internationalist Democratic Students Front (Draft)",
+      "filename": "050-programme-and-constitution-of-the-internationalist-democratic-students-front-dra.md",
+      "word_count": 3611,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 51,
+      "title": "The Question of Centre-State Relations",
+      "filename": "051-the-question-of-centre-state-relations.md",
+      "word_count": 4107,
+      "date": "March 1987"
+    },
+    {
+      "chapter_number": 52,
+      "title": "Spectre of Famine over India and Our Task",
+      "filename": "052-spectre-of-famine-over-india-and-our-task.md",
+      "word_count": 1368,
+      "date": "June 1987"
+    },
+    {
+      "chapter_number": 53,
+      "title": "Rout of the Congress in Haryana Poll",
+      "filename": "053-rout-of-the-congress-in-haryana-poll.md",
+      "word_count": 1663,
+      "date": "June 1987"
+    },
+    {
+      "chapter_number": 54,
+      "title": "The Problem of Corruption in India",
+      "filename": "054-the-problem-of-corruption-in-india.md",
+      "word_count": 1614,
+      "date": "June 1987"
+    },
+    {
+      "chapter_number": 55,
+      "title": "How is the Indian Economy Today?",
+      "filename": "055-how-is-the-indian-economy-today.md",
+      "word_count": 5570,
+      "date": "June 1987"
+    },
+    {
+      "chapter_number": 56,
+      "title": "Political Turmoil in India's Social Process",
+      "filename": "056-political-turmoil-in-indias-social-process.md",
+      "word_count": 3898,
+      "date": "June 1987"
+    },
+    {
+      "chapter_number": 57,
+      "title": "Question of Building a National Alternative in India",
+      "filename": "057-question-of-building-a-national-alternative-in-india.md",
+      "word_count": 2260,
+      "date": "September 1987"
+    },
+    {
+      "chapter_number": 58,
+      "title": "Rajiv's Lankan Accord Proves a Misadventure",
+      "filename": "058-rajivs-lankan-accord-proves-a-misadventure.md",
+      "word_count": 1503,
+      "date": "September 1987"
+    },
+    {
+      "chapter_number": 59,
+      "title": "Problems of Nationalities, Minorities and Dalits and Restructuring of India on the Principles of Federalism and Autonomy",
+      "filename": "059-problems-of-nationalities-minorities-and-dalits-and-restructuring-of-india-on-th.md",
+      "word_count": 5228,
+      "date": "September 1987"
+    },
+    {
+      "chapter_number": 60,
+      "title": "Formation of Jammu State Would Benefit the People of Jammu-Kashmir as well as India",
+      "filename": "060-formation-of-jammu-state-would-benefit-the-people-of-jammu-kashmir-as-well-as-in.md",
+      "word_count": 3334,
+      "date": "September 1987"
+    },
+    {
+      "chapter_number": 61,
+      "title": "Centre Should Open Dialogue with All Sikh Organisations and Suggest Regional Autonomy as Solution of Punjab Problem",
+      "filename": "061-centre-should-open-dialogue-with-all-sikh-organisations-and-suggest-regional-aut.md",
+      "word_count": 6066,
+      "date": "September 1987"
+    },
+    {
+      "chapter_number": 62,
+      "title": "Minutes of the Third Congress of the Internationalist Democratic Party",
+      "filename": "062-minutes-of-the-third-congress-of-the-internationalist-democratic-party.md",
+      "word_count": 11480,
+      "date": "March 1988"
+    },
+    {
+      "chapter_number": 63,
+      "title": "Inaugural Address by the General Secretary",
+      "filename": "063-inaugural-address-by-the-general-secretary.md",
+      "word_count": 4993,
+      "date": "March 1988"
+    },
+    {
+      "chapter_number": 64,
+      "title": "Programme of the Internationalist Democratic Party",
+      "filename": "064-programme-of-the-internationalist-democratic-party.md",
+      "word_count": 15441,
+      "date": "March 1988"
+    },
+    {
+      "chapter_number": 65,
+      "title": "Rules of the Internationalist Democratic Party",
+      "filename": "065-rules-of-the-internationalist-democratic-party.md",
+      "word_count": 4265,
+      "date": "March 1988"
+    },
+    {
+      "chapter_number": 66,
+      "title": "Present Situation and Our Tasks on the Party and Mass Fronts",
+      "filename": "066-present-situation-and-our-tasks-on-the-party-and-mass-fronts.md",
+      "word_count": 8356,
+      "date": "March 1988"
+    },
+    {
+      "chapter_number": 67,
+      "title": "Annexure: Facts Concerning Wars and Facts Concerning English",
+      "filename": "067-annexure-facts-concerning-wars-and-facts-concerning-english.md",
+      "word_count": 553
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T19:50:06.366455",
+  "reorganization_note": "Restructured to match PDF Table of Contents (65 articles + Foreword + Annexure = 67 entries). Duplicates removed, split sections merged."
+}

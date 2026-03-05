@@ -1,0 +1,16 @@
+## Indira Clique Plans to Disrupt the Workers’ Struggle by Hook or by Crook
+August 1980
+
+Anticipating mass resistance to the deteriorating political-economic conditions in India, the Indira clique is giving its main attention to forestall the workers’ struggle by hook or by crook. In this attempt, it is mobilising the entire resources at its command. Sometimes back, it called a meeting of all the comprador-revisionist trade union leaders and urged them to make a common cause for preventing workers’ strikes in order to ‘increase production’. Later, it summoned a conference of the state labour ministers who were instructed to use both the soft and hard measures in order to control the workers’ agitation. Thereafter, it held a session of the barons of industry, apprised them about its own anti-worker policy and performance and finally made a joint programme with them to crush the workers’ movement.
+
+While preparing its own class forces, it chalked out simultaneous plans to disrupt the workers’ forces, through official means.
+
+Firstly, it decided to organise the agricultural workers in the government-run unions. The union labour minister made an announcement in the Lok Sabha (July 1980) that “the government was thinking of steps to organise the agricultural workers so that they could assert and secure their rights. If necessary, financial assistance should be given to them for organising themselves.”
+
+He further said that “the agricultural labour would be organised on constructive and not on agitational lines. They had been suppressed for long and should be protected properly. The standing committee on labour had recommended the appointment of social workers in such a way that peace and tranquillity in the rural areas were not disturbed. The government wanted the social workers to be trained for the purpose and to link the entire thing with the rural employment scheme.”
+
+Secondly, in order to woo the industrial labour, it issued the recent bonus ordinance.
+
+Thirdly, it has decided that the central government should take over the power for an intervention in a strike anywhere in India in case the said strike goes beyond 30 days. So far, the constitutional position is that only the state government can intervene, and the centre has no jurisdiction whatsoever. Now the central government has urged the state labour ministers to sound the labour leaders and call a meeting of both employers and employees to explain to them the rationale behind this decision.
+
+The above-said schemes of the Indira clique, like its earlier anti-working class measures of the emergency days, will ultimately prove futile to prevent the flood of workers’ struggles. Because so long as workers’ exploitation and oppression lasts, they are bound to struggle, come what may. However, the workers can win a durable victory only if they organise their own political party which leads their armed revolution for overthrowing the reactionary ruling classes along with their reactionary state and consequently seizing political power.

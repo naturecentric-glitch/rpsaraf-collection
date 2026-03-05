@@ -1,0 +1,10 @@
+## Indira Comprador Clique’s Bonus Ordinance—the Same Old Stuff
+August 1980
+
+After 7 months’ repeated clamouring that it is going to produce a unique formula on bonus, the Indira clique has, at last, come out with an ordinance embodying the same old stuff as was contained in the old bonus act (1965). To take such a long time for announcing the same old thing is illogical from every viewpoint. Obviously, this reflects its reactionary thinking that delaying tactics and generation of false hopes would cool down the tempers of the working class.
+
+Looking from any angle, the bonus ordinance is favourable to the capitalist class. Because it has raised neither the percentage of bonus (that is, a minimum bonus of 8.33% payable to all and, depending on profit, the maximum percentage to rise up to 20%) nor widened its scope to more categories of workers; in fact, this percentage in the old act had been adopted at the instance of the capitalists as the workers were at that time demanding a higher percentage than this.
+
+While making this big fuss, the labour minister bragged that henceforward the ad hoc decisions about bonus taken from year to year would no longer be necessary. Like a charlatan, he sermonised the working class to increase industrial production and labour productivity—an all-known fact that, while the working class is, by devoting its creativeness and energy, increasing industrial production and labour productivity year by year, its wage-share in the increased production is falling down annually.
+
+But this is the law of the capitalist society. So long as this society (whether under direct imperialism or under the alliance between imperialism and its compradors) lasts, the workers lot, whether they get more percentage of bonus or less, cannot be bettered. Only by overthrowing imperialism and its agents and seizing political power, can the proletariat liberate the whole people, including itself.

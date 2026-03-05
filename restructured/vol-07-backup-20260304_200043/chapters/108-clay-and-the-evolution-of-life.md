@@ -1,0 +1,4 @@
+## Clay and the Evolution of Life
+Times of India, 17.02.1985, Sunday Review, P VI
+
+clay can store and transfer energy has been confirmed through experiments showing that clays release soft ultraviolet light when they are wetted with organic liquids, water, irradiated, dried, crushed or ground up. However, to lend further credibility to the idea that life might have evolved from clays, scientists must show that the substances are capable of performing other functions critical to life systems, Ms. Coyne said. “(We must show) first of all, is there really enough energy to do something with, and second that you can use that energy to derive chemical reactions,” she said. Dr. Graham Cairns-Smith, a chemist at the University of Glasgow, said he believes clay was not just a catalyst for life but the actual “low tech” material that gave rise to progressively more sophisticated or “high tech” life forms.

@@ -1,0 +1,934 @@
+{
+  "volume_number": 7,
+  "total_pages": 450,
+  "total_words": 175758,
+  "total_articles": 154,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "COLLECTED WORKS OF R.P. SARAF (Volume VII)",
+      "filename": "001-collected-works-of-rp-saraf-volume-vii.md",
+      "word_count": 38
+    },
+    {
+      "chapter_number": 2,
+      "title": "FOREWORD",
+      "filename": "002-foreword.md",
+      "word_count": 1970
+    },
+    {
+      "chapter_number": 3,
+      "title": "CONTENTS",
+      "filename": "003-contents.md",
+      "word_count": 925
+    },
+    {
+      "chapter_number": 4,
+      "title": "Nuclear World Imperialist War is Not Inevitable; It can, and must, be Averted Through Mass Action",
+      "filename": "004-nuclear-world-imperialist-war-is-not-inevitable-it-can-and-must-be-averted-throu.md",
+      "word_count": 1354
+    },
+    {
+      "chapter_number": 5,
+      "title": "Declining Economic Position of US Monopoly Capital",
+      "filename": "005-declining-economic-position-of-us-monopoly-capital.md",
+      "word_count": 388
+    },
+    {
+      "chapter_number": 6,
+      "title": "Andropov’s Demise and Chernenko’s Succession",
+      "filename": "006-andropovs-demise-and-chernenkos-succession.md",
+      "word_count": 549
+    },
+    {
+      "chapter_number": 7,
+      "title": "Russian Claim on Aid to LDCs Challenged",
+      "filename": "007-russian-claim-on-aid-to-ldcs-challenged.md",
+      "word_count": 464
+    },
+    {
+      "chapter_number": 8,
+      "title": "Surfacing of Russo-Cuban Differences",
+      "filename": "008-surfacing-of-russo-cuban-differences.md",
+      "word_count": 210
+    },
+    {
+      "chapter_number": 9,
+      "title": "1,400 Hangings in China in 1983",
+      "filename": "009-1400-hangings-in-china-in-1983.md",
+      "word_count": 391
+    },
+    {
+      "chapter_number": 10,
+      "title": "China Offers to Store Nuclear Waste",
+      "filename": "010-china-offers-to-store-nuclear-waste.md",
+      "word_count": 374
+    },
+    {
+      "chapter_number": 11,
+      "title": "China’s Increasing Collaboration with US Capital",
+      "filename": "011-chinas-increasing-collaboration-with-us-capital.md",
+      "word_count": 502
+    },
+    {
+      "chapter_number": 12,
+      "title": "Non-aligned Countries the Biggest Customers for Arms",
+      "filename": "012-non-aligned-countries-the-biggest-customers-for-arms.md",
+      "word_count": 413
+    },
+    {
+      "chapter_number": 13,
+      "title": "War-Mongering by “Non-Aligned” Ruling Groups",
+      "filename": "013-war-mongering-by-non-aligned-ruling-groups.md",
+      "word_count": 431
+    },
+    {
+      "chapter_number": 14,
+      "title": "Debt Crisis in the LDCs",
+      "filename": "014-debt-crisis-in-the-ldcs.md",
+      "word_count": 535
+    },
+    {
+      "chapter_number": 15,
+      "title": "Ruling Group’s War-Mongering and War Preparations",
+      "filename": "015-ruling-groups-war-mongering-and-war-preparations.md",
+      "word_count": 391
+    },
+    {
+      "chapter_number": 16,
+      "title": "Ustinov in India and Li in Pakistan",
+      "filename": "016-ustinov-in-india-and-li-in-pakistan.md",
+      "word_count": 432
+    },
+    {
+      "chapter_number": 17,
+      "title": "Myth of Russian Economic Aid to India",
+      "filename": "017-myth-of-russian-economic-aid-to-india.md",
+      "word_count": 465
+    },
+    {
+      "chapter_number": 18,
+      "title": "Saddam Clique’s Criminal Use of Chemical Weapons",
+      "filename": "018-saddam-cliques-criminal-use-of-chemical-weapons.md",
+      "word_count": 280
+    },
+    {
+      "chapter_number": 19,
+      "title": "South Africa’s New Multi-Sided Manipulations",
+      "filename": "019-south-africas-new-multi-sided-manipulations.md",
+      "word_count": 494
+    },
+    {
+      "chapter_number": 20,
+      "title": "Continuing Deadlock in the EEC",
+      "filename": "020-continuing-deadlock-in-the-eec.md",
+      "word_count": 348
+    },
+    {
+      "chapter_number": 21,
+      "title": "Superpowers Striving to Make UN Defunct",
+      "filename": "021-superpowers-striving-to-make-un-defunct.md",
+      "word_count": 280
+    },
+    {
+      "chapter_number": 22,
+      "title": "World Monopoly Capitalism and Its Essential Elements",
+      "filename": "022-world-monopoly-capitalism-and-its-essential-elements.md",
+      "word_count": 11743
+    },
+    {
+      "chapter_number": 23,
+      "title": "Not Only Production, Consciousness and Being (Existence) were also Social in the Pre-Capitalist Formations",
+      "filename": "023-not-only-production-consciousness-and-being-existence-were-also-social-in-the-pr.md",
+      "word_count": 3187
+    },
+    {
+      "chapter_number": 24,
+      "title": "Introduction to PCC’s Resolution on Party Methodology",
+      "filename": "024-introduction-to-pccs-resolution-on-party-methodology.md",
+      "word_count": 882
+    },
+    {
+      "chapter_number": 25,
+      "title": "On Our Party Methodology",
+      "filename": "025-on-our-party-methodology.md",
+      "word_count": 7513
+    },
+    {
+      "chapter_number": 26,
+      "title": "Charter of Immediate Mass Demands Concerning the Internationalist Mazdoor Front",
+      "filename": "026-charter-of-immediate-mass-demands-concerning-the-internationalist-mazdoor-front.md",
+      "word_count": 930
+    },
+    {
+      "chapter_number": 27,
+      "title": "Charter of Immediate Mass Demands Concerning the Semi-Proletarian Front",
+      "filename": "027-charter-of-immediate-mass-demands-concerning-the-semi-proletarian-front.md",
+      "word_count": 310
+    },
+    {
+      "chapter_number": 28,
+      "title": "Charter of Immediate Mass Demands Concerning the Semi-Proletarian Front",
+      "filename": "028-charter-of-immediate-mass-demands-concerning-the-semi-proletarian-front.md",
+      "word_count": 590
+    },
+    {
+      "chapter_number": 29,
+      "title": "Charter of Immediate Mass Demands Concerning the Middle Peasant Front",
+      "filename": "029-charter-of-immediate-mass-demands-concerning-the-middle-peasant-front.md",
+      "word_count": 74
+    },
+    {
+      "chapter_number": 30,
+      "title": "Charter of Immediate Mass Demands Concerning the Employees Front",
+      "filename": "030-charter-of-immediate-mass-demands-concerning-the-employees-front.md",
+      "word_count": 123
+    },
+    {
+      "chapter_number": 31,
+      "title": "Charter of Immediate Mass Demands Concerning the Women Front",
+      "filename": "031-charter-of-immediate-mass-demands-concerning-the-women-front.md",
+      "word_count": 164
+    },
+    {
+      "chapter_number": 32,
+      "title": "Charter of Immediate Mass Demands Concerning the Unemployed Front",
+      "filename": "032-charter-of-immediate-mass-demands-concerning-the-unemployed-front.md",
+      "word_count": 31
+    },
+    {
+      "chapter_number": 33,
+      "title": "Charter of Immediate Mass Demands Concerning the Students & Youth Front",
+      "filename": "033-charter-of-immediate-mass-demands-concerning-the-students-youth-front.md",
+      "word_count": 146
+    },
+    {
+      "chapter_number": 34,
+      "title": "Charter of Immediate Mass Demands Concerning the Anti-Imperialist War Front",
+      "filename": "034-charter-of-immediate-mass-demands-concerning-the-anti-imperialist-war-front.md",
+      "word_count": 186
+    },
+    {
+      "chapter_number": 35,
+      "title": "Charter of Immediate Mass Demands Concerning the Parliamentary Front",
+      "filename": "035-charter-of-immediate-mass-demands-concerning-the-parliamentary-front.md",
+      "word_count": 188
+    },
+    {
+      "chapter_number": 36,
+      "title": "Charter of Immediate Mass Demands Concerning the Cultural Front",
+      "filename": "036-charter-of-immediate-mass-demands-concerning-the-cultural-front.md",
+      "word_count": 227
+    },
+    {
+      "chapter_number": 37,
+      "title": "Charter of Immediate Mass Demands Concerning the Civil Liberties Front",
+      "filename": "037-charter-of-immediate-mass-demands-concerning-the-civil-liberties-front.md",
+      "word_count": 246
+    },
+    {
+      "chapter_number": 38,
+      "title": "Chart I: The Particulars Regarding Party Members and Activists",
+      "filename": "038-chart-i-the-particulars-regarding-party-members-and-activists.md",
+      "word_count": 119
+    },
+    {
+      "chapter_number": 39,
+      "title": "Chart II: The Main Points of Reporting by the Given Units to Their Next Higher Units and by the Comrades to Their Respective Units",
+      "filename": "039-chart-ii-the-main-points-of-reporting-by-the-given-units-to-their-next-higher-un.md",
+      "word_count": 294
+    },
+    {
+      "chapter_number": 40,
+      "title": "Simple Course for the Elementary Ideo-Political Education of the Proletariat",
+      "filename": "040-simple-course-for-the-elementary-ideo-political-education-of-the-proletariat.md",
+      "word_count": 282
+    },
+    {
+      "chapter_number": 41,
+      "title": "The Subject-Matter of the Study Circle for the Activists Coming from among the Proletariat",
+      "filename": "041-the-subject-matter-of-the-study-circle-for-the-activists-coming-from-among-the-p.md",
+      "word_count": 133
+    },
+    {
+      "chapter_number": 42,
+      "title": "A Reign of Terror in Punjab",
+      "filename": "042-a-reign-of-terror-in-punjab.md",
+      "word_count": 3535
+    },
+    {
+      "chapter_number": 43,
+      "title": "On the “Positions of the International Communist Current”",
+      "filename": "043-on-the-positions-of-the-international-communist-current.md",
+      "word_count": 4368
+    },
+    {
+      "chapter_number": 44,
+      "title": "On the Declaration of Maoist RIM",
+      "filename": "044-on-the-declaration-of-maoist-rim.md",
+      "word_count": 5671
+    },
+    {
+      "chapter_number": 45,
+      "title": "National Question in History and Theory",
+      "filename": "045-national-question-in-history-and-theory.md",
+      "word_count": 6346
+    },
+    {
+      "chapter_number": 46,
+      "title": "In India’s Coming Election, Our Party’s Task is to Expose Parliamentarianism, Without Putting Up any Candidate",
+      "filename": "046-in-indias-coming-election-our-partys-task-is-to-expose-parliamentarianism-withou.md",
+      "word_count": 4464
+    },
+    {
+      "chapter_number": 47,
+      "title": "World Bank’s 1984 World Development Report",
+      "filename": "047-world-banks-1984-world-development-report.md",
+      "word_count": 832
+    },
+    {
+      "chapter_number": 48,
+      "title": "Fourth Conference of UN Industrial Development Organisation",
+      "filename": "048-fourth-conference-of-un-industrial-development-organisation.md",
+      "word_count": 647
+    },
+    {
+      "chapter_number": 49,
+      "title": "Second Global Conference on Population",
+      "filename": "049-second-global-conference-on-population.md",
+      "word_count": 1524
+    },
+    {
+      "chapter_number": 50,
+      "title": "UNCTAD’s 1984 Trade and Development Report",
+      "filename": "050-unctads-1984-trade-and-development-report.md",
+      "word_count": 621
+    },
+    {
+      "chapter_number": 51,
+      "title": "IMF’s 1984 Annual Report",
+      "filename": "051-imfs-1984-annual-report.md",
+      "word_count": 870
+    },
+    {
+      "chapter_number": 52,
+      "title": "GATT’s Assessment of International Trade Situation, 1984",
+      "filename": "052-gatts-assessment-of-international-trade-situation-1984.md",
+      "word_count": 414
+    },
+    {
+      "chapter_number": 53,
+      "title": "Commonwealth Expert Group Report, 1984",
+      "filename": "053-commonwealth-expert-group-report-1984.md",
+      "word_count": 503
+    },
+    {
+      "chapter_number": 54,
+      "title": "Two Imperialist Summits",
+      "filename": "054-two-imperialist-summits.md",
+      "word_count": 1119
+    },
+    {
+      "chapter_number": 55,
+      "title": "Moscow’s Tricky Attitude towards Disarmament and Detente",
+      "filename": "055-moscows-tricky-attitude-towards-disarmament-and-detente.md",
+      "word_count": 538
+    },
+    {
+      "chapter_number": 56,
+      "title": "Disillusionment of pro-Russian Regimes in Africa",
+      "filename": "056-disillusionment-of-pro-russian-regimes-in-africa.md",
+      "word_count": 465
+    },
+    {
+      "chapter_number": 57,
+      "title": "Another Instance of Sino-US Collision",
+      "filename": "057-another-instance-of-sino-us-collision.md",
+      "word_count": 228
+    },
+    {
+      "chapter_number": 58,
+      "title": "Libya-Morocco Union Treaty",
+      "filename": "058-libya-morocco-union-treaty.md",
+      "word_count": 610
+    },
+    {
+      "chapter_number": 59,
+      "title": "Another CPM Duplicity",
+      "filename": "059-another-cpm-duplicity.md",
+      "word_count": 270
+    },
+    {
+      "chapter_number": 60,
+      "title": "Toppling Game in Sikkim, Kashmir and Andhra",
+      "filename": "060-toppling-game-in-sikkim-kashmir-and-andhra.md",
+      "word_count": 373
+    },
+    {
+      "chapter_number": 61,
+      "title": "Present State of Global Economy and Political Economics",
+      "filename": "061-present-state-of-global-economy-and-political-economics.md",
+      "word_count": 273
+    },
+    {
+      "chapter_number": 62,
+      "title": "Present State of Global Economy and Political Economics",
+      "filename": "062-present-state-of-global-economy-and-political-economics.md",
+      "word_count": 13194
+    },
+    {
+      "chapter_number": 63,
+      "title": "Indira Gandhi’s Assassination and Its Aftermath—A Historical Review",
+      "filename": "063-indira-gandhis-assassination-and-its-aftermatha-historical-review.md",
+      "word_count": 13930
+    },
+    {
+      "chapter_number": 64,
+      "title": "India’s post-Election Situation and Our Immediate Tasks",
+      "filename": "064-indias-post-election-situation-and-our-immediate-tasks.md",
+      "word_count": 2524
+    },
+    {
+      "chapter_number": 65,
+      "title": "State of World Monopoly Capitalism",
+      "filename": "065-state-of-world-monopoly-capitalism.md",
+      "word_count": 8184
+    },
+    {
+      "chapter_number": 66,
+      "title": "Oppose Manufacture of A-Bomb, Pak or Indian, Campaign for an anti-Imperialist Confederation of India and Pakistan",
+      "filename": "066-oppose-manufacture-of-a-bomb-pak-or-indian-campaign-for-an-anti-imperialist-conf.md",
+      "word_count": 592
+    },
+    {
+      "chapter_number": 67,
+      "title": "Organise Movement against Two Super-Imperialist Powers",
+      "filename": "067-organise-movement-against-two-super-imperialist-powers.md",
+      "word_count": 1216
+    },
+    {
+      "chapter_number": 68,
+      "title": "Air India Tragedy Being Used for Nefarious Aims",
+      "filename": "068-air-india-tragedy-being-used-for-nefarious-aims.md",
+      "word_count": 238
+    },
+    {
+      "chapter_number": 69,
+      "title": "India’s High Cost Economy",
+      "filename": "069-indias-high-cost-economy.md",
+      "word_count": 691
+    },
+    {
+      "chapter_number": 70,
+      "title": "Rs 37,000 Crore Black Money in India",
+      "filename": "070-rs-37000-crore-black-money-in-india.md",
+      "word_count": 190
+    },
+    {
+      "chapter_number": 71,
+      "title": "Sarkaria Commission Indicts Government",
+      "filename": "071-sarkaria-commission-indicts-government.md",
+      "word_count": 258
+    },
+    {
+      "chapter_number": 72,
+      "title": "Rajiv’s Neo-Colonial Approach All Along the Line",
+      "filename": "072-rajivs-neo-colonial-approach-all-along-the-line.md",
+      "word_count": 3786
+    },
+    {
+      "chapter_number": 73,
+      "title": "Rajiv-Longowal Pact is Unlikely to Lessen Tension",
+      "filename": "073-rajiv-longowal-pact-is-unlikely-to-lessen-tension.md",
+      "word_count": 2367
+    },
+    {
+      "chapter_number": 74,
+      "title": "The 11-point Rajiiv-Longowal Agreement",
+      "filename": "074-the-11-point-rajiiv-longowal-agreement.md",
+      "word_count": 1030
+    },
+    {
+      "chapter_number": 75,
+      "title": "Setback for Tripura Ruling Left Front",
+      "filename": "075-setback-for-tripura-ruling-left-front.md",
+      "word_count": 173
+    },
+    {
+      "chapter_number": 76,
+      "title": "AITUC Delegation Visits China",
+      "filename": "076-aituc-delegation-visits-china.md",
+      "word_count": 234
+    },
+    {
+      "chapter_number": 77,
+      "title": "45% of Private Corporate Sector Owned by Government",
+      "filename": "077-45-of-private-corporate-sector-owned-by-government.md",
+      "word_count": 284
+    },
+    {
+      "chapter_number": 78,
+      "title": "243.2 Lakh Workers in Organised Sector in 1984",
+      "filename": "078-2432-lakh-workers-in-organised-sector-in-1984.md",
+      "word_count": 172
+    },
+    {
+      "chapter_number": 79,
+      "title": "Bulging Arsenals of US and Russia",
+      "filename": "079-bulging-arsenals-of-us-and-russia.md",
+      "word_count": 342
+    },
+    {
+      "chapter_number": 80,
+      "title": "US Budget Deficits Threaten Global Economy",
+      "filename": "080-us-budget-deficits-threaten-global-economy.md",
+      "word_count": 281
+    },
+    {
+      "chapter_number": 81,
+      "title": "USA’s Foreign Debt Nearing $500 Billion",
+      "filename": "081-usas-foreign-debt-nearing-500-billion.md",
+      "word_count": 467
+    },
+    {
+      "chapter_number": 82,
+      "title": "Dollar’s “Speculative Bubble” May Create Financial Turmoil",
+      "filename": "082-dollars-speculative-bubble-may-create-financial-turmoil.md",
+      "word_count": 261
+    },
+    {
+      "chapter_number": 83,
+      "title": "US Stands Fourth in World Per Capita Income",
+      "filename": "083-us-stands-fourth-in-world-per-capita-income.md",
+      "word_count": 178
+    },
+    {
+      "chapter_number": 84,
+      "title": "Eleven Million US Youth Live In Poverty",
+      "filename": "084-eleven-million-us-youth-live-in-poverty.md",
+      "word_count": 79
+    },
+    {
+      "chapter_number": 85,
+      "title": "Moscow Relates One More Disinformation",
+      "filename": "085-moscow-relates-one-more-disinformation.md",
+      "word_count": 350
+    },
+    {
+      "chapter_number": 86,
+      "title": "Russian Block Takes More UN Aid than Its Contribution",
+      "filename": "086-russian-block-takes-more-un-aid-than-its-contribution.md",
+      "word_count": 198
+    },
+    {
+      "chapter_number": 87,
+      "title": "Fall in World Bank Lending",
+      "filename": "087-fall-in-world-bank-lending.md",
+      "word_count": 288
+    },
+    {
+      "chapter_number": 88,
+      "title": "UNO’s 1985 World Population Report",
+      "filename": "088-unos-1985-world-population-report.md",
+      "word_count": 368
+    },
+    {
+      "chapter_number": 89,
+      "title": "UNO’s 1985 World Population Report",
+      "filename": "089-unos-1985-world-population-report.md",
+      "word_count": 272
+    },
+    {
+      "chapter_number": 90,
+      "title": "Situation of the World Poverty, Malnutrition and Disease",
+      "filename": "090-situation-of-the-world-poverty-malnutrition-and-disease.md",
+      "word_count": 338
+    },
+    {
+      "chapter_number": 91,
+      "title": "Crime Rate Rises in Developed Countries",
+      "filename": "091-crime-rate-rises-in-developed-countries.md",
+      "word_count": 260
+    },
+    {
+      "chapter_number": 92,
+      "title": "Indonesia Violating Human Rights in East Timor",
+      "filename": "092-indonesia-violating-human-rights-in-east-timor.md",
+      "word_count": 210
+    },
+    {
+      "chapter_number": 93,
+      "title": "Women—a Highly Oppressed Lot",
+      "filename": "093-womena-highly-oppressed-lot.md",
+      "word_count": 193
+    },
+    {
+      "chapter_number": 94,
+      "title": "A Robot Goes Wild",
+      "filename": "094-a-robot-goes-wild.md",
+      "word_count": 164
+    },
+    {
+      "chapter_number": 95,
+      "title": "Trends and Tendencies in the Movement of Capital",
+      "filename": "095-trends-and-tendencies-in-the-movement-of-capital.md",
+      "word_count": 8985
+    },
+    {
+      "chapter_number": 96,
+      "title": "Expose Bourgeois Parliamentarianism and Bourgeois Parties by Rousing the Masses on Important Mass Demands",
+      "filename": "096-expose-bourgeois-parliamentarianism-and-bourgeois-parties-by-rousing-the-masses.md",
+      "word_count": 353
+    },
+    {
+      "chapter_number": 97,
+      "title": "Expose Bourgeois Parliamentarianism and Bourgeois Parties by Rousing the Masses on Important Mass Demands",
+      "filename": "097-expose-bourgeois-parliamentarianism-and-bourgeois-parties-by-rousing-the-masses.md",
+      "word_count": 1008
+    },
+    {
+      "chapter_number": 98,
+      "title": "Programme and Constitution of the Front against Imperialist War (Draft)",
+      "filename": "098-programme-and-constitution-of-the-front-against-imperialist-war-draft.md",
+      "word_count": 1534
+    },
+    {
+      "chapter_number": 99,
+      "title": "“Challenge of Education —A Policy Perspective” (Summary)",
+      "filename": "099-challenge-of-education-a-policy-perspective-summary.md",
+      "word_count": 1016
+    },
+    {
+      "chapter_number": 100,
+      "title": "On the Conception of Reality",
+      "filename": "100-on-the-conception-of-reality.md",
+      "word_count": 6658
+    },
+    {
+      "chapter_number": 101,
+      "title": "Political Change Demands Broad Mass Unity based on Both Non-Armed and Armed Struggle",
+      "filename": "101-political-change-demands-broad-mass-unity-based-on-both-non-armed-and-armed-stru.md",
+      "word_count": 940
+    },
+    {
+      "chapter_number": 102,
+      "title": "On Two Documents Authored by Some Comrades",
+      "filename": "102-on-two-documents-authored-by-some-comrades.md",
+      "word_count": 8743
+    },
+    {
+      "chapter_number": 103,
+      "title": "Programme and Constitution of the Internationalist Democratic Front (IDF) (Draft)",
+      "filename": "103-programme-and-constitution-of-the-internationalist-democratic-front-idf-draft.md",
+      "word_count": 2397
+    },
+    {
+      "chapter_number": 104,
+      "title": "Character of Mass Demands of IDF",
+      "filename": "104-character-of-mass-demands-of-idf.md",
+      "word_count": 487
+    },
+    {
+      "chapter_number": 105,
+      "title": "Relation between Nature and Society and between Man and Man",
+      "filename": "105-relation-between-nature-and-society-and-between-man-and-man.md",
+      "word_count": 3610
+    },
+    {
+      "chapter_number": 106,
+      "title": "Facts Speak for Themselves",
+      "filename": "106-facts-speak-for-themselves.md",
+      "word_count": 1986
+    },
+    {
+      "chapter_number": 107,
+      "title": "Some Facts Concerning Science, Imperialist Rearmament and System and India",
+      "filename": "107-some-facts-concerning-science-imperialist-rearmament-and-system-and-india.md",
+      "word_count": 744
+    },
+    {
+      "chapter_number": 108,
+      "title": "Clay and the Evolution of Life",
+      "filename": "108-clay-and-the-evolution-of-life.md",
+      "word_count": 149
+    },
+    {
+      "chapter_number": 109,
+      "title": "Seven states of matter",
+      "filename": "109-seven-states-of-matter.md",
+      "word_count": 300
+    },
+    {
+      "chapter_number": 110,
+      "title": "Factory-Produced Food",
+      "filename": "110-factory-produced-food.md",
+      "word_count": 428
+    },
+    {
+      "chapter_number": 111,
+      "title": "Global Military Spending and Malnutrition",
+      "filename": "111-global-military-spending-and-malnutrition.md",
+      "word_count": 148
+    },
+    {
+      "chapter_number": 112,
+      "title": "The Cost of Arms",
+      "filename": "112-the-cost-of-arms.md",
+      "word_count": 53
+    },
+    {
+      "chapter_number": 113,
+      "title": "World Military Expenditure Statistics",
+      "filename": "113-world-military-expenditure-statistics.md",
+      "word_count": 553
+    },
+    {
+      "chapter_number": 114,
+      "title": "Alternative Uses for Military Funds",
+      "filename": "114-alternative-uses-for-military-funds.md",
+      "word_count": 320
+    },
+    {
+      "chapter_number": 115,
+      "title": "World Military Spending vs Aid",
+      "filename": "115-world-military-spending-vs-aid.md",
+      "word_count": 68
+    },
+    {
+      "chapter_number": 116,
+      "title": "Nuclear Winter",
+      "filename": "116-nuclear-winter.md",
+      "word_count": 248
+    },
+    {
+      "chapter_number": 117,
+      "title": "Computer Models of Nuclear War",
+      "filename": "117-computer-models-of-nuclear-war.md",
+      "word_count": 382
+    },
+    {
+      "chapter_number": 118,
+      "title": "Economic Management in Communist Countries",
+      "filename": "118-economic-management-in-communist-countries.md",
+      "word_count": 406
+    },
+    {
+      "chapter_number": 119,
+      "title": "Soviet Elections",
+      "filename": "119-soviet-elections.md",
+      "word_count": 280
+    },
+    {
+      "chapter_number": 120,
+      "title": "Rupee-Rouble Exchange Rate",
+      "filename": "120-rupee-rouble-exchange-rate.md",
+      "word_count": 334
+    },
+    {
+      "chapter_number": 121,
+      "title": "Communist Economic Growth Outlook",
+      "filename": "121-communist-economic-growth-outlook.md",
+      "word_count": 194
+    },
+    {
+      "chapter_number": 122,
+      "title": "Rupee-Rouble Exchange Rate",
+      "filename": "122-rupee-rouble-exchange-rate.md",
+      "word_count": 234
+    },
+    {
+      "chapter_number": 123,
+      "title": "Economic Growth in Communist Nations",
+      "filename": "123-economic-growth-in-communist-nations.md",
+      "word_count": 235
+    },
+    {
+      "chapter_number": 124,
+      "title": "Hunger in the United States",
+      "filename": "124-hunger-in-the-united-states.md",
+      "word_count": 71
+    },
+    {
+      "chapter_number": 125,
+      "title": "World Food Production and Distribution",
+      "filename": "125-world-food-production-and-distribution.md",
+      "word_count": 290
+    },
+    {
+      "chapter_number": 126,
+      "title": "World Labour Situation",
+      "filename": "126-world-labour-situation.md",
+      "word_count": 133
+    },
+    {
+      "chapter_number": 127,
+      "title": "Occupational Injuries and Illnesses",
+      "filename": "127-occupational-injuries-and-illnesses.md",
+      "word_count": 149
+    },
+    {
+      "chapter_number": 128,
+      "title": "Child Labour Statistics",
+      "filename": "128-child-labour-statistics.md",
+      "word_count": 74
+    },
+    {
+      "chapter_number": 129,
+      "title": "Global Hunger and Malnutrition",
+      "filename": "129-global-hunger-and-malnutrition.md",
+      "word_count": 47
+    },
+    {
+      "chapter_number": 130,
+      "title": "Foreign Debts of Developing Countries",
+      "filename": "130-foreign-debts-of-developing-countries.md",
+      "word_count": 50
+    },
+    {
+      "chapter_number": 131,
+      "title": "External Debt of Developing Countries",
+      "filename": "131-external-debt-of-developing-countries.md",
+      "word_count": 66
+    },
+    {
+      "chapter_number": 132,
+      "title": "Total Developing Country External Debt",
+      "filename": "132-total-developing-country-external-debt.md",
+      "word_count": 44
+    },
+    {
+      "chapter_number": 133,
+      "title": "US Military Aid to Central America",
+      "filename": "133-us-military-aid-to-central-america.md",
+      "word_count": 89
+    },
+    {
+      "chapter_number": 134,
+      "title": "Debt Burden of Developing Countries",
+      "filename": "134-debt-burden-of-developing-countries.md",
+      "word_count": 215
+    },
+    {
+      "chapter_number": 135,
+      "title": "Migration of Qualified People",
+      "filename": "135-migration-of-qualified-people.md",
+      "word_count": 180
+    },
+    {
+      "chapter_number": 136,
+      "title": "International Weapons Trade",
+      "filename": "136-international-weapons-trade.md",
+      "word_count": 342
+    },
+    {
+      "chapter_number": 137,
+      "title": "Global Wealth and Living Standards",
+      "filename": "137-global-wealth-and-living-standards.md",
+      "word_count": 442
+    },
+    {
+      "chapter_number": 138,
+      "title": "Public Debt of the Indian Government",
+      "filename": "138-public-debt-of-the-indian-government.md",
+      "word_count": 61
+    },
+    {
+      "chapter_number": 139,
+      "title": "India’s External Debt Liability",
+      "filename": "139-indias-external-debt-liability.md",
+      "word_count": 34
+    },
+    {
+      "chapter_number": 140,
+      "title": "India’s Outstanding External Public Debt",
+      "filename": "140-indias-outstanding-external-public-debt.md",
+      "word_count": 27
+    },
+    {
+      "chapter_number": 141,
+      "title": "Foreign Aid to India",
+      "filename": "141-foreign-aid-to-india.md",
+      "word_count": 132
+    },
+    {
+      "chapter_number": 142,
+      "title": "Per Capita Foreign Debt of India",
+      "filename": "142-per-capita-foreign-debt-of-india.md",
+      "word_count": 87
+    },
+    {
+      "chapter_number": 143,
+      "title": "India’s Debt Servicing Liability (1985-1990)",
+      "filename": "143-indias-debt-servicing-liability-1985-1990.md",
+      "word_count": 160
+    },
+    {
+      "chapter_number": 144,
+      "title": "Technological Progress in the Indian Economy",
+      "filename": "144-technological-progress-in-the-indian-economy.md",
+      "word_count": 378
+    },
+    {
+      "chapter_number": 145,
+      "title": "Industrial Sickness and Government Debt",
+      "filename": "145-industrial-sickness-and-government-debt.md",
+      "word_count": 3007
+    },
+    {
+      "chapter_number": 146,
+      "title": "Mandays lost on account of strikes and lockouts (in millions)",
+      "filename": "146-mandays-lost-on-account-of-strikes-and-lockouts-in-millions.md",
+      "word_count": 89
+    },
+    {
+      "chapter_number": 147,
+      "title": "India’s Total Debt Service (Rs Crores)",
+      "filename": "147-indias-total-debt-service-rs-crores.md",
+      "word_count": 24
+    },
+    {
+      "chapter_number": 148,
+      "title": "The All India consumer Price Index for 1984 (Base: 1960=100)",
+      "filename": "148-the-all-india-consumer-price-index-for-1984-base-1960100.md",
+      "word_count": 64
+    },
+    {
+      "chapter_number": 149,
+      "title": "Subsidy on Food, Fertilisers and Export Promotion (Rs Crores)",
+      "filename": "149-subsidy-on-food-fertilisers-and-export-promotion-rs-crores.md",
+      "word_count": 225
+    },
+    {
+      "chapter_number": 150,
+      "title": "Exports, Imports And Trade Deficit (Rs crores)",
+      "filename": "150-exports-imports-and-trade-deficit-rs-crores.md",
+      "word_count": 97
+    },
+    {
+      "chapter_number": 151,
+      "title": "Debt Servicing of the IMF Loan (Rs Crores)",
+      "filename": "151-debt-servicing-of-the-imf-loan-rs-crores.md",
+      "word_count": 75
+    },
+    {
+      "chapter_number": 152,
+      "title": "INFLOW OF EXTERNAL ASSISTANCE: GROSS AND NET",
+      "filename": "152-inflow-of-external-assistance-gross-and-net.md",
+      "word_count": 202
+    },
+    {
+      "chapter_number": 153,
+      "title": "Selected Economic Indicators (Percentage Change Over Previous Year)",
+      "filename": "153-selected-economic-indicators-percentage-change-over-previous-year.md",
+      "word_count": 315
+    },
+    {
+      "chapter_number": 154,
+      "title": "R.P. Saraf (1924-2009)",
+      "filename": "154-rp-saraf-1924-2009.md",
+      "word_count": 211
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

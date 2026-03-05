@@ -1,0 +1,25 @@
+## Three Interrelated Strategic Tasks—Party Building, Winning Over Proletarian Majority and Forming Broadest Possible United Front
+
+(1) The said three tasks have been underlined by our programme for achieving party’s immediate strategic aim—the aim of overthrowing the world dictatorship of monopoly bourgeoisie or imperialism (including its accomplices) and of seizing political power.
+
+(2) These interrelated strategic tasks arise from our party’s world social analysis according to which the world monopoly bourgeoisie constitutes the fundamental class enemy of the world proletariat and other labouring masses, while the proletariat forms the chief motive force with the other oppressed classes being the reserve of the proletariat. Obviously, the proletariat’s historical role in this epoch gives rise to the first two strategic tasks, while the historical place of the non-proletarian oppressed classes makes the third strategic task a practical necessity.
+
+(3) In fulfilling these tasks, the party’s starting point is the actual situation, existing on these fronts.
+
+(4) In party building, the party’s basic requirement is that its cadre attain the highest class consciousness and simultaneously grow in numbers. That is to say, its requirement is to develop itself both qualitatively and quantitatively.
+
+To meet this requirement, in general, the party should constantly apply whatever it sums-up and constantly sum up whatever new experience it gets during its practice. Specifically, for its qualitative development, it should, on the one hand, raise the theoretical understanding of its members, activists and sympathisers about the party programme and its other documents and then employ them to explain this understanding to the proletariat and other labouring masses through various means and, on the other, enhance their practical understanding of class struggle and then depute them to organise and lead various proletarian and mass struggles through appropriate forms.
+
+For its quantitative growth, it should try to bring as many outside class conscious workers within the party as possible on the basis of its programme, manifesto, constitution, policy and tactics and systematically pick up revolutionary minded proletarians and semi-proletarians in the trade unions and educate them to enter the party.
+
+(5) In winning over the majority of the proletariat to its side, the party’s basic requirement is that the proletariat becomes conscious of its historical role in meeting this requirement, the hurdle is the reformist leadership in the trade union movement—a leadership which blunts the workers class consciousness, disarms them ideo-politically and thus curbs their initiative and puts them on the path of class collaboration.
+
+To remove this obstacle, the party should pursue a two-sided task in the trade unions—the task of mobilising the workers on their immediate demands, on the one hand, and of raising their class consciousness, on the other. To carry out this task, the party should, on the one hand, prepare a charter of workers immediate general and local demands and, on its basis, mobilise and unite them and, on the other, pinpoint the concrete proletarian principles on which to educate the workers. This two-sided task, in due course, leads to the exposure of the reformist leadership and consequently to the revolutionisation of the proletariat and the semi-proletariat.
+
+(6) In forming the broadest possible united front, the party’s basic requirement is that the proletarian ideo-politics and leadership be accepted by the non-proletarian classes. This requirement can be easily met if the first two requirements concerning the party building and the winning over of the majority of the proletariat to party’s side are fulfilled. The next important point in this regard is to establish a sound alliance between the proletariat and the semi-proletariat. This alliance forms the core around which the compromising classes (such as the urban middle class and middle peasantry) can be united and the conservative and undependable classes (the non-comprador bourgeoisie and rich peasantry) can be won over or, failing that, neutralised.
+
+To establish this alliance, the party should raise the class consciousness of the semi-proletariat by following the same type of two-sided task as it adopts in regard to the proletariat. Another important point in this respect is that the party should try to build the united front from above as well as from below with any party or group on every proletarian or mass issue directed against the state, government or individual class enemy.
+
+(7) To systematically carry out the above-discussed activities for fulfilling the three strategic tasks, it is necessary that all our units plan their work, consciously implement this plan and constantly check-up what, in this plan, has been implemented and what remains to be done.
+
+June 1983

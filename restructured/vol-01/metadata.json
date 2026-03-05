@@ -1,868 +1,407 @@
 {
   "volume_number": 1,
   "total_pages": 626,
-  "total_words": 231432,
-  "total_articles": 143,
+  "total_words": 230058,
+  "total_articles": 66,
   "chapters": [
     {
       "chapter_number": 1,
-      "title": "Untitled Section",
-      "filename": "001-untitled-section.md",
-      "word_count": 2821
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 1575
     },
     {
       "chapter_number": 2,
-      "title": "Present World Corporate System—The Root Of All Ills; Needs To Be Restructured On The Basis Of “A Nature-Human Centric Agenda”",
+      "title": "Present World Corporate System—The Root Of All Ills; Needs To Be Restructured On The Basis Of \"A Nature-Human Centric Agenda\"",
       "filename": "002-present-world-corporate-systemthe-root-of-all-ills-needs-to-be-restructured-on-t.md",
-      "word_count": 2838
+      "word_count": 9203
     },
     {
       "chapter_number": 3,
-      "title": "III. Cause Of Enviro-Biological Crisis Rests With World Corporate System",
-      "filename": "003-iii-cause-of-enviro-biological-crisis-rests-with-world-corporate-system.md",
-      "word_count": 1551
-    },
-    {
-      "chapter_number": 4,
-      "title": "IV. A Realistic Response To The Enviro-Bio Crisis Lies In Restructuring It On The Basis Of A Nature-Human Centric Agenda",
-      "filename": "004-iv-a-realistic-response-to-the-enviro-bio-crisis-lies-in-restructuring-it-on-the.md",
-      "word_count": 378
-    },
-    {
-      "chapter_number": 5,
-      "title": "IV. A Realistic Response To The Enviro-Bio Crisis Lies In Restructuring It On The Basis Of A Nature-Human Centric Agenda",
-      "filename": "005-iv-a-realistic-response-to-the-enviro-bio-crisis-lies-in-restructuring-it-on-the.md",
-      "word_count": 1073
-    },
-    {
-      "chapter_number": 6,
-      "title": "V. India’s Unsustainable Social Order Needs To Be Restructured On Nature-Human friendly basis",
-      "filename": "006-v-indias-unsustainable-social-order-needs-to-be-restructured-on-nature-human-fri.md",
-      "word_count": 2208
-    },
-    {
-      "chapter_number": 7,
-      "title": "VI. Every Basic Social Change Demands Peoples Movement Based on Mass Awareness & Involvement",
-      "filename": "007-vi-every-basic-social-change-demands-peoples-movement-based-on-mass-awareness-in.md",
-      "word_count": 1164
-    },
-    {
-      "chapter_number": 8,
       "title": "Why From Internationalist Democratic Viewpoint To Nature-Human Centric Viewpoint",
-      "filename": "008-why-from-internationalist-democratic-viewpoint-to-nature-human-centric-viewpoint.md",
+      "filename": "003-why-from-internationalist-democratic-viewpoint-to-nature-human-centric-viewpoint.md",
       "word_count": 2011
     },
     {
-      "chapter_number": 9,
-      "title": "(A comment on the 2003-Meet of World Social Forum, Indian Chapter at Hyderabad from January 2-6, 2003) Another World Is Quite Possible On The Basis Of A Nature-Human Centric Agenda But It Is Really Impossible If Approached Through Irrelevant Issues And Incoherent Themes",
-      "filename": "009-a-comment-on-the-2003-meet-of-world-social-forum-indian-chapter-at-hyderabad-fro.md",
-      "word_count": 1707
+      "chapter_number": 4,
+      "title": "Another World Is Quite Possible On The Basis Of A Nature-Human Centric Agenda But It Is Really Impossible If Approached Through Irrelevant Issues & Incoherent Themes",
+      "filename": "004-another-world-is-quite-possible-on-the-basis-of-a-nature-human-centric-agenda-bu.md",
+      "word_count": 4447
     },
     {
-      "chapter_number": 10,
-      "title": "II. WSF’s Hyderabad Agenda",
-      "filename": "010-ii-wsfs-hyderabad-agenda.md",
-      "word_count": 1112
-    },
-    {
-      "chapter_number": 11,
-      "title": "III. Cause Of The Existing World Troubles",
-      "filename": "011-iii-cause-of-the-existing-world-troubles.md",
-      "word_count": 485
-    },
-    {
-      "chapter_number": 12,
-      "title": "IV. A Realistic Response To The Existing World Troubles Lies In Restructuring The Corporate System On The Basis Of A Nature-Human Centric Agenda",
-      "filename": "012-iv-a-realistic-response-to-the-existing-world-troubles-lies-in-restructuring-the.md",
-      "word_count": 1141
-    },
-    {
-      "chapter_number": 13,
+      "chapter_number": 5,
       "title": "Programme And Constitution Of The Nature-Human Centric Peoples Movement",
-      "filename": "013-programme-and-constitution-of-the-nature-human-centric-peoples-movement.md",
-      "word_count": 237
+      "filename": "005-programme-and-constitution-of-the-nature-human-centric-peoples-movement.md",
+      "word_count": 5053
     },
     {
-      "chapter_number": 14,
-      "title": "Programme And Constitution Of The Nature-Human Centric Peoples Movement",
-      "filename": "014-programme-and-constitution-of-the-nature-human-centric-peoples-movement.md",
-      "word_count": 10
+      "chapter_number": 6,
+      "title": "Supreme Court Decision Denying Right Of Strike To Workers Is Flawed Both In Terms Of Law As Well As Fact",
+      "filename": "006-supreme-court-decision-denying-right-of-strike-to-workers-is-flawed-both-in-term.md",
+      "word_count": 2241
     },
     {
-      "chapter_number": 15,
-      "title": "I. Why Nature-Human Centric Peoples Movement (NHCPM)?",
-      "filename": "015-i-why-nature-human-centric-peoples-movement-nhcpm.md",
-      "word_count": 155
-    },
-    {
-      "chapter_number": 16,
-      "title": "II. Programme Of The NHCPM",
-      "filename": "016-ii-programme-of-the-nhcpm.md",
-      "word_count": 3150
-    },
-    {
-      "chapter_number": 17,
-      "title": "III. Perspective Of The NHCPM",
-      "filename": "017-iii-perspective-of-the-nhcpm.md",
-      "word_count": 13
-    },
-    {
-      "chapter_number": 18,
-      "title": "IV. Four-tier Main Task Of The NHCPM",
-      "filename": "018-iv-four-tier-main-task-of-the-nhcpm.md",
-      "word_count": 132
-    },
-    {
-      "chapter_number": 19,
-      "title": "V. Organsational Structure Of The NHCPM",
-      "filename": "019-v-organsational-structure-of-the-nhcpm.md",
-      "word_count": 99
-    },
-    {
-      "chapter_number": 20,
-      "title": "VI. Organsational Style Of The NHCPM",
-      "filename": "020-vi-organsational-style-of-the-nhcpm.md",
-      "word_count": 144
-    },
-    {
-      "chapter_number": 21,
-      "title": "VII. NHCPM’s Course Of Action To Carry Out Its Main Task",
-      "filename": "021-vii-nhcpms-course-of-action-to-carry-out-its-main-task.md",
-      "word_count": 1344
-    },
-    {
-      "chapter_number": 22,
-      "title": "A comment on the recent Supreme Court Judgment banning workers strikes",
-      "filename": "022-a-comment-on-the-recent-supreme-court-judgment-banning-workers-strikes.md",
-      "word_count": 2259
-    },
-    {
-      "chapter_number": 23,
+      "chapter_number": 7,
       "title": "Challenges Before The Working Class, India In General And Jammu-Kashmir In Particular",
-      "filename": "023-challenges-before-the-working-class-india-in-general-and-jammu-kashmir-in-partic.md",
-      "word_count": 190
-    },
-    {
-      "chapter_number": 24,
-      "title": "Challenges Before The Working Class, India In General And Jammu-Kashmir In Particular",
-      "filename": "024-challenges-before-the-working-class-india-in-general-and-jammu-kashmir-in-partic.md",
+      "filename": "007-challenges-before-the-working-class-india-in-general-and-jammu-kashmir-in-partic.md",
       "word_count": 3424
     },
     {
-      "chapter_number": 25,
-      "title": "Time To Look At The Writing On Jammu-Kashmir Wall A Just Solution To Jammu-Kashmir Problem Is Certainly Possible",
-      "filename": "025-time-to-look-at-the-writing-on-jammu-kashmir-wall-a-just-solution-to-jammu-kashm.md",
-      "word_count": 2188
+      "chapter_number": 8,
+      "title": "Time To Look At The Writing On Jammu-Kashmir Wall, A Just Solution To Jammu-Kashmir Problem Is Certainly Possible",
+      "filename": "008-time-to-look-at-the-writing-on-jammu-kashmir-wall-a-just-solution-to-jammu-kashm.md",
+      "word_count": 2187
     },
     {
-      "chapter_number": 26,
-      "title": "A Brief Note For The Consideration Of ‘Kashmir Peace Conference’ In New York Kashmir: A Way Forward And The Prospects For The Future",
-      "filename": "026-a-brief-note-for-the-consideration-of-kashmir-peace-conference-in-new-york-kashm.md",
-      "word_count": 1119
+      "chapter_number": 9,
+      "title": "A Brief Note For The Consideration Of 'Kashmir Peace Conference' In New York",
+      "filename": "009-a-brief-note-for-the-consideration-of-kashmir-peace-conference-in-new-york.md",
+      "word_count": 1106
     },
     {
-      "chapter_number": 27,
-      "title": "An Appeal To The Prime Minister Of India On The Issue Of Jammu-Kashmir By The Front For The Trilateral Resolution Of Jammu-Kashmir Problem",
-      "filename": "027-an-appeal-to-the-prime-minister-of-india-on-the-issue-of-jammu-kashmir-by-the-fr.md",
+      "chapter_number": 10,
+      "title": "An Appeal To The Prime Minister Of India On The Issue Of Jammu-Kashmir",
+      "filename": "010-an-appeal-to-the-prime-minister-of-india-on-the-issue-of-jammu-kashmir.md",
       "word_count": 1079
     },
     {
-      "chapter_number": 28,
-      "title": "Jammu-Kashmir People Can Play A Crucial & Effective Role In Sorting Out A Realistic & Just Negotiated Solution to Jammu-Kashmir problem",
-      "filename": "028-jammu-kashmir-people-can-play-a-crucial-effective-role-in-sorting-out-a-realisti.md",
+      "chapter_number": 11,
+      "title": "Jammu-Kashmir People Can Play A Crucial & Effective Role In Sorting Out A Realistic & Just Negotiated Solution To Jammu-Kashmir Problem",
+      "filename": "011-jammu-kashmir-people-can-play-a-crucial-effective-role-in-sorting-out-a-realisti.md",
       "word_count": 1402
     },
     {
-      "chapter_number": 29,
+      "chapter_number": 12,
       "title": "Three Fundamental Theories Of Social Development—Corporate Capitalist, Communist And Nature-Human Centric",
-      "filename": "029-three-fundamental-theories-of-social-developmentcorporate-capitalist-communist-a.md",
-      "word_count": 1409
+      "filename": "012-three-fundamental-theories-of-social-developmentcorporate-capitalist-communist-a.md",
+      "word_count": 3912
     },
     {
-      "chapter_number": 30,
-      "title": "Communist (i.e., Marxist) Theory",
-      "filename": "030-communist-ie-marxist-theory.md",
-      "word_count": 899
+      "chapter_number": 13,
+      "title": "A Comment On World Social Forum Agenda; A Justice-Based World Is Possible On The Basis Of A Nature-Human Centric Agenda",
+      "filename": "013-a-comment-on-world-social-forum-agenda-a-justice-based-world-is-possible-on-the.md",
+      "word_count": 6829
     },
     {
-      "chapter_number": 31,
-      "title": "Nature-Human Centric Theory",
-      "filename": "031-nature-human-centric-theory.md",
-      "word_count": 1638
-    },
-    {
-      "chapter_number": 32,
-      "title": "A Justice-Based World Is Possible On The Basis Of A Nature-Human Centric Agenda",
-      "filename": "032-a-justice-based-world-is-possible-on-the-basis-of-a-nature-human-centric-agenda.md",
-      "word_count": 4434
-    },
-    {
-      "chapter_number": 33,
-      "title": "A Realistic Response To The Existing World Troubles Lies In Restructuring The Corporate System on The Basis Of A Nature-Human Centric Agenda",
-      "filename": "033-a-realistic-response-to-the-existing-world-troubles-lies-in-restructuring-the-co.md",
-      "word_count": 1703
-    },
-    {
-      "chapter_number": 34,
-      "title": "A Justice-based World Is Possible (An Appeal For The Consideration Of People)",
-      "filename": "034-a-justice-based-world-is-possible-an-appeal-for-the-consideration-of-people.md",
-      "word_count": 912
-    },
-    {
-      "chapter_number": 35,
-      "title": "An Appeal To WSF Friends",
-      "filename": "035-an-appeal-to-wsf-friends.md",
-      "word_count": 127
-    },
-    {
-      "chapter_number": 36,
+      "chapter_number": 14,
       "title": "Future Of India, Pakistan And Jammu-Kashmir People Lies Together",
-      "filename": "036-future-of-india-pakistan-and-jammu-kashmir-people-lies-together.md",
-      "word_count": 2569
+      "filename": "014-future-of-india-pakistan-and-jammu-kashmir-people-lies-together.md",
+      "word_count": 2570
     },
     {
-      "chapter_number": 37,
-      "title": "Press Note Issued By The Agenda Preparing Peoples Adhoc Committee Of SAARC Countries In WSF",
-      "filename": "037-press-note-issued-by-the-agenda-preparing-peoples-adhoc-committee-of-saarc-count.md",
-      "word_count": 467
+      "chapter_number": 15,
+      "title": "Press Note By The Agenda Preparing Peoples Adhoc Committee Of SAARC Countries In WSF",
+      "filename": "015-press-note-by-the-agenda-preparing-peoples-adhoc-committee-of-saarc-countries-in.md",
+      "word_count": 441
     },
     {
-      "chapter_number": 38,
+      "chapter_number": 16,
       "title": "Eradication Of Bonded Labour System—A System Being Shielded & Protected By Power Hungry Politicians Today",
-      "filename": "038-eradication-of-bonded-labour-systema-system-being-shielded-protected-by-power-hu.md",
-      "word_count": 1434
+      "filename": "016-eradication-of-bonded-labour-systema-system-being-shielded-protected-by-power-hu.md",
+      "word_count": 1460
     },
     {
-      "chapter_number": 39,
-      "title": "New Delhi’s Two-sided New Initiative All Military Solutions Have Lost Relevance Today 21st Century Calls For A Conciliatory Wayout",
-      "filename": "039-new-delhis-two-sided-new-initiative-all-military-solutions-have-lost-relevance-t.md",
+      "chapter_number": 17,
+      "title": "New Delhi's Two-sided New Initiative; All Military Solutions Have Lost Relevance Today; 21st Century Calls For A Conciliatory Wayout",
+      "filename": "017-new-delhis-two-sided-new-initiative-all-military-solutions-have-lost-relevance-t.md",
       "word_count": 1601
     },
     {
-      "chapter_number": 40,
-      "title": "Ongoing Democracy’s Vague & Confused Concepts Have Provided Opportunities To Wealth Owners And Corruption & Crime-Oriented Politicians To Destroy Our Planet’s Natural Environment And Harm Its Bio-Social Resources",
-      "filename": "040-ongoing-democracys-vague-confused-concepts-have-provided-opportunities-to-wealth.md",
-      "word_count": 2113
+      "chapter_number": 18,
+      "title": "Ongoing Democracy's Vague & Confused Concepts Have Provided Opportunities To Wealth Owners And Corruption & Crime-Oriented Politicians",
+      "filename": "018-ongoing-democracys-vague-confused-concepts-have-provided-opportunities-to-wealth.md",
+      "word_count": 4313
     },
     {
-      "chapter_number": 41,
-      "title": "II. Ongoing Democracy—Its Nature, Parameters & Practice",
-      "filename": "041-ii-ongoing-democracyits-nature-parameters-practice.md",
-      "word_count": 1120
+      "chapter_number": 19,
+      "title": "The BJP-Led NDA's Overthrow Is A Welcome Change; Sonia's Renunciation Is An Appreciable Act Yet UPA's Pro-Corporate Agenda Will Lead To Nowhere",
+      "filename": "019-the-bjp-led-ndas-overthrow-is-a-welcome-change-sonias-renunciation-is-an-appreci.md",
+      "word_count": 11401
     },
     {
-      "chapter_number": 42,
-      "title": "III. Nature-Human Centric Model Of Democracy",
-      "filename": "042-iii-nature-human-centric-model-of-democracy.md",
-      "word_count": 813
+      "chapter_number": 20,
+      "title": "Our General Approach On The Question Of Water",
+      "filename": "020-our-general-approach-on-the-question-of-water.md",
+      "word_count": 1416
     },
     {
-      "chapter_number": 43,
-      "title": "IV. Course Of Action",
-      "filename": "043-iv-course-of-action.md",
-      "word_count": 222
-    },
-    {
-      "chapter_number": 44,
-      "title": "The BJP-Led NDA’s Overthrow Is A Welcome Change Sonia’s Renunciation Is An Appreciable Act Yet UPA’s Pro-Corporate Agenda Will Lead To Nowhere Because Historical Experience Rejects “Human-Face Theory Of Corporate Capital”",
-      "filename": "044-the-bjp-led-ndas-overthrow-is-a-welcome-change-sonias-renunciation-is-an-appreci.md",
-      "word_count": 4781
-    },
-    {
-      "chapter_number": 45,
-      "title": "III. Two Basic Imbalances Of The Existing Human Society",
-      "filename": "045-iii-two-basic-imbalances-of-the-existing-human-society.md",
-      "word_count": 223
-    },
-    {
-      "chapter_number": 46,
-      "title": "IV. Basic Or Long-Term Causes Of Present Environmental & Humanitarian Imbalances",
-      "filename": "046-iv-basic-or-long-term-causes-of-present-environmental-humanitarian-imbalances.md",
-      "word_count": 377
-    },
-    {
-      "chapter_number": 47,
-      "title": "IV. Basic Or Long-Term Causes Of Present Environmental & Humanitarian Imbalances",
-      "filename": "047-iv-basic-or-long-term-causes-of-present-environmental-humanitarian-imbalances.md",
-      "word_count": 629
-    },
-    {
-      "chapter_number": 48,
-      "title": "V. Our Comment On UPA’S Common Minimum Programme (CMP)",
-      "filename": "048-v-our-comment-on-upas-common-minimum-programme-cmp.md",
-      "word_count": 4238
-    },
-    {
-      "chapter_number": 49,
-      "title": "Nature-Human Centric Model of Human Society",
-      "filename": "049-nature-human-centric-model-of-human-society.md",
-      "word_count": 1137
-    },
-    {
-      "chapter_number": 50,
-      "title": "Our General Approach On The Question Of Water The Most Essential Thing, Next To Air, For Human And Other Bio-Life On This Earth",
-      "filename": "050-our-general-approach-on-the-question-of-water-the-most-essential-thing-next-to-a.md",
-      "word_count": 577
-    },
-    {
-      "chapter_number": 51,
-      "title": "Punjab Water Problem A Creation Of Tricky Politicians",
-      "filename": "051-punjab-water-problem-a-creation-of-tricky-politicians.md",
-      "word_count": 836
-    },
-    {
-      "chapter_number": 52,
-      "title": "Front For Trilateral Resolution Of Jammu-Kashmir Problem",
-      "filename": "052-front-for-trilateral-resolution-of-jammu-kashmir-problem.md",
-      "word_count": 261
-    },
-    {
-      "chapter_number": 53,
+      "chapter_number": 21,
       "title": "Roadmap For Resolving Jammu-Kashmir Problem",
-      "filename": "053-roadmap-for-resolving-jammu-kashmir-problem.md",
-      "word_count": 823
+      "filename": "021-roadmap-for-resolving-jammu-kashmir-problem.md",
+      "word_count": 1082
     },
     {
-      "chapter_number": 54,
+      "chapter_number": 22,
       "title": "Question Of Distinguishing Right From Wrong",
-      "filename": "054-question-of-distinguishing-right-from-wrong.md",
-      "word_count": 1334
+      "filename": "022-question-of-distinguishing-right-from-wrong.md",
+      "word_count": 1318
     },
     {
-      "chapter_number": 55,
-      "title": "World Unemployment Today— A Problem Threatening Human Community, Its Cause & Solution",
-      "filename": "055-world-unemployment-today-a-problem-threatening-human-community-its-cause-solutio.md",
-      "word_count": 3804
+      "chapter_number": 23,
+      "title": "World Unemployment Today—A Problem Threatening Human Community, Its Cause & Solution",
+      "filename": "023-world-unemployment-todaya-problem-threatening-human-community-its-cause-solution.md",
+      "word_count": 3823
     },
     {
-      "chapter_number": 56,
+      "chapter_number": 24,
       "title": "Unemployment: A Non-Issue In History Before The Advent Of Capitalism",
-      "filename": "056-unemployment-a-non-issue-in-history-before-the-advent-of-capitalism.md",
-      "word_count": 3069
+      "filename": "024-unemployment-a-non-issue-in-history-before-the-advent-of-capitalism.md",
+      "word_count": 3053
     },
     {
-      "chapter_number": 57,
+      "chapter_number": 25,
       "title": "Unemployment—Its Definition, Types, Reason And Solution",
-      "filename": "057-unemploymentits-definition-types-reason-and-solution.md",
-      "word_count": 1358
+      "filename": "025-unemploymentits-definition-types-reason-and-solution.md",
+      "word_count": 1382
     },
     {
-      "chapter_number": 58,
+      "chapter_number": 26,
       "title": "Proposed Agenda For Agenda Preparing Peoples Adhoc Committee Of SAARC Countries",
-      "filename": "058-proposed-agenda-for-agenda-preparing-peoples-adhoc-committee-of-saarc-countries.md",
-      "word_count": 440
+      "filename": "026-proposed-agenda-for-agenda-preparing-peoples-adhoc-committee-of-saarc-countries.md",
+      "word_count": 426
     },
     {
-      "chapter_number": 59,
+      "chapter_number": 27,
       "title": "Crisis Of Agriculture With Special Reference To Punjab, Its Cause And Wayout",
-      "filename": "059-crisis-of-agriculture-with-special-reference-to-punjab-its-cause-and-wayout.md",
-      "word_count": 4579
+      "filename": "027-crisis-of-agriculture-with-special-reference-to-punjab-its-cause-and-wayout.md",
+      "word_count": 6750
     },
     {
-      "chapter_number": 60,
-      "title": "Organic Farming—Thousands Of Years",
-      "filename": "060-organic-farmingthousands-of-years.md",
-      "word_count": 1746
-    },
-    {
-      "chapter_number": 61,
-      "title": "A Fatal Eco-Bio Crisis Hangs Over Our Planet; The Writing On The Wall Is Quite Clear; Reform Or Get Perished",
-      "filename": "061-a-fatal-eco-bio-crisis-hangs-over-our-planet-the-writing-on-the-wall-is-quite-cl.md",
+      "chapter_number": 28,
+      "title": "A Fatal Eco-Bio Crisis Hangs Over Our Planet; The Writing On The Wall Is Quite Clear: Reform Or Get Perished",
+      "filename": "028-a-fatal-eco-bio-crisis-hangs-over-our-planet-the-writing-on-the-wall-is-quite-cl.md",
       "word_count": 3498
     },
     {
-      "chapter_number": 62,
+      "chapter_number": 29,
       "title": "Problem Of Burgeoning Population Growth May Soon Outstrip Fatal Environmental Threat And Destabilise Human Community By 2050",
-      "filename": "062-problem-of-burgeoning-population-growth-may-soon-outstrip-fatal-environmental-th.md",
-      "word_count": 1983
+      "filename": "029-problem-of-burgeoning-population-growth-may-soon-outstrip-fatal-environmental-th.md",
+      "word_count": 1985
     },
     {
-      "chapter_number": 63,
-      "title": "NHCV’s General Approach On Trade Unionism",
-      "filename": "063-nhcvs-general-approach-on-trade-unionism.md",
-      "word_count": 2093
+      "chapter_number": 30,
+      "title": "Nature-Human Centric Viewpoint's General Approach On Trade Unionism",
+      "filename": "030-nature-human-centric-viewpoints-general-approach-on-trade-unionism.md",
+      "word_count": 2094
     },
     {
-      "chapter_number": 64,
-      "title": "Electric Power Today Biggest Source Of Energy As Well As Biggest Source Of Pollution In Human Society",
-      "filename": "064-electric-power-today-biggest-source-of-energy-as-well-as-biggest-source-of-pollu.md",
-      "word_count": 6007
+      "chapter_number": 31,
+      "title": "Electric Power Today—Biggest Source Of Energy As Well As Biggest Source Of Pollution In Human Society",
+      "filename": "031-electric-power-todaybiggest-source-of-energy-as-well-as-biggest-source-of-pollut.md",
+      "word_count": 5998
     },
     {
-      "chapter_number": 65,
+      "chapter_number": 32,
       "title": "Challenges Before The Realignment Process Of Democratic Movement",
-      "filename": "065-challenges-before-the-realignment-process-of-democratic-movement.md",
-      "word_count": 4777
+      "filename": "032-challenges-before-the-realignment-process-of-democratic-movement.md",
+      "word_count": 4781
     },
     {
-      "chapter_number": 66,
+      "chapter_number": 33,
       "title": "World Agriculture—Its Crisis, Cause And Solution",
-      "filename": "066-world-agricultureits-crisis-cause-and-solution.md",
-      "word_count": 3426
+      "filename": "033-world-agricultureits-crisis-cause-and-solution.md",
+      "word_count": 6033
     },
     {
-      "chapter_number": 67,
-      "title": "4. Reasons Underlying World Agricultural Crisis",
-      "filename": "067-4-reasons-underlying-world-agricultural-crisis.md",
-      "word_count": 468
-    },
-    {
-      "chapter_number": 68,
-      "title": "5. Two Alternative Ways To Come Out Of World Agricultural Crisis",
-      "filename": "068-5-two-alternative-ways-to-come-out-of-world-agricultural-crisis.md",
-      "word_count": 1594
-    },
-    {
-      "chapter_number": 69,
-      "title": "6. For According First Position To Agriculture In Development Model",
-      "filename": "069-6-for-according-first-position-to-agriculture-in-development-model.md",
-      "word_count": 85
-    },
-    {
-      "chapter_number": 70,
-      "title": "7. Social Need To Change Present Corporate Capitalist System",
-      "filename": "070-7-social-need-to-change-present-corporate-capitalist-system.md",
-      "word_count": 123
-    },
-    {
-      "chapter_number": 71,
-      "title": "8. Sum Up",
-      "filename": "071-8-sum-up.md",
-      "word_count": 312
-    },
-    {
-      "chapter_number": 72,
+      "chapter_number": 34,
       "title": "A Brief Note For The Consideration Of Washington Conference On The Future Prospects Of Jammu-Kashmir",
-      "filename": "072-a-brief-note-for-the-consideration-of-washington-conference-on-the-future-prospe.md",
-      "word_count": 2306
+      "filename": "034-a-brief-note-for-the-consideration-of-washington-conference-on-the-future-prospe.md",
+      "word_count": 2291
     },
     {
-      "chapter_number": 73,
+      "chapter_number": 35,
       "title": "Kashmir Struggle No Terrorism—What Is The Solution?",
-      "filename": "073-kashmir-struggle-no-terrorismwhat-is-the-solution.md",
-      "word_count": 941
+      "filename": "035-kashmir-struggle-no-terrorismwhat-is-the-solution.md",
+      "word_count": 935
     },
     {
-      "chapter_number": 74,
+      "chapter_number": 36,
       "title": "Visit by United Hurriyat Would Be Fruitful",
-      "filename": "074-visit-by-united-hurriyat-would-be-fruitful.md",
-      "word_count": 596
+      "filename": "036-visit-by-united-hurriyat-would-be-fruitful.md",
+      "word_count": 621
     },
     {
-      "chapter_number": 75,
-      "title": "An Appeal To The President of Pakistan And The Prime Minister of India On Jammu-Kashmir By The Front For Trilateral Resolution Of Jammu-Kashmir Problem",
-      "filename": "075-an-appeal-to-the-president-of-pakistan-and-the-prime-minister-of-india-on-jammu.md",
+      "chapter_number": 37,
+      "title": "An Appeal To The President of Pakistan And The Prime Minister of India On Jammu-Kashmir",
+      "filename": "037-an-appeal-to-the-president-of-pakistan-and-the-prime-minister-of-india-on-jammu.md",
       "word_count": 1786
     },
     {
-      "chapter_number": 76,
-      "title": "Future Of Humankind On-going Reality Only Suggests A Two-Sided Possibility—Survival Or Extinction—And Rules Out Any Third Likelihood",
-      "filename": "076-future-of-humankind-on-going-reality-only-suggests-a-two-sided-possibilitysurviv.md",
-      "word_count": 2001
+      "chapter_number": 38,
+      "title": "Future Of Humankind: Ongoing Reality Only Suggests A Two-Sided Possibility—Survival Or Extinction",
+      "filename": "038-future-of-humankind-ongoing-reality-only-suggests-a-two-sided-possibilitysurviva.md",
+      "word_count": 7073
     },
     {
-      "chapter_number": 77,
-      "title": "(B). Challenge Of Dehumanisation Of The Present Human Society In General And Each Of Its Social Aspects In Particular",
-      "filename": "077-b-challenge-of-dehumanisation-of-the-present-human-society-in-general-and-each-o.md",
-      "word_count": 1522
+      "chapter_number": 39,
+      "title": "State Of Inequality In The Free And Open Corporate Capitalist Society Demonstrates Increasing Gap Between Rich And Poor",
+      "filename": "039-state-of-inequality-in-the-free-and-open-corporate-capitalist-society-demonstrat.md",
+      "word_count": 2721
     },
     {
-      "chapter_number": 78,
-      "title": "Who Is Responsible For Environmental Degradation And Social Dehumanisation",
-      "filename": "078-who-is-responsible-for-environmental-degradation-and-social-dehumanisation.md",
-      "word_count": 1843
-    },
-    {
-      "chapter_number": 79,
-      "title": "Wayout Of Eco-Bio Crisis",
-      "filename": "079-wayout-of-eco-bio-crisis.md",
-      "word_count": 1707
-    },
-    {
-      "chapter_number": 80,
-      "title": "State Of Inequality In The Free And Open Corporate Capitalist Society Demonstrates Increasing Gap Between Rich And Poor, Exposes Its Slogan Of Justice And Equity And Shows Its Inhuman Face",
-      "filename": "080-state-of-inequality-in-the-free-and-open-corporate-capitalist-society-demonstrat.md",
-      "word_count": 2744
-    },
-    {
-      "chapter_number": 81,
-      "title": "Question Before SAARC: What First—Humanitarian And Environmental Issues or Trading And Economic Concerns",
-      "filename": "081-question-before-saarc-what-firsthumanitarian-and-environmental-issues-or-trading.md",
+      "chapter_number": 40,
+      "title": "Question Before SAARC; What First—Humanitarian And Environmental Issues Or Trading And Economic Concerns",
+      "filename": "040-question-before-saarc-what-firsthumanitarian-and-environmental-issues-or-trading.md",
       "word_count": 1895
     },
     {
-      "chapter_number": 82,
-      "title": "Human Gender Equality: First Need of A Fair And Just Society",
-      "filename": "082-human-gender-equality-first-need-of-a-fair-and-just-society.md",
-      "word_count": 2573
+      "chapter_number": 41,
+      "title": "Gender Equality: First Need Of A Fair And Just Society",
+      "filename": "041-gender-equality-first-need-of-a-fair-and-just-society.md",
+      "word_count": 2592
     },
     {
-      "chapter_number": 83,
-      "title": "General Approach On Human Rights",
-      "filename": "083-general-approach-on-human-rights.md",
-      "word_count": 3941
+      "chapter_number": 42,
+      "title": "General Approach On Human Rights: Peoples Awakening Main Guarantee For Ensuring Human Rights",
+      "filename": "042-general-approach-on-human-rights-peoples-awakening-main-guarantee-for-ensuring-h.md",
+      "word_count": 3943
     },
     {
-      "chapter_number": 84,
+      "chapter_number": 43,
       "title": "General Approach On Trade Unionism",
-      "filename": "084-general-approach-on-trade-unionism.md",
-      "word_count": 2253
+      "filename": "043-general-approach-on-trade-unionism.md",
+      "word_count": 2259
     },
     {
-      "chapter_number": 85,
-      "title": "Terrorism Today—An Evil Product Of Corporate Superpowerism",
-      "filename": "085-terrorism-todayan-evil-product-of-corporate-superpowerism.md",
-      "word_count": 2984
+      "chapter_number": 44,
+      "title": "Terrorism Today: An Evil Product Of Corporate Superpowerism",
+      "filename": "044-terrorism-today-an-evil-product-of-corporate-superpowerism.md",
+      "word_count": 2985
     },
     {
-      "chapter_number": 86,
+      "chapter_number": 45,
       "title": "Unprecedentedly Increasing Human Population And Depleting Environmental Resources Pose An Immediate Grave Threat To Human Community",
-      "filename": "086-unprecedentedly-increasing-human-population-and-depleting-environmental-resource.md",
-      "word_count": 2683
+      "filename": "045-unprecedentedly-increasing-human-population-and-depleting-environmental-resource.md",
+      "word_count": 2702
     },
     {
-      "chapter_number": 87,
-      "title": "US Superpowerism— A Phenomenon With An Unprecedented Record Of Crime Against Humanity & Environment",
-      "filename": "087-us-superpowerism-a-phenomenon-with-an-unprecedented-record-of-crime-against-huma.md",
-      "word_count": 2023
+      "chapter_number": 46,
+      "title": "US Superpowerism: A Phenomenon With An Unprecedented Record Of Crime Against Humanity & Environment",
+      "filename": "046-us-superpowerism-a-phenomenon-with-an-unprecedented-record-of-crime-against-huma.md",
+      "word_count": 2020
     },
     {
-      "chapter_number": 88,
-      "title": "Punjab Faces A Dreadful Agricultural Crisis, Its Cause Lies In Anti-Farmer Policy Of State And Central Governments Solution Only Resides In Empowerment of Punjabi Farmers On The Basis Of People-Environment-Led Cooperative Farming",
-      "filename": "088-punjab-faces-a-dreadful-agricultural-crisis-its-cause-lies-in-anti-farmer-policy.md",
-      "word_count": 3398
+      "chapter_number": 47,
+      "title": "Punjab Faces A Dreadful Agricultural Crisis, Its Cause Lies In Anti-Farmer Policy Of State And Central Governments",
+      "filename": "047-punjab-faces-a-dreadful-agricultural-crisis-its-cause-lies-in-anti-farmer-policy.md",
+      "word_count": 6900
     },
     {
-      "chapter_number": 89,
-      "title": "3. Solution Of Punjab’s Agricultural Crisis",
-      "filename": "089-3-solution-of-punjabs-agricultural-crisis.md",
-      "word_count": 3289
+      "chapter_number": 48,
+      "title": "Indian Agriculture In A Steep Crisis; Its Cause Lies In New Delhi's Corporate Capitalist Agricultural Policy",
+      "filename": "048-indian-agriculture-in-a-steep-crisis-its-cause-lies-in-new-delhis-corporate-capi.md",
+      "word_count": 5879
     },
     {
-      "chapter_number": 90,
-      "title": "4.Tasks Ahead",
-      "filename": "090-4tasks-ahead.md",
-      "word_count": 153
-    },
-    {
-      "chapter_number": 91,
-      "title": "5. Social Need To Change Present Corporate Capitalist System",
-      "filename": "091-5-social-need-to-change-present-corporate-capitalist-system.md",
-      "word_count": 351
-    },
-    {
-      "chapter_number": 92,
-      "title": "Indian Agriculture In A Steep Crisis",
-      "filename": "092-indian-agriculture-in-a-steep-crisis.md",
-      "word_count": 5882
-    },
-    {
-      "chapter_number": 93,
+      "chapter_number": 49,
       "title": "World Agriculture And The Way Ahead",
-      "filename": "093-world-agriculture-and-the-way-ahead.md",
-      "word_count": 4272
+      "filename": "049-world-agriculture-and-the-way-ahead.md",
+      "word_count": 4273
     },
     {
-      "chapter_number": 94,
+      "chapter_number": 50,
       "title": "Evolution Of Agriculture In History",
-      "filename": "094-evolution-of-agriculture-in-history.md",
+      "filename": "050-evolution-of-agriculture-in-history.md",
       "word_count": 2695
     },
     {
-      "chapter_number": 95,
+      "chapter_number": 51,
       "title": "Why Ten Thousand Indian Farmers Committed Suicides (1995-2005) And Why 40 Percent Farmers Of India Want To Quit Farming?",
-      "filename": "095-why-ten-thousand-indian-farmers-committed-suicides-1995-2005-and-why-40-percent.md",
-      "word_count": 6245
+      "filename": "051-why-ten-thousand-indian-farmers-committed-suicides-1995-2005-and-why-40-percent.md",
+      "word_count": 632
     },
     {
-      "chapter_number": 96,
-      "title": "It Is Time To Act",
-      "filename": "096-it-is-time-to-act.md",
-      "word_count": 80
+      "chapter_number": 52,
+      "title": "Nature-Human Centric Peoples Movement, Pakistan Raises Certain Questions And NHCV's Response To Them",
+      "filename": "052-nature-human-centric-peoples-movement-pakistan-raises-certain-questions-and-nhcv.md",
+      "word_count": 5259
     },
     {
-      "chapter_number": 97,
+      "chapter_number": 53,
       "title": "Working Peoples Movement—Challenges And The Way Ahead",
-      "filename": "097-working-peoples-movementchallenges-and-the-way-ahead.md",
-      "word_count": 2537
+      "filename": "053-working-peoples-movementchallenges-and-the-way-ahead.md",
+      "word_count": 2560
     },
     {
-      "chapter_number": 98,
+      "chapter_number": 54,
       "title": "US Superpower Terrorism Posing An Immediate Threat To World People",
-      "filename": "098-us-superpower-terrorism-posing-an-immediate-threat-to-world-people.md",
-      "word_count": 277
+      "filename": "054-us-superpower-terrorism-posing-an-immediate-threat-to-world-people.md",
+      "word_count": 2792
     },
     {
-      "chapter_number": 99,
-      "title": "US Superpower Terrorism Posing An Immediate Threat To World People",
-      "filename": "099-us-superpower-terrorism-posing-an-immediate-threat-to-world-people.md",
-      "word_count": 2785
+      "chapter_number": 55,
+      "title": "WSF's Unrealistic And Harmful Agenda Will Further Worsen World Problems",
+      "filename": "055-wsfs-unrealistic-and-harmful-agenda-will-further-worsen-world-problems.md",
+      "word_count": 6894
     },
     {
-      "chapter_number": 100,
-      "title": "WSF’s Unrealistic And Harmful Agenda Will Further Worsen World Problems Wayout Of The Existing World Troubles Lies In Nature-Human Centric Agenda",
-      "filename": "100-wsfs-unrealistic-and-harmful-agenda-will-further-worsen-world-problems-wayout-of.md",
-      "word_count": 963
+      "chapter_number": 56,
+      "title": "Draft Agenda For The Consideration Of Nature-Human Centric Peoples Movement In Every Member Country Of SAARC",
+      "filename": "056-draft-agenda-for-the-consideration-of-nature-human-centric-peoples-movement-in-e.md",
+      "word_count": 6478
     },
     {
-      "chapter_number": 101,
-      "title": "Our Comment On Introduction Or Preamble",
-      "filename": "101-our-comment-on-introduction-or-preamble.md",
-      "word_count": 2261
-    },
-    {
-      "chapter_number": 102,
-      "title": "Our General Comment On The Charter Of Principles",
-      "filename": "102-our-general-comment-on-the-charter-of-principles.md",
-      "word_count": 31
-    },
-    {
-      "chapter_number": 103,
-      "title": "III. WSF’s Total Neglect Of World Realities",
-      "filename": "103-iii-wsfs-total-neglect-of-world-realities.md",
-      "word_count": 364
-    },
-    {
-      "chapter_number": 104,
-      "title": "IV. Wayout Of The Existing World Troubles Thrown Up By The Prevailing World Corporate System Lies In A Nature-Human Centric Agenda",
-      "filename": "104-iv-wayout-of-the-existing-world-troubles-thrown-up-by-the-prevailing-world-corpo.md",
-      "word_count": 2266
-    },
-    {
-      "chapter_number": 105,
-      "title": "V. A Justice-Based World Is Possible",
-      "filename": "105-v-a-justice-based-world-is-possible.md",
-      "word_count": 907
-    },
-    {
-      "chapter_number": 106,
-      "title": "VI. An Appeal",
-      "filename": "106-vi-an-appeal.md",
-      "word_count": 44
-    },
-    {
-      "chapter_number": 107,
-      "title": "Draft Agenda For The Consideration Of Nature-Human Centric Peoples Movement In Every Member Country Of The South Asian Association For Regional Cooperation",
-      "filename": "107-draft-agenda-for-the-consideration-of-nature-human-centric-peoples-movement-in-e.md",
-      "word_count": 6059
-    },
-    {
-      "chapter_number": 108,
+      "chapter_number": 57,
       "title": "Challenge Of Global Warming Or Climate Change",
-      "filename": "108-challenge-of-global-warming-or-climate-change.md",
-      "word_count": 2032
+      "filename": "057-challenge-of-global-warming-or-climate-change.md",
+      "word_count": 2034
     },
     {
-      "chapter_number": 109,
+      "chapter_number": 58,
       "title": "A Realistic, Viable And Rational Approach Concerning Jammu-Kashmir Problem",
-      "filename": "109-a-realistic-viable-and-rational-approach-concerning-jammu-kashmir-problem.md",
+      "filename": "058-a-realistic-viable-and-rational-approach-concerning-jammu-kashmir-problem.md",
       "word_count": 2750
     },
     {
-      "chapter_number": 110,
-      "title": "An Appeal To UN World Summit Of The Heads Of National Governments",
-      "filename": "110-an-appeal-to-un-world-summit-of-the-heads-of-national-governments.md",
-      "word_count": 211
+      "chapter_number": 59,
+      "title": "An Appeal To UN World Summit Of The Heads Of National Governments: Present Bali Summit Provides Us The Last Chance",
+      "filename": "059-an-appeal-to-un-world-summit-of-the-heads-of-national-governments-present-bali-s.md",
+      "word_count": 11419
     },
     {
-      "chapter_number": 111,
-      "title": "Present Bali (Indonesia) Summit Provides Us The Last Chance Do Not Lose This Opportunity Try To Make This Summit A Turning Point In Securing Our Future There Is Still Some Possibility Of Saving The Planet Earth And Its Bio-Life Provided The Human Community Immediately Adopts A Realistic And Relevant Nature-Human Centric Agenda",
-      "filename": "111-present-bali-indonesia-summit-provides-us-the-last-chance-do-not-lose-this-oppor.md",
-      "word_count": 4034
+      "chapter_number": 60,
+      "title": "Working Peoples Movement—Challenges And The Way Ahead (2007)",
+      "filename": "060-working-peoples-movementchallenges-and-the-way-ahead-2007.md",
+      "word_count": 3288
     },
     {
-      "chapter_number": 112,
-      "title": "II. Basic Cause Of Environmental Degradation And Social Dehumanisation",
-      "filename": "112-ii-basic-cause-of-environmental-degradation-and-social-dehumanisation.md",
-      "word_count": 1865
+      "chapter_number": 61,
+      "title": "Bali Roadmap Prepares The Way Towards A Deadly Future By Forging A Fake Unity In A Politically, Economically And Culturally Divided Human World",
+      "filename": "061-bali-roadmap-prepares-the-way-towards-a-deadly-future-by-forging-a-fake-unity-in.md",
+      "word_count": 5951
     },
     {
-      "chapter_number": 113,
-      "title": "III. Wayout Of The Challenge Of Global Warming Or Climate Change",
-      "filename": "113-iii-wayout-of-the-challenge-of-global-warming-or-climate-change.md",
-      "word_count": 4694
-    },
-    {
-      "chapter_number": 114,
-      "title": "Working Peoples Movement—Challenges And The Way Ahead",
-      "filename": "114-working-peoples-movementchallenges-and-the-way-ahead.md",
-      "word_count": 1051
-    },
-    {
-      "chapter_number": 115,
-      "title": "5. Present State Of Workers Movement And Challenges Facing It",
-      "filename": "115-5-present-state-of-workers-movement-and-challenges-facing-it.md",
-      "word_count": 186
-    },
-    {
-      "chapter_number": 116,
-      "title": "6. The Reason Underlying Workers Increasing Stress And Mental Disorders",
-      "filename": "116-6-the-reason-underlying-workers-increasing-stress-and-mental-disorders.md",
-      "word_count": 325
-    },
-    {
-      "chapter_number": 117,
-      "title": "7. Principal Cause Of Challenges Facing Workers Movement",
-      "filename": "117-7-principal-cause-of-challenges-facing-workers-movement.md",
-      "word_count": 104
-    },
-    {
-      "chapter_number": 118,
-      "title": "8. The Wayout",
-      "filename": "118-8-the-wayout.md",
-      "word_count": 26
-    },
-    {
-      "chapter_number": 119,
-      "title": "9. Basic Approach",
-      "filename": "119-9-basic-approach.md",
-      "word_count": 211
-    },
-    {
-      "chapter_number": 120,
-      "title": "10. Main Task Of Working Peoples Movement",
-      "filename": "120-10-main-task-of-working-peoples-movement.md",
-      "word_count": 140
-    },
-    {
-      "chapter_number": 121,
-      "title": "11. Working Peoples Movement’s General Charter Of Demands",
-      "filename": "121-11-working-peoples-movements-general-charter-of-demands.md",
-      "word_count": 119
-    },
-    {
-      "chapter_number": 122,
-      "title": "12. Working Peoples Movement’s Particular Charter Of Demands",
-      "filename": "122-12-working-peoples-movements-particular-charter-of-demands.md",
-      "word_count": 16
-    },
-    {
-      "chapter_number": 123,
-      "title": "13. Working Peoples Movement’s Work Style",
-      "filename": "123-13-working-peoples-movements-work-style.md",
-      "word_count": 154
-    },
-    {
-      "chapter_number": 124,
-      "title": "14. Working Peoples Movement’s Organisational Task",
-      "filename": "124-14-working-peoples-movements-organisational-task.md",
-      "word_count": 58
-    },
-    {
-      "chapter_number": 125,
-      "title": "15. Nature-Human Centric Development Model",
-      "filename": "125-15-nature-human-centric-development-model.md",
-      "word_count": 881
-    },
-    {
-      "chapter_number": 126,
-      "title": "Bali Roadmap Prepares The Way Towards A Deadly Future By Forging A Fake Unity In A Politically, Economically And Culturally Divided Human World What We Need Today Is An Undivided Human Solidarity Which Has Been Breached By The Self (or Individual)-Oriented Basic Approach Of The World Corporate System Operating Through The Market And Standing Since Its Origin As The Mother Of All Existing And Old Global Challenges",
-      "filename": "126-bali-roadmap-prepares-the-way-towards-a-deadly-future-by-forging-a-fake-unity-in.md",
-      "word_count": 2282
-    },
-    {
-      "chapter_number": 127,
-      "title": "V. Basic Cause Of Environmental Degradation And Social Dehumanisation Lies In Adam Smith’s Sociology Of Self-Interest Or Individual Oriented Basic Approach",
-      "filename": "127-v-basic-cause-of-environmental-degradation-and-social-dehumanisation-lies-in-ada.md",
-      "word_count": 304
-    },
-    {
-      "chapter_number": 128,
-      "title": "VI. Nature-Human Centric Short-Term Agenda",
-      "filename": "128-vi-nature-human-centric-short-term-agenda.md",
-      "word_count": 893
-    },
-    {
-      "chapter_number": 129,
-      "title": "VII. Nature-Human Centric Long-Term Agenda",
-      "filename": "129-vii-nature-human-centric-long-term-agenda.md",
-      "word_count": 1441
-    },
-    {
-      "chapter_number": 130,
-      "title": "VIII. Immediate Tasks",
-      "filename": "130-viii-immediate-tasks.md",
-      "word_count": 167
-    },
-    {
-      "chapter_number": 131,
-      "title": "IX. UNIPCC Summary Report Mention",
-      "filename": "131-ix-unipcc-summary-report-mention.md",
-      "word_count": 859
-    },
-    {
-      "chapter_number": 132,
-      "title": "The Problem Facing Jammu-Kashmir Today, Its Immediate And Long-Term Solution",
-      "filename": "132-the-problem-facing-jammu-kashmir-today-its-immediate-and-long-term-solution.md",
+      "chapter_number": 62,
+      "title": "The Problem Facing Jammu-Kashmir Today; Its Immediate And Long-Term Solution",
+      "filename": "062-the-problem-facing-jammu-kashmir-today-its-immediate-and-long-term-solution.md",
       "word_count": 894
     },
     {
-      "chapter_number": 133,
-      "title": "State Of Our Earth Today—Human Community Faced With An Unprecedented Challenge Possibility Of Its Non-Existence Outweighs The Possibility Of Its Continuity",
-      "filename": "133-state-of-our-earth-todayhuman-community-faced-with-an-unprecedented-challenge-po.md",
-      "word_count": 1716
+      "chapter_number": 63,
+      "title": "State Of Our Earth Today: Human Community Faced With An Unprecedented Challenge; Possibility Of Its Non-Existence Outweighs The Possibility Of Its Continuity",
+      "filename": "063-state-of-our-earth-today-human-community-faced-with-an-unprecedented-challenge-p.md",
+      "word_count": 10481
     },
     {
-      "chapter_number": 134,
-      "title": "Fighting Climate Change: Human Solidarity In A Divided World",
-      "filename": "134-fighting-climate-change-human-solidarity-in-a-divided-world.md",
-      "word_count": 1163
+      "chapter_number": 64,
+      "title": "A Just, Realistic, Viable And Rational Solution To Jammu-Kashmir Problem",
+      "filename": "064-a-just-realistic-viable-and-rational-solution-to-jammu-kashmir-problem.md",
+      "word_count": 2162
     },
     {
-      "chapter_number": 135,
-      "title": "Human Development Report 2006",
-      "filename": "135-human-development-report-2006.md",
-      "word_count": 344
-    },
-    {
-      "chapter_number": 136,
-      "title": "Human Development Report 2005",
-      "filename": "136-human-development-report-2005.md",
-      "word_count": 411
-    },
-    {
-      "chapter_number": 137,
-      "title": "The World Health Report 2007",
-      "filename": "137-the-world-health-report-2007.md",
-      "word_count": 161
-    },
-    {
-      "chapter_number": 138,
-      "title": "The World Health Report 2006",
-      "filename": "138-the-world-health-report-2006.md",
-      "word_count": 120
-    },
-    {
-      "chapter_number": 139,
-      "title": "The World Health Report 2005",
-      "filename": "139-the-world-health-report-2005.md",
-      "word_count": 105
-    },
-    {
-      "chapter_number": 140,
-      "title": "Rome Declaration On World Food Security",
-      "filename": "140-rome-declaration-on-world-food-security.md",
-      "word_count": 6430
-    },
-    {
-      "chapter_number": 141,
-      "title": "A Response To Mr. Shabir Dar’s G-Mail Questionnaire",
-      "filename": "141-a-response-to-mr-shabir-dars-g-mail-questionnaire.md",
-      "word_count": 2163
-    },
-    {
-      "chapter_number": 142,
+      "chapter_number": 65,
       "title": "A Brief Comment On A Note Concerning Science Communication Prepared By The First Peoples Education Congress",
-      "filename": "142-a-brief-comment-on-a-note-concerning-science-communication-prepared-by-the-first.md",
-      "word_count": 1355
+      "filename": "065-a-brief-comment-on-a-note-concerning-science-communication-prepared-by-the-first.md",
+      "word_count": 1361
     },
     {
-      "chapter_number": 143,
-      "title": "Some Notes On Peoples SAARC Conference",
-      "filename": "143-some-notes-on-peoples-saarc-conference.md",
-      "word_count": 1637
+      "chapter_number": 66,
+      "title": "Some Notes On Peoples SAARC Conference, June 2010",
+      "filename": "066-some-notes-on-peoples-saarc-conference-june-2010.md",
+      "word_count": 1639
     }
   ],
-  "source": "restructured-by-gemini",
-  "extraction_status": "restructured"
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T12:42:46.005618",
+  "reorganization_note": "Restructured to match PDF Table of Contents (65 articles). Duplicates removed, split sections merged."
 }

@@ -1,0 +1,15 @@
+## Salt II Treaty—an Imperialist “Peace” Fraud to Cover up War Preparations
+June 1979
+
+The Salt II Treaty, signed by the two superpowers in recent days, is being loudly trumpeted by the reactionaries and revisionists all over the world as an important step towards disarmament, relaxation of tension, detente, world peace, security of the world people and so on. It goes without saying that when the reactionaries and revisionists sing songs of peace, they actually prepare for war. This is evident from the following facts.
+
+Firstly, the Salt II Treaty leaves a huge stockpile of devastating nuclear weapons in the hands of two superpowers—with each superpower maintaining 2,250 nuclear weapon vectors, of which 1,320 will carry multiple warheads (ICBM’s, SLBM’s and ALCM’s) and with each superpower developing and installing two complete new land and submarine based nuclear missile systems, together with other weapons, such as the US cruise missile and the Russian backfire bomber—and this itself preserves the war danger intact. This is, because the arms constitute the lifeline of imperialism. On the one side, they are needed to suppress the people and, on the other, they are required to settle the inter-imperialist contention for world domination. In either case, imperialism does not, and would not, shirk to use whatever weapon it possesses when there is a threat to its interests.
+
+Secondly, since the conclusion of the Salt I Treaty, both the superpowers have increased their nuclear stockpiles from a few hundreds to thousands of warheads. Right alongside the old, they have continued to produce and develop new strategic nuclear weapons of mass destruction, such as the neutron bomb and the laser guided bomb.
+
+Thirdly, the year by year increasing military budgets of the two superpowers and their two respective military blocs, along with their feverish war preparations, are germinating the soil for war.
+
+Marxism-Leninism teaches that, as long as imperialism exists, there can be no genuine disarmament or a real peace in the world. Imperialism itself means war. Surely, the imperialist war can be prevented by waging revolution. However, if it does come, then the chief task of the proletariat and people of each imperialist or pro-imperialist country is to turn the imperialist war into a war of liberation for the overthrow of imperialism and reaction.
+
+superpowers and their two respective military blocs, along with their feverish war preparations, are germinating the soil for war. Marxism-Leninism teaches that, as long as imperialism exists, there can be no genuine disarmament or a real peace in the world. Imperialism itself means war. Surely, the imperialist war can be prevented by waging revolution. However, if it does come, then the chief task of the proletariat and people of each imperialist or pro-imperialist country is to turn the imperialist war into a war of liberation for the overthrow of imperialism and reaction. 
+June 1979

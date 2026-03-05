@@ -1,0 +1,5 @@
+## Present Constitutional Position Of Jammu-Kashmir
+
+(1) The present state of Jammu-Kashmir’s special status stands as follows.
+
+(2) The Constitution (Application to Jammu-Kashmir) Order, 1954 superseded the Constitution (Application to Jammu-Kashmir) Order 1950 and redefined the scope and extent of the limitations on Jammu-Kashmir’s autonomy, consequent upon its accession to India. Subsequent amendments (which further extended the Union powers) to the 1954 Constitution Order brought Jammu-Kashmir State more or less at par with the other Indian states by the application of Indian Constitution’s Part III (with a few exceptions), concerning fundamental rights, Part V, Chapter IV, concerning Judiciary, including the Supreme Court, Part V, Chapter V, concerning Comptroller and Auditor General, Part XV, concerning elections, including the Chief Election Commission, Part XVIII (with certain exceptions), concerning emergency provisions, and also provisions substituting the designations of governor and Chief Minister in place of the 1950s constitutional titles of Sadar-i-Riyasat and Prime Minister.

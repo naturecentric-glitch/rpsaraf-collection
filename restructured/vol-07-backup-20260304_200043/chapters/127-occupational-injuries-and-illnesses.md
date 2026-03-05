@@ -1,0 +1,4 @@
+## Occupational Injuries and Illnesses
+Trade Union Record, 05.09.1984
+
+Every three minutes somewhere in the world a worker dies of an occupational injury or illness. Every second that passes at least four workers are hurt—more in a week than the entire population of a city the size of Paris. According to ILO report, while the industrialised countries have managed to reduce the number of fatal accidents, they are faced with new injuries and job related illnesses, the by-products of technical innovation. In the third world, where statistics on the subject are at an ‘embryonic stage’, the fatalities are estimated to be several times higher than in the North, and work related injuries and work aggravated sickness are much more common. However, in the industrialised countries the number of fatal accidents has fallen, in some cases by as much as 30 to 50% over the last 10 to 20 years.

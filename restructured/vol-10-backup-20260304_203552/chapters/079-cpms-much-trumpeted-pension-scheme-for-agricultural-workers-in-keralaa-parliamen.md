@@ -1,0 +1,10 @@
+## CPM’s Much-trumpeted Pension Scheme for Agricultural Workers in Kerala—a Parliamentary Gimmick
+August 1980
+
+The revisionist CPM led united front government in Kerala has recently announced a pension scheme for agricultural workers in Kerala. According to this scheme, all those agricultural workers, having an annual income of less than Rs 1,500 and over 60 years of age, are qualified for a pension of Rs 45 per month. The pension scheme for the workers (agricultural and industrial) is a positive measure, provided it is properly acted upon. And it is in the domain of implementation that CPM’s pension scheme falls into dubious category.
+
+Firstly, the total financial allocation for this scheme, which was initially budgeted at Rs 7 crore and later raised to Rs 17 crore, can cover only 44% of the qualified agricultural workers whose total number has been, according to the pension criterion, estimated at 7 lakh by the government agencies. This means that 56% of the eligible agricultural workers will get nothing from this scheme.
+
+Secondly, out of the 44% benefitted persons, how many will be genuine ones—this has become highly suspicious in the light of the latest revelation of malpractices during the application of the scheme by none other than Kerala’s labour minister (a Congress-U man). According to the said minister, at least 600 ‘undeserving’ persons have been, at a single centre in one district, granted the pension.
+
+In several cases, the recipients are men and women who have never stained their hands with muddy water. In one case, a retired government employee is enjoying the benefit. If this is the general feature of the situation, then it is obviously a serious scandal reinforcing the allegation that the much trumpeted welfare measure is essentially a camouflage to aid the rural vote banks of the CPM and its allies. It is nothing but CPM’s parliamentary gimmick.

@@ -1,0 +1,20 @@
+## CPI and CPM’s Servility to Russian Social Imperialism
+August 1981
+
+This has since been proved by numerous facts. Not going into the distant past, it was confirmed in 1958 when the united CPI leadership (consisting of the present leading cliques of the CPI and CPM) first sent a message of greetings to the 1958 Yugoslavian ‘Communist’ Party Congress, but immediately withdrew it (within a few days) when Russia’s Khrushchev clique, instead of dispatching good wishes, criticised the said Congress.
+
+Then, it was verified in 1968 when the CPM leading clique first characterised Russia’s Brezhnev-Kosygin clique as revisionist (at the Burdwan session), but later, without the withdrawal of their Burdwan thesis of Russian leadership being revisionist or without any self-criticism, began to refer the same clique as the vanguard of the international communist movement.
+
+Again, it was attested to in 1968 when the CPI leading clique first criticised Russia’s attack on Czechoslovakia, but quickly reversed this position.
+
+There are some other instances, such as CPI and CPM’s opposition to the Jan Sangh and Morarji Desai before the formation of the 1977 Janata Party government, but later, with Russia’s development of friendly relations with that government, their critical support to the Morarji led and Jan Sangh dominated 1977-79 government; their real support and fake opposition to the Indira ruling clique both in the pre-1977 and post-1980 periods; etc.
+
+Now, without going into further past instances, we refer to the latest incident of their lackeyism to Russian social imperialism. On the occasion of floating a new pro-Russia organisation, called the “Friends of the Soviet Union” by the Indira ruling clique as a rival organisation to the already existing “Indo-Soviet Cultural Society” run by the CPI leading clique, the latter clique in its official organ, the New Age of May 10, 1981, denounced the proposed founding of the “Friends of the Soviet Union” as a “disruption” of their “Indo-Soviet Cultural Society” and an attack on the working class and people.
+
+But, after the participation of a high-powered Russian delegation headed by a minister, L.I. Rovnin, in the inauguration ceremony of the formation of the “Friends of the Soviet Union”, the CPI leading clique in its official organ, the New Age of June 7, 1981, reversed its ‘May 10th position’ and hailed Indira sponsored project (that is, the formation of the “Friends of the Soviet Union”) as a ‘welcome and important event’ and praised Indira’s foundation speech (in which she has attacked the CPI) as “a very good one”.
+
+The CPM leading clique, as usual, resorted to trickery to hoodwink its cadre and masses on this issue. It condemned the Indira clique’s motive as a move to split the “Indo-Soviet Cultural Society”. In its official organ, the Peoples Democracy of June 7, 1981, it made a scathing attack on Indira’s founding statement that she is neither capitalist nor communist, but kept totally mum on the key question as to why the great “Marxist-Leninist” CPSU sent a delegation to participate in a ‘disruptive’ and splittist conference organised by India’s authoritarian dictator, Indira Gandhi.
+
+If the leading cliques of the CPI and CPM are today making a noise of their ‘opposition’ to Indira clique’s authoritarianism while the Russian social imperialism is openly supporting the latter, this is not at all due to the former’s difference of opinion with the Russian social imperialism, but simply because, in the present context, this posture suits the interests of Russia’s ruling clique.
+
+For the time being, the Russian social imperialism has engaged one leading section of the CPI under Dange for openly collaborating with the Indira clique. If the situation undergoes a change and the interests of Russia’s ruling clique demand, the other sections of the CPI and CPM would, by creating the danger of right reaction, follow suit. This has happened in the past and can take place in the future too.

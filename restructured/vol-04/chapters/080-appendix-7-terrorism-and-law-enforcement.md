@@ -1,0 +1,12 @@
+## Terrorism And Law Enforcement
+By Prof. IOBAL A. ANSARI, A.M.U., Aligarh
+
+Terrorism, i.e., indiscriminate use of force in utter disregard of humanitarian laws on domestic conflicts, is a grave threat to the rule of law. All those who want India to remain a democracy should, therefore, welcome the Government’s determination to bring to book the culprits involved in the Bombay serial bombing case. The successful detection of accused in the case proves that Government’s law-enforcement machinery has the means, if it has the will, to trace the culprits involved even in sophisticated violence. That should make one note with concern the lack of will on the part of the Government and its law enforcement machinery to punish the guilty in Bombay in 1992-93, Delhi 1984, Meerut-Malliana 1987, Bhagalpur 1989 and at a large number of other places in the country since independence.
+
+This selective and partisan law enforcement is the major source of the increasing recourse to privatisation of justice which on occasions develops into terrorism. Many more terrorists must be in the making as they see rioters and their patrons moving around freely, without the fear of law, whereas thousands of innocent people are facing prosecution and harassment of false charges or mere suspicion, under draconian laws like TADA.
+
+We, therefore, urge on the Government of India to show equal degree of determination and expertise to bring to book the guilty politicians, criminals and policemen who are responsible for the demolition of Babri Masjid and riots at Bombay (1992-93), Delhi (1984) and other places.
+
+The only way to arrest the rising tide of terrorism of the type witnessed in Bombay lies in inspiring confidence about the effectiveness and impartiality of the law enforcement system among the victim groups. This confidence building process can begin if the guilty ones in Bombay and other places are brought to justice speedily, not using the ongoing judicial inquiry as an excuse for delaying legal proceedings. The secular State of India will continue to remain in the dock, for the events of December 1992 and its aftermath, till it demonstrates its commitment and shows will for impartial law enforcement and even handedness of justice.
+
+### Appendix 7

@@ -1,0 +1,281 @@
+{
+  "volume_number": 5,
+  "total_pages": 578,
+  "total_words": 234252,
+  "total_articles": 45,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 2311
+    },
+    {
+      "chapter_number": 2,
+      "title": "Theory Needs Constant Testing And Retesting In Experience; New And Old Facts Demand Reevaluation Of Marxism",
+      "filename": "002-theory-needs-constant-testing-and-retesting-in-experience-new-and-old-facts-dema.md",
+      "word_count": 21446
+    },
+    {
+      "chapter_number": 3,
+      "title": "Post-1947 India's Social Reality—A Historical Analysis",
+      "filename": "003-post-1947-indias-social-realitya-historical-analysis.md",
+      "word_count": 56908
+    },
+    {
+      "chapter_number": 4,
+      "title": "Indo-Pak Confederation On An Equal Basis—A New Course Of Social Advancement Of Two Countries",
+      "filename": "004-indo-pak-confederation-on-an-equal-basisa-new-course-of-social-advancement-of-tw.md",
+      "word_count": 8406
+    },
+    {
+      "chapter_number": 5,
+      "title": "India At The Crossroads: Forty-Two Years After Its 'Tryst With Destiny'",
+      "filename": "005-india-at-the-crossroads-forty-two-years-after-its-tryst-with-destiny.md",
+      "word_count": 18396
+    },
+    {
+      "chapter_number": 6,
+      "title": "A Post-National World; Both Liberal And Communist Models In Retreat",
+      "filename": "006-a-post-national-world-both-liberal-and-communist-models-in-retreat.md",
+      "word_count": 1417
+    },
+    {
+      "chapter_number": 7,
+      "title": "Election Manifesto Of The Internationalist Democratic Party",
+      "filename": "007-election-manifesto-of-the-internationalist-democratic-party.md",
+      "word_count": 6630
+    },
+    {
+      "chapter_number": 8,
+      "title": "Nation Building Agenda In The Era Of An Interdependent World",
+      "filename": "008-nation-building-agenda-in-the-era-of-an-interdependent-world.md",
+      "word_count": 2615
+    },
+    {
+      "chapter_number": 9,
+      "title": "East-West Structural Changes: Movement Towards A New World Order",
+      "filename": "009-east-west-structural-changes-movement-towards-a-new-world-order.md",
+      "word_count": 2040
+    },
+    {
+      "chapter_number": 10,
+      "title": "Punjab And Kashmir Problems Demand A Democratic Solution",
+      "filename": "010-punjab-and-kashmir-problems-demand-a-democratic-solution.md",
+      "word_count": 2073
+    },
+    {
+      "chapter_number": 11,
+      "title": "Secessionist Challenge—A Democratic Solution Is Possible And Necessary",
+      "filename": "011-secessionist-challengea-democratic-solution-is-possible-and-necessary.md",
+      "word_count": 2932
+    },
+    {
+      "chapter_number": 12,
+      "title": "Draft Statement Of IDP's Fifth Congress",
+      "filename": "012-draft-statement-of-idps-fifth-congress.md",
+      "word_count": 5602
+    },
+    {
+      "chapter_number": 13,
+      "title": "Fourth Indo-Pak War Will Be Suicidal; An Indo-Pak Confederation Is The Way Out",
+      "filename": "013-fourth-indo-pak-war-will-be-suicidal-an-indo-pak-confederation-is-the-way-out.md",
+      "word_count": 4023
+    },
+    {
+      "chapter_number": 14,
+      "title": "Are We In The Right Direction?",
+      "filename": "014-are-we-in-the-right-direction.md",
+      "word_count": 1552
+    },
+    {
+      "chapter_number": 15,
+      "title": "Where We Want To Go?",
+      "filename": "015-where-we-want-to-go.md",
+      "word_count": 1478
+    },
+    {
+      "chapter_number": 16,
+      "title": "Statement Issued By The Internationalist Democratic Party",
+      "filename": "016-statement-issued-by-the-internationalist-democratic-party.md",
+      "word_count": 620
+    },
+    {
+      "chapter_number": 17,
+      "title": "Let Us Tune 1990 And Stop Replaying 1947, 1965 And 1971",
+      "filename": "017-let-us-tune-1990-and-stop-replaying-1947-1965-and-1971.md",
+      "word_count": 2605
+    },
+    {
+      "chapter_number": 18,
+      "title": "Foreign Capital's Role—Theories And Evidence",
+      "filename": "018-foreign-capitals-roletheories-and-evidence.md",
+      "word_count": 1315
+    },
+    {
+      "chapter_number": 19,
+      "title": "Indo-Pak Confrontation Or Indo-Pak Confederation",
+      "filename": "019-indo-pak-confrontation-or-indo-pak-confederation.md",
+      "word_count": 1176
+    },
+    {
+      "chapter_number": 20,
+      "title": "Issue Based Politics Pushing India Towards Disaster",
+      "filename": "020-issue-based-politics-pushing-india-towards-disaster.md",
+      "word_count": 1076
+    },
+    {
+      "chapter_number": 21,
+      "title": "Caste Based Reservation Undermines India's National Cohesion",
+      "filename": "021-caste-based-reservation-undermines-indias-national-cohesion.md",
+      "word_count": 852
+    },
+    {
+      "chapter_number": 22,
+      "title": "Indo-Pak Future Lies Not In War But In Cooperation",
+      "filename": "022-indo-pak-future-lies-not-in-war-but-in-cooperation.md",
+      "word_count": 936
+    },
+    {
+      "chapter_number": 23,
+      "title": "Is Adi-Dharma Relevant Today?",
+      "filename": "023-is-adi-dharma-relevant-today.md",
+      "word_count": 1576
+    },
+    {
+      "chapter_number": 24,
+      "title": "Mandalism Will Spell Disaster",
+      "filename": "024-mandalism-will-spell-disaster.md",
+      "word_count": 2228
+    },
+    {
+      "chapter_number": 25,
+      "title": "Caste—A Remnant Or Reality",
+      "filename": "025-castea-remnant-or-reality.md",
+      "word_count": 4141
+    },
+    {
+      "chapter_number": 26,
+      "title": "Communalism And Casteism Challenge India's Existence",
+      "filename": "026-communalism-and-casteism-challenge-indias-existence.md",
+      "word_count": 2917
+    },
+    {
+      "chapter_number": 27,
+      "title": "The New Indian Situation",
+      "filename": "027-the-new-indian-situation.md",
+      "word_count": 3604
+    },
+    {
+      "chapter_number": 28,
+      "title": "Gulf War—First War Of Our Interdependent World",
+      "filename": "028-gulf-warfirst-war-of-our-interdependent-world.md",
+      "word_count": 3647
+    },
+    {
+      "chapter_number": 29,
+      "title": "Where Our Nation Is Heading To?",
+      "filename": "029-where-our-nation-is-heading-to.md",
+      "word_count": 2477
+    },
+    {
+      "chapter_number": 30,
+      "title": "Kashmir—World's High Voltage Flashpoint",
+      "filename": "030-kashmirworlds-high-voltage-flashpoint.md",
+      "word_count": 3782
+    },
+    {
+      "chapter_number": 31,
+      "title": "An Irrelevant Social System And Opportunist Politics Leading India To Disaster",
+      "filename": "031-an-irrelevant-social-system-and-opportunist-politics-leading-india-to-disaster.md",
+      "word_count": 6864
+    },
+    {
+      "chapter_number": 32,
+      "title": "Post-Election India's Short And Long-Term Agenda",
+      "filename": "032-post-election-indias-short-and-long-term-agenda.md",
+      "word_count": 3576
+    },
+    {
+      "chapter_number": 33,
+      "title": "India's Economic Agenda In The New Historical Era",
+      "filename": "033-indias-economic-agenda-in-the-new-historical-era.md",
+      "word_count": 6099
+    },
+    {
+      "chapter_number": 34,
+      "title": "1991-92 Budget—A Move Towards Economic Reality",
+      "filename": "034-1991-92-budgeta-move-towards-economic-reality.md",
+      "word_count": 2306
+    },
+    {
+      "chapter_number": 35,
+      "title": "Jammu-Kashmir Tangle: Need For A Realistic Approach",
+      "filename": "035-jammu-kashmir-tangle-need-for-a-realistic-approach.md",
+      "word_count": 10898
+    },
+    {
+      "chapter_number": 36,
+      "title": "The Memorandum Submitted To Mr. Gerald Kauffman, Leader, British Labour Party, On His Visit To Jammu",
+      "filename": "036-the-memorandum-submitted-to-mr-gerald-kauffman-leader-british-labour-party-on-hi.md",
+      "word_count": 513
+    },
+    {
+      "chapter_number": 37,
+      "title": "World Shaking Soviet Developments",
+      "filename": "037-world-shaking-soviet-developments.md",
+      "word_count": 1850
+    },
+    {
+      "chapter_number": 38,
+      "title": "Soviet Union Sets A New Agenda Before The World",
+      "filename": "038-soviet-union-sets-a-new-agenda-before-the-world.md",
+      "word_count": 6106
+    },
+    {
+      "chapter_number": 39,
+      "title": "Need For India's Re-Structuring",
+      "filename": "039-need-for-indias-re-structuring.md",
+      "word_count": 4174
+    },
+    {
+      "chapter_number": 40,
+      "title": "Introspection Time For Marxists",
+      "filename": "040-introspection-time-for-marxists.md",
+      "word_count": 5399
+    },
+    {
+      "chapter_number": 41,
+      "title": "Time To Act On The Jammu-Kashmir Problem",
+      "filename": "041-time-to-act-on-the-jammu-kashmir-problem.md",
+      "word_count": 1829
+    },
+    {
+      "chapter_number": 42,
+      "title": "Nehruvian Model: Forty-Four Years After Its 'Tryst With Destiny'",
+      "filename": "042-nehruvian-model-forty-four-years-after-its-tryst-with-destiny.md",
+      "word_count": 6486
+    },
+    {
+      "chapter_number": 43,
+      "title": "Jammu At The Crossroads Of History",
+      "filename": "043-jammu-at-the-crossroads-of-history.md",
+      "word_count": 3534
+    },
+    {
+      "chapter_number": 44,
+      "title": "Turning Kashmir Crisis Into An Opportunity",
+      "filename": "044-turning-kashmir-crisis-into-an-opportunity.md",
+      "word_count": 3563
+    },
+    {
+      "chapter_number": 45,
+      "title": "Memorandum To The Delegation Of European Parliament",
+      "filename": "045-memorandum-to-the-delegation-of-european-parliament.md",
+      "word_count": 274
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T19:10:57.830575",
+  "reorganization_note": "Restructured to match PDF Table of Contents (44 articles + foreword). Duplicates removed, split sections merged."
+}

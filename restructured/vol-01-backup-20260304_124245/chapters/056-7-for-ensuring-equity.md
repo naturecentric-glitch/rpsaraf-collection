@@ -1,0 +1,3 @@
+## 7. For Ensuring Equity
+
+To develop agriculture on a Nature-Human Centric basis, the most important task is to develop the rural human resources. Because, it is the people, and they alone, who, by using natural resources and inputs of agricultural production, carry agricultural process forward. Once the people involved in any process are awakened and motivated, any possible task can be realised. To develop the rural human resources, it is necessary to fulfil the following tasks

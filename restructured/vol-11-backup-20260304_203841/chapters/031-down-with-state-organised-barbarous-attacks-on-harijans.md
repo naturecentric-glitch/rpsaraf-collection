@@ -1,0 +1,47 @@
+## Down with State-organised Barbarous Attacks on Harijans
+
+Of late, the barbarous attacks (gruesome killings, shootings, burnings and lynching alive) on the Harijans—the so-called untouchables numbering about 100 million people in our country—have escalated. They have mainly occurred in the countryside where the Harijans generally live, working as landless and poor peasants. In cities too, where the Harijans labour as workers, the threat to their life and property has increased.
+
+Who are the culprits in these attacks? The chief culprit is the Indian state which is, and has always been, perpetuating the evil of casteism and preparing the savage attacks on the Harijans. In committing these horrible crimes, it has organised casteist gangs of landlords and their henchmen in the countryside and the compradors and their revisionist hirelings in the urban areas.
+
+Why is the Indian state escalating the attacks on the Harijans at this time? Because, it is the urgent need of India’s ruling classes who, engulfed by an all-sided crisis, want to divide and split the people in order to weaken the growing mass resistance to their efforts of shifting the burden of their crisis on to the backs of the people. The selection of Harijans as the chief target of attack is due to the reason that, being the most exploited, oppressed, downtrodden and destitute strata of the Indian people, they are the real revolutionary force.
+
+By concentrating the attack on them, the reactionary Indian state strives to divide and split the ranks of the people and to deprive the revolution of its most basic force, tries to weaken the intensity of class struggle and to force the most exploited (the landless, poor peasants, workers, etc.) to submit to the most vicious feudal and comprador exploitation—thus enabling the ruling classes to intensify their mass exploitation and to consolidate their class domination.
+
+Attacks on the Harijans by the Indian state have taken place all the time, but the current focus on this issue is due to two reasons. One is that the Indian revolutionary movement is upholding the cause of Harijans. The other is that comprador-revisionist groups, engaged in a dogfight among themselves, are blaming each other for atrocities on Harijans in order to secure Harijan vote in the next general election.
+
+Pursuing the double-dealing line of terrorising the Harijans as well as of securing their voting-sympathy, the compradors and revisionists are shedding crocodile tears. In order to project themselves as Harijan defenders, they are calling the attacks on Harijans as “national shame” and are coming out with “pious” suggestions, such as to make the land problems concerning Harijans as “cognisable offence” so that the police can directly interfere on “their behalf”, to appoint committees or commissions for assessing the atrocities on Harijans, to provide free legal aid to Harijans throughout the country, and so on. But a person can be judged not by his words, but by his deeds.
+
+And here the comprador revisionist duplicity becomes absolutely clear when one looks at the practice of the Janata government at the centre and in some Janata ruled states, of the CPM government in Bengal and Tripura, of the CPI and Congress coalition in Kerala and of the Congress-I government in Andhra and Karnataka to translate their verbal Harijan sympathy into concrete deeds. Obviously, all of them are the chips of the same block who have honey on their lips but murder in their hearts.
+
+How can these anti-people forces, who are the hired servants of imperialism, comprador bureaucratic capitalism and feudalism, be sympathetic to Harijans, their chief target? All their tricky suggestions only aim at hiding the anti-Harijan face of the Indian state—the root cause behind the violence against Harijans—which is oppressing and suppressing the entire Indian people, particularly the Harijans.
+
+The post-1947 experience shows that all comprador-revisionist schemes for Harijan welfare have proved phoney solutions on the test of practice. It fully demonstrates that, within the framework of this semicolonial and semifeudal state, the emancipation of Harijans lies neither in the social reforms, nor in the reservation of seats in the legislatures and administration, nor in the reports of the commissioner for scheduled castes and tribes, nor in special committees and commissions to study the Harijan problems, nor in free legal aid and nor in pleading with or begging “justice” from the reactionary Indian state machine which is the slaughterer of the Indian people.
+
+These opportunist solutions are only meant to disarm the Harijans, to take the initiative out of their hands, and to keep them disorganised and unprepared, sitting with folded arms, while the state organised reactionary attacks escalate. In short, the Harijan salvation cannot come from their murderers. How can plague-cure emerge from the god of plague?
+
+The Indian history shows that the Indian state—whether slave-owning, feudal, colonial or semicolonial and semifeudal has always taken Harijans as its chief enemy and has mounted one attack after another upon them. The Harijans have, always, fought the state organised attacks tooth and nail. The same fight has continued todate.
+
+Today, with the deepening of its all-sided crisis and with the sharpening of its contradiction with the Indian people, the Indian state is more and more resorting to the tactic of ‘divide and rule’—a motto of the oppressing classes since their origin. While utilising all the contradictions, old and new, in the ranks of the people to divide and split them, it is particularly making use of the two evil weapons—communalism and casteism—which the exploiting classes have always used to put one section of the toiling people against another and thus diverting them from hitting the real enemy.
+
+Communalism, by preaching religious hatred, incites communal riots and thus splits the people and serves the ruling classes. Emerging during the feudal times, it has always been in the service of the reactionary Indian state. Millions of our common people have been devoured by this evil of the exploiting classes.
+
+Similarly, casteism, by generating caste hatred, splits the people and serves the ruling classes. Arising as a social division of labour during the slave-owning society, the caste distinction was, in the beginning, related to occupation. But, later, it was developed into an hierarchical order—the Brahmin, Kshatriya, Vaishya and Sudra—was perpetuated and made a permanent social phenomenon by the Indian feudal state. It did so, because it was useful to its ruling class.
+
+Politically, casteism enabled the feudal class to divide and split the people and isolate the most oppressed strata of the peasantry from its class brothers belonging to other castes—thus blunting the edge of class struggle and forcing the most oppressed class to accept oppression lying down.
+
+Economically, by blunting class struggle, it helped the feudal class in appropriating the maximum surplus value from the exploited classes and thus restricting their living conditions to the subsistence level.
+
+Culturally, it made it possible for the feudal class to use its social domination for keeping the basic strata of peasantry under the ideological influence of feudalism.
+
+From that time on, casteism had been an instrument of disruption in the hands of the reactionary Indian state to suppress the people in general and Harijans in particular. The Indian state machine has constantly used it to perpetuate its authority. Since its beginning, hundreds of thousands of long-suffering Harijans have fallen victims to this inhuman system. The current barbarous attacks on Harijans are only a continuation of this poisonous epidemic. The intensity of this epidemic is bound to increase at a time when the Indian state is facing an all-sided crisis.
+
+This brings us to our last question what should be done to prevent the reactionary attacks on Harijans? Some suggest that we should seek protection from the same state which is organising these attacks. Others propose that the Harijans should wait till the Indian revolution wins victory and clears away all ghosts and demons. All these suggestions are dead-end roads.
+
+Facts bear testimony that, in tackling problems, the success comes only to those who rely on their own efforts and seize their destiny in their own hands. The Harijans should also rely on their own efforts, seize their destiny in their own hands, get organised everywhere and most resolutely defend themselves whenever attacked. This is one aspect of the solution.
+
+The second aspect, the principal one (because the first aspect alone cannot finally solve this problem) is that the Harijans, being the most exploited and oppressed people, must come forward to unite with the rest of the oppressed Indian people and organise and lead their struggles against the Indian state and its ruling classes who are the common enemies of all our countrymen.
+
+Thus, there are two solutions to the problem. One is the comprador-revisionist solution of surrender before the enemy—the solution leading to further disaster and defeat. The other is the revolutionary solution of waging uncompromising struggle against the principal class enemy—the solution leading to the victory of Indian revolution which will finally liberate not only the long-suffering Harijans but the entire oppressed and exploited people of our country.
+
+July 1978

@@ -1,0 +1,6 @@
+## Indira Comprador Clique’s Latest Stunt
+May 1981
+
+This pertains to the famous Makalu affair on which a great fuss has been created by the above clique, without even a shred of evidence about any link-up between the deliberate damage to the said plane and the possible murder attempt on Indira’s life. The incident has been blown out of all proportions by the official media, though the entire facts—technical as well as non-technical (including the ruling clique’s fear of a judicial enquiry)—concerning this matter go to disprove the government version. The revealed facts point out to the only conclusion that the ruling clique has tried to make use of the sabotage incident to win all-round sympathy for Indira and divert mass attention from the ruling clique’s atrocious failure in its electoral promises. But the ruling clique’s perverse plan has badly boomeranged. It stands exposed, without creating any public concern at all. Obviously, the trickeries cannot deceive the people forever.
+
+May 1981

@@ -1,0 +1,3 @@
+## Impressive Premiums
+
+Typically, organic exports are sold at impressive premiums, often at prices 20 percent higher than identical products produced on non-organic farms. The ultimate profitability of organic products varies, however, and few studies have assessed its long-term prospects. Nevertheless, under the right circumstances, market returns from organic agriculture can add to local food security by increasing family incomes. Entering this lucrative market is not easy, however. Farmers and agri-businesses seeking to sell their products in developed countries must usually hire an organic certification agency to annually inspect and confirm that they adhere to the standards established by various trading partners.

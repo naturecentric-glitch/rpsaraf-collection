@@ -1,0 +1,426 @@
+{
+  "volume_number": 11,
+  "total_pages": 440,
+  "total_words": 175351,
+  "total_articles": 61,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 1334
+    },
+    {
+      "chapter_number": 2,
+      "title": "Why A Revolutionary Viewpoint?",
+      "filename": "002-why-a-revolutionary-viewpoint.md",
+      "word_count": 9616,
+      "date": "March 1978"
+    },
+    {
+      "chapter_number": 3,
+      "title": "The Present Situation and Our Tasks",
+      "filename": "003-the-present-situation-and-our-tasks.md",
+      "word_count": 12344,
+      "date": "March 1978"
+    },
+    {
+      "chapter_number": 4,
+      "title": "The General Line of the Indian Revolution (Draft)",
+      "filename": "004-the-general-line-of-the-indian-revolution-draft.md",
+      "word_count": 1176,
+      "date": "March 1978"
+    },
+    {
+      "chapter_number": 5,
+      "title": "The General Programme of the Indian Revolution (Draft)",
+      "filename": "005-the-general-programme-of-the-indian-revolution-draft.md",
+      "word_count": 835,
+      "date": "March 1978"
+    },
+    {
+      "chapter_number": 6,
+      "title": "Why is it that, despite a Favourable Historical Process, the Communist Movement has been Unable to Achieve a Decisive Breakthrough",
+      "filename": "006-why-is-it-that-despite-a-favourable-historical-process-the-communist-movement.md",
+      "word_count": 15784,
+      "date": "March 1978"
+    },
+    {
+      "chapter_number": 7,
+      "title": "One Year of Janata Party Rule: Feudal, Imperialist, Bureaucrat Capitalist Oppression Continues Unabated",
+      "filename": "007-one-year-of-janata-party-rule-feudal-imperialist-bureaucrat-capitalist.md",
+      "word_count": 6653,
+      "date": "March 1978"
+    },
+    {
+      "chapter_number": 8,
+      "title": "Party Constitution (Draft)",
+      "filename": "008-party-constitution-draft.md",
+      "word_count": 4294,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 9,
+      "title": "It is High-time to Challenge the Tide and Face the Storm",
+      "filename": "009-it-is-high-time-to-challenge-the-tide-and-face-the-storm.md",
+      "word_count": 23142,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 10,
+      "title": "Defence of Marxism-Leninism, Mao Tse-tung Thought—a Precondition for the Victory of the Indian Revolution",
+      "filename": "010-defence-of-marxism-leninism-mao-tse-tung-thought-a-precondition-for-the-victory.md",
+      "word_count": 2628,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 11,
+      "title": "The Question of Proletarian Hegemony—the Most Fundamental Question in Every Revolution",
+      "filename": "011-the-question-of-proletarian-hegemony-the-most-fundamental-question-in-every.md",
+      "word_count": 1593,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 12,
+      "title": "Oppose Imperialist War Preparation, Prepare for Revolution",
+      "filename": "012-oppose-imperialist-war-preparation-prepare-for-revolution.md",
+      "word_count": 2468,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 13,
+      "title": "Proletariat on the Barricades of Class Struggle",
+      "filename": "013-proletariat-on-the-barricades-of-class-struggle.md",
+      "word_count": 471,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 14,
+      "title": "Mounting Resistance Struggles of the Indian Working Class",
+      "filename": "014-mounting-resistance-struggles-of-the-indian-working-class.md",
+      "word_count": 549,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 15,
+      "title": "Chinese Revisionism on the Treacherous Course",
+      "filename": "015-chinese-revisionism-on-the-treacherous-course.md",
+      "word_count": 378,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 16,
+      "title": "Our Views on the Two Worlds Theory",
+      "filename": "016-our-views-on-the-two-worlds-theory.md",
+      "word_count": 585,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 17,
+      "title": "Reference Material for Study",
+      "filename": "017-reference-material-for-study.md",
+      "word_count": 334,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 18,
+      "title": "Our Comments on SN Clique’s Line",
+      "filename": "018-our-comments-on-sn-cliques-line.md",
+      "word_count": 1383,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 19,
+      "title": "Our Comments on UCCRI Line",
+      "filename": "019-our-comments-on-uccri-line.md",
+      "word_count": 1286,
+      "date": "June 1978"
+    },
+    {
+      "chapter_number": 20,
+      "title": "India in the Valley of Turmoil",
+      "filename": "020-india-in-the-valley-of-turmoil.md",
+      "word_count": 3753,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 21,
+      "title": "Imperialism Runs Rampant by Squeezing Our People’s Blood",
+      "filename": "021-imperialism-runs-rampant-by-squeezing-our-peoples-blood.md",
+      "word_count": 939,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 22,
+      "title": "Compradorism Gets Richer by Extracting Our People’s Blood",
+      "filename": "022-compradorism-gets-richer-by-extracting-our-peoples-blood.md",
+      "word_count": 776,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 23,
+      "title": "Feudalism Fattens by Drinking Our People’s Blood",
+      "filename": "023-feudalism-fattens-by-drinking-our-peoples-blood.md",
+      "word_count": 1860,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 24,
+      "title": "Down with State-organised Barbarous Attacks on Harijans",
+      "filename": "024-down-with-state-organised-barbarous-attacks-on-harijans.md",
+      "word_count": 1499,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 25,
+      "title": "All-round Degeneration and Corruption",
+      "filename": "025-all-round-degeneration-and-corruption.md",
+      "word_count": 579,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 26,
+      "title": "When the Thieves Fall Out",
+      "filename": "026-when-the-thieves-fall-out.md",
+      "word_count": 229,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 27,
+      "title": "Reform or Revolution",
+      "filename": "027-reform-or-revolution.md",
+      "word_count": 985,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 28,
+      "title": "CPM’s “Progressive” Rule",
+      "filename": "028-cpms-progressive-rule.md",
+      "word_count": 1092,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 29,
+      "title": "“Left and Democratic Front” of the CPI and CPM",
+      "filename": "029-left-and-democratic-front-of-the-cpi-and-cpm.md",
+      "word_count": 867,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 30,
+      "title": "The CPI and CPM’s 11th and 10th Congresses Respectively",
+      "filename": "030-the-cpi-and-cpms-11th-and-10th-congresses-respectively.md",
+      "word_count": 765,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 31,
+      "title": "Some Features of the Worsening World Capitalist Crisis",
+      "filename": "031-some-features-of-the-worsening-world-capitalist-crisis.md",
+      "word_count": 2372,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 32,
+      "title": "Cambodia-Vietnam Border Clashes and Sino-Vietnamese Conflict",
+      "filename": "032-cambodia-vietnam-border-clashes-and-sino-vietnamese-conflict.md",
+      "word_count": 486,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 33,
+      "title": "The Fraud of “Non”-Alignment",
+      "filename": "033-the-fraud-of-non-alignment.md",
+      "word_count": 472,
+      "date": "September 1978"
+    },
+    {
+      "chapter_number": 34,
+      "title": "Fall of the World Capitalist System is Inevitable",
+      "filename": "034-fall-of-the-world-capitalist-system-is-inevitable.md",
+      "word_count": 1112,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 35,
+      "title": "Some Salient Features of Russian Social Imperialism",
+      "filename": "035-some-salient-features-of-russian-social-imperialism.md",
+      "word_count": 5703,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 36,
+      "title": "Concrete Investigation and Study— Our Only Starting-point in all Sorts of Work",
+      "filename": "036-concrete-investigation-and-study-our-only-starting-point-in-all-sorts-of-work.md",
+      "word_count": 541,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 37,
+      "title": "Chinese Revisionism on the Treacherous Course",
+      "filename": "037-chinese-revisionism-on-the-treacherous-course.md",
+      "word_count": 772,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 38,
+      "title": "Our Comments on the Three Worlds Theory",
+      "filename": "038-our-comments-on-the-three-worlds-theory.md",
+      "word_count": 2400,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 39,
+      "title": "Our Comments on CPC’s Message to Renegade Tito",
+      "filename": "039-our-comments-on-cpcs-message-to-renegade-tito.md",
+      "word_count": 39,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 40,
+      "title": "Albanian “Left” Deviationism on a Reckless Course",
+      "filename": "040-albanian-left-deviationism-on-a-reckless-course.md",
+      "word_count": 433,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 41,
+      "title": "Our Comments on “The Theory and Practice of Revolution”",
+      "filename": "041-our-comments-on-the-theory-and-practice-of-revolution.md",
+      "word_count": 920,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 42,
+      "title": "Our Comments on “The Revolution—a Question Taken up for Solution”",
+      "filename": "042-our-comments-on-the-revolution-a-question-taken-up-for-solution.md",
+      "word_count": 586,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 43,
+      "title": "Our Comments on “The Broadening and Deepening of the Struggle against all the Currents of Modern Revisionism”",
+      "filename": "043-our-comments-on-the-broadening-and-deepening-of-the-struggle-against-all-the.md",
+      "word_count": 39,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 44,
+      "title": "Our Comments on “ALP’s Letter to the CPC”",
+      "filename": "044-our-comments-on-alps-letter-to-the-cpc.md",
+      "word_count": 1068,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 45,
+      "title": "Our Comments on Enver Hoxha’s Letter to Mao Tse-tung",
+      "filename": "045-our-comments-on-enver-hoxhas-letter-to-mao-tse-tung.md",
+      "word_count": 74,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 46,
+      "title": "Our Comments on the pro-CM Bhojpur Group’s Line",
+      "filename": "046-our-comments-on-the-pro-cm-bhojpur-groups-line.md",
+      "word_count": 596,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 47,
+      "title": "The Question of Life and Death Struggle",
+      "filename": "047-the-question-of-life-and-death-struggle.md",
+      "word_count": 2099,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 48,
+      "title": "The Question of the International Orientation",
+      "filename": "048-the-question-of-the-international-orientation.md",
+      "word_count": 1658,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 49,
+      "title": "The Question of India’s Principal Class Contradiction",
+      "filename": "049-the-question-of-indias-principal-class-contradiction.md",
+      "word_count": 5278,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 50,
+      "title": "The Question of Counter-Revolutionary Coup in China",
+      "filename": "050-the-question-of-counter-revolutionary-coup-in-china.md",
+      "word_count": 3472,
+      "date": "December 1978"
+    },
+    {
+      "chapter_number": 51,
+      "title": "Annexure 1: CPC on India’s Principal Contradiction",
+      "filename": "051-annexure-1-cpc-on-indias-principal-contradiction.md",
+      "word_count": 2589
+    },
+    {
+      "chapter_number": 52,
+      "title": "Annexure 2: New Situation and Our Tasks",
+      "filename": "052-annexure-2-new-situation-and-our-tasks.md",
+      "word_count": 4909
+    },
+    {
+      "chapter_number": 53,
+      "title": "Annexure 3: The Present Situation and Our Immediate Tasks",
+      "filename": "053-annexure-3-the-present-situation-and-our-immediate-tasks.md",
+      "word_count": 5475
+    },
+    {
+      "chapter_number": 54,
+      "title": "Annexure 4: Summary of the Three Worlds Theory",
+      "filename": "054-annexure-4-summary-of-the-three-worlds-theory.md",
+      "word_count": 2479
+    },
+    {
+      "chapter_number": 55,
+      "title": "Annexure 5: Hua Kuo-feng’s Message to Josip Broz Tito",
+      "filename": "055-annexure-5-hua-kuo-fengs-message-to-josip-broz-tito.md",
+      "word_count": 421
+    },
+    {
+      "chapter_number": 56,
+      "title": "Annexure 6: The Theory and Practice of Revolution",
+      "filename": "056-annexure-6-the-theory-and-practice-of-revolution.md",
+      "word_count": 9222
+    },
+    {
+      "chapter_number": 57,
+      "title": "Annexure 7: The Revolution, a Question Taken up for Solution",
+      "filename": "057-annexure-7-the-revolution-a-question-taken-up-for-solution.md",
+      "word_count": 10774
+    },
+    {
+      "chapter_number": 58,
+      "title": "Annexure 8: Broadening and Deepening of the Struggle against all the Currents of Modern Revisionism",
+      "filename": "058-annexure-8-broadening-and-deepening-of-the-struggle-against-all-the-currents-of.md",
+      "word_count": 419
+    },
+    {
+      "chapter_number": 59,
+      "title": "Annexure 9: ALP’s Serious Allegations against the CPC",
+      "filename": "059-annexure-9-alps-serious-allegations-against-the-cpc.md",
+      "word_count": 6925
+    },
+    {
+      "chapter_number": 60,
+      "title": "Annexure 10: Enver Hoxha’s Letter to Mao Tse-tung",
+      "filename": "060-annexure-10-enver-hoxhas-letter-to-mao-tse-tung.md",
+      "word_count": 888
+    },
+    {
+      "chapter_number": 61,
+      "title": "Annexure 11: Three Worlds Theory of Chairman Mao",
+      "filename": "061-annexure-11-three-worlds-theory-of-chairman-mao.md",
+      "word_count": 933
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T20:38:42.039805",
+  "reorganization_note": "Restructured to match PDF Table of Contents (49 articles + Foreword + 11 Annexures = 61 entries). Duplicates removed, split sections merged."
+}

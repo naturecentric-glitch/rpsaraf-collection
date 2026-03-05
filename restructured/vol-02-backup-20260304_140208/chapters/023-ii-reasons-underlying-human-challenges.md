@@ -1,0 +1,27 @@
+## II. Reasons Underlying Human Challenges
+
+61. The underlying reasons why human society is not so concerned about its confronting threats are varied and many. The main ones are as follows.
+
+### (A) Unrealistic Human Approach Towards Nature
+
+62. The principal reason underlying human challenges has been the human approach towards nature. The central point of this approach has been the human assumption about the infiniteness of nature, on the one hand, and human being’s centric position in that infinite existence, on the other. All types of ancient theories, including the ones claiming supernatural origin, speak of a divinely created limitless existence with humankind as its supreme product. The 19th century born Marxism too holds nature as inexhaustible (having neither any beginning nor end) and the people as the maker of their own history by ‘opposing themselves to nature.’ The various Western liberal schools of thought of the 19th and the 20th centuries are also one in stressing human being as a unique phenomenon in the system of nature.
+
+63. According to the latest scientific facts, the human approach emphasising the boundless character of reality and the primary human position in the system of creation, had been merely an unrealistic view of nature. Nature is limited in matter, space and time. It is characterised by the inter-dependence and inter-action among and inside the different natural processes (including the human process) through a 2-sided method of unity and struggle.
+
+64. Such an unrealistic human approach was bound to lead to distortions in human thinking, behaviour and organisation. The entire process of human society—i.e., the various human social stages of the clan, tribe, religious community and nation—shows that humankind has always tried to advance the human cause at the cost of natural resources. Upto the 19th century, the unrealistic human approach towards nature could not cause any major harm to the natural system because then humankind knew too little to exploit the different elements of nature. But as soon as the human knowledge of nature began to advance, the humankind, particularly in the developed world, started to apply its knowledge to the overuse and the abuse of nature. This coupled with the pressure of increasing population and poverty on the natural resources, particularly in the developing countries, resulted in the environmental degradation, now posing a survival threat to humanity.
+
+### (B) One-Sided Approach Towards Human Development
+
+65. The second reason underlying human challenges has been the human approach towards the human development (or society or human history) which emphasises the role of the genius as primary at all times in the human development (or in the building of human society or the making of human history), while relegating the peoples role to the secondary place for ever. All types of traditional theories have projected this idea. The various Western liberal versions too advocate it. The Marxist school of thought, while promoting the thesis of the people as history makers, simultaneously negates it by putting forth the counter thesis of the vanguard role of the communist party led by an omnipotent leader (who alone ultimately emerges as the peoples ultimate liberator). Such one-sided approach towards people has inevitably led to distortions in human thinking, behaviour and organisation towards the human resources and their development.
+
+### (C) Traditional Public Mindset
+
+66. The third reason underlying human challenges rests with the traditional public mindset which, having been conditioned by age-old beliefs handed down from generation to generation—like the force of money and power, personality-cult, belief in fate, fear of the mighty, toleration of injustice, etc.—exercise a very small influence in the working out of any agenda and in the determining of its priorities, both at the national and the global levels.
+
+### (D) Weakness Of Existing Global Mechanism
+
+67. The fourth reason underlying human challenges lies in the weakness of the existing global mechanism. This mechanism—i.e., (i) the UN and its various agencies and (ii) the two global financial institutions, the IMF and the World Bank—had been created in 1945 to deal with the situation after the second world war. Hence the institutions of this mechanism reflect the social realities (or power equations) of those times and have ceased to be relevant to the problems of a new era.
+
+### (E) Inadequacy Of Nation-State
+
+68. The fifth reason underlying human challenges is concerned with the inadequacy of the nation state (i.e., the top unit of the 19th-20th centuries) which has been becoming less and less effective day by day to deal with the present problems, i.e., environment, population, market mechanism, technology, poverty, unemployment and so on. This is because the national perspective (which looks at things from the angle of a nation) and the national priorities conflict with the global nature of these concerns. And further, no single nation-state—howsoever powerful—today has the resources and the capacity to properly respond to a global issue on its own. Thus, it is not in a position to act as a global actor. Hence, closer cooperation among the different countries is needed to address to a global question satisfactorily. When every country goes on pursuing its own national interests, without any heed to its effects on others, the global community is inevitably put to trouble.

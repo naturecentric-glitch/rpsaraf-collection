@@ -1,0 +1,4 @@
+## V. An Appeal To WSF Friends
+12-01-2004
+
+Reviewing all that has been stated above, we appeal to all those friends, who are today involved in building and carrying forward the WSF process, to re-look at their assessment of the present social realities, their agenda and its main focuses, themes and sub-themes. All the gentlemen related to WSF process are sufficiently matured and have the capacity to sort out the right from the wrong. If there is some hurdle on their way to the adoption of a realistic agenda and action, they should at least cease supporting a wrong social proposition and opposing a realistic one. Definitely, they are capable enough to chart out a path where present social realities and a realistic agenda do not get obstructed.

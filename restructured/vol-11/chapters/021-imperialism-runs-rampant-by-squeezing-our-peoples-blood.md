@@ -1,0 +1,28 @@
+## Imperialism Runs Rampant by Squeezing Our People’s Blood
+August 1978
+
+According to a news item in Blitz, July 29, 1978, “the total assets of imperialist multinationals in India shot up from Rs 2,931 crores in 1972-73 to Rs 3,710 crores in 1975-76, an increase of Rs 800 crores in just 3 years. If these companies increased their domestic assets by an average of over Rs 250 crores every year, they must have sent abroad through all means, fair and foul, at least an equal amount if not more. One can, therefore, imagine the loot of the nation’s resources.”
+
+Further a PTI report in Hindustan Times, July 31, 1976, says that “over Rs 286 crore was remitted abroad by the joint stock companies in the private sector including multinationals during the three years, 1974, 1975 and 1976. Countrywise the UK topped the list having received the maximum of Rs 111.27 crore, followed by the US, receiving Rs 65.12 crore. So far as remittances on account of technical knowhow were concerned, the Soviet Union and West Germany occupied the first two positions, receiving Rs 8.73 crore and Rs 6.9 crore respectively.”
+
+These two news items clearly reveal how imperialism continues to run rampant in India. They completely demolish the nefarious opportunist theory that imperialism has no hold on the Indian state (because, according to opportunists, it has left India, for good), though its grip on the Indian economy remains intact. Is it not an unheard of Marxism which talks of political independence but economic slavery? Marxism holds that politics and economy are inseparably bound up, and that whatever the basis, such must be the superstructure. In this respect, the simple fact worth-considering is that, if imperialism does not control the Indian state, how is it, then, taking millions upon millions of our national wealth out of our country.
+
+To get an idea of the imperialist stranglehold of our country, it is enough to look at the operation of imperialist capital in India around 1947 and around 1976 or 1977 and to see the imperialist percentage share in the total investment on India’s planning.
+
+As to the operation of imperialist capital in our country, it has gone up from Rs 255 crore around 1947 to Rs 18,203 crore1 in 1976—an increase by 71 times.
+
+With regard to the imperialist percentage share in the total investment on India’s planning, it has been on steady increase. It was 6% in the first plan, 21% in the second, 28% in the third, 35% in the fourth and is continually rising.
+
+The dominant from of imperialist plunder occurs through the so-called external assistance. Through this “aid”, the imperialists, on the one hand, get a vast market for the export of finance capital as well as for their capital goods, machinery and other commodities which they sell at highly inflated prices, and, on the other, rob India of its precious raw materials, both agricultural and mineral, as well as some manufactured goods, which the Indian state exports to pay off its debts, thus doubling the imperialist profit.
+
+Greater and greater proportion of the home production has to be exported and fewer and fewer resources are left inside. Whatever is left is cornered by the comprador classes, and the working people, who produce the entire wealth, are driven into deeper impoverishment. Such is the nature of the imperialist aid. A look at the figures of the debt-servicing payments which have leaped from Rs zero in 1947 to Rs 841.7 crore in 1977-78 (Economic Survey 1978) is a good indication of the ever-increasing imperialist plunder of our country and of the main reason for the increasing impoverishment, ruin and starvation of the vast majority of our people. It is thus obvious that imperialist domination and plunder of India has vastly escalated.
+
+The above facts clearly show that the root cause of the impoverishment and suffering of our people lies in imperialist robbery of our country (which has been going on for over 200 years), and not in the false imperialist propaganda of “too many people in India”, “Indians being too lazy”, shortage of technique and raw materials in India, etc. This state of affairs has to be ended once for all. Only by ending it, can the Indian people enjoy genuine independence and social progress.
+
+The above facts demonstrate that the Indian state is, and has been, a tool in the service of imperialism and its agents. The chief target of its attack are, and have been, the Indian people. Its claim to be self-reliant is nothing, but a fraud. It lives on the handouts of the imperialists.
+
+The above facts also reveal that, in post-1947 India, whether it was Nehru’s democratic rule or Indira Gandhi’s national emergency or Morarji’s parliamentary democracy, no fundamental change has come about. The issue in our country remains the same. And that issue is to smash the semicolonial and semifeudal Indian state, within whose framework, no government, whether comprador, revisionist or “progressive” can bring about any change in the miserable conditions of our life.
+
+This reactionary, state—with its army, police, bureaucracy, courts, jails and all other organs of repression—which was built by the British imperialists for the purpose of crushing the just national aspirations of our people by force and maintaining the imperialist plunder of our motherland, must be violently torn apart, limb by limb, if we are to bring about any basic change in our living conditions.
+
+1. Comprises of (a) the imperialist debts standing at Rs 14,493 crore in March 1976 ( RBI's report on Currency & Finance, 1975-76) and (b) the total assets of the multinationals as given above.

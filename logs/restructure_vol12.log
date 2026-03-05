@@ -1,0 +1,384 @@
+nohup: ignoring input
+======================================================================
+RESTRUCTURING VOLUME 12: THE INDIAN SOCIETY
+======================================================================
+
+Chapters to process: 21
+Already restructured: 1/21
+
+  [1/21] Foreword — already done (cached), skipping
+  [2/21] Postscript 1: An Attempt to Understand Change and Development in Human Society (9,732 words)
+    Splitting into 7 chunks...
+    Chunk 1/7 (1863w)...       Low retention 62% (1863→1026w), attempt 1/3
+      Low retention 62% (1863→1027w), attempt 2/3
+      Retention OK on attempt 3: 99% (1863w)
+→ 1863w, retention=99%
+    Chunk 2/7 (1676w)...       Low retention 64% (1676→990w), attempt 1/3
+      Retention OK on attempt 2: 99% (1687w)
+→ 1687w, retention=99%
+    Chunk 3/7 (1816w)...       Low retention 62% (1816→944w), attempt 1/3
+      Retention OK on attempt 2: 99% (1819w)
+→ 1819w, retention=99%
+    Chunk 4/7 (1835w)...       Low retention 61% (1835→993w), attempt 1/3
+      Low retention 62% (1835→994w), attempt 2/3
+      Low retention 62% (1835→995w), attempt 3/3
+      WARNING: Best retention only 62%
+→ 994w, retention=62%
+    Chunk 5/7 (1862w)...       Low retention 58% (1862→1031w), attempt 1/3
+      Low retention 58% (1862→1028w), attempt 2/3
+      Retention OK on attempt 3: 97% (1853w)
+→ 1853w, retention=97%
+    Chunk 6/7 (1866w)... → 1882w, retention=99%
+    Chunk 7/7 (983w)... → 996w, retention=99%
+    Merged: 11,094w, retention=96%
+  [3/21] Postscript 2: Question of Distinguishing Right from Wrong (1,324 words)
+    → 1,324w, retention=100%
+  [4/21] Preface: What It Says and How It Says (7,464 words)
+    Splitting into 6 chunks...
+    Chunk 1/6 (1841w)...       Low retention 61% (1841→1076w), attempt 1/3
+      Low retention 61% (1841→1073w), attempt 2/3
+      Low retention 61% (1841→1074w), attempt 3/3
+      WARNING: Best retention only 61%
+→ 1076w, retention=61%
+    Chunk 2/6 (1625w)...       Low retention 67% (1625→1035w), attempt 1/3
+      Low retention 67% (1625→1037w), attempt 2/3
+      Low retention 68% (1625→1043w), attempt 3/3
+      WARNING: Best retention only 68%
+→ 1043w, retention=68%
+    Chunk 3/6 (1903w)...       Low retention 58% (1903→1002w), attempt 1/3
+      Low retention 58% (1903→999w), attempt 2/3
+      Retention OK on attempt 3: 98% (1910w)
+→ 1910w, retention=98%
+    Chunk 4/6 (1582w)...       Low retention 74% (1582→1063w), attempt 1/3
+      Low retention 74% (1582→1064w), attempt 2/3
+      Low retention 74% (1582→1063w), attempt 3/3
+      WARNING: Best retention only 74%
+→ 1064w, retention=74%
+    Chunk 5/6 (1639w)...       Low retention 68% (1639→1032w), attempt 1/3
+      Low retention 68% (1639→1032w), attempt 2/3
+      Retention OK on attempt 3: 99% (1638w)
+→ 1638w, retention=99%
+    Chunk 6/6 (783w)... → 782w, retention=99%
+    Merged: 7,513w, retention=92%
+  [5/21] Chapter 1: The Historical Perspective (7,611 words)
+    Splitting into 6 chunks...
+    Chunk 1/6 (1775w)... → 1773w, retention=99%
+    Chunk 2/6 (1980w)...       Low retention 62% (1980→1087w), attempt 1/3
+      Low retention 62% (1980→1086w), attempt 2/3
+      Low retention 62% (1980→1085w), attempt 3/3
+      WARNING: Best retention only 62%
+→ 1087w, retention=62%
+    Chunk 3/6 (1642w)... → 1646w, retention=99%
+    Chunk 4/6 (1642w)...       Low retention 71% (1642→1116w), attempt 1/3
+      Low retention 9% (1642→184w), attempt 2/3
+      Retention OK on attempt 3: 99% (1644w)
+→ 1644w, retention=99%
+    Chunk 5/6 (1976w)...       Low retention 59% (1976→1076w), attempt 1/3
+      Low retention 60% (1976→1079w), attempt 2/3
+      Retention OK on attempt 3: 100% (1983w)
+→ 1983w, retention=100%
+    Chunk 6/6 (570w)... → 579w, retention=100%
+    Merged: 8,712w, retention=95%
+  [6/21] Chapter 2: The Origin and Development of the Process of Life (4,836 words)
+    Splitting into 3 chunks...
+    Chunk 1/3 (1592w)...       Low retention 67% (1592→1006w), attempt 1/3
+      Retention OK on attempt 2: 99% (1583w)
+→ 1583w, retention=99%
+    Chunk 2/3 (1972w)...       Low retention 53% (1972→935w), attempt 1/3
+      Low retention 53% (1972→936w), attempt 2/3
+      Low retention 53% (1972→936w), attempt 3/3
+      WARNING: Best retention only 53%
+→ 935w, retention=53%
+    Chunk 3/3 (1559w)... → 1807w, retention=93%
+    Merged: 4,325w, retention=84%
+  [7/21] Chapter 3: The Geo-Political Moulding of Our Homeland (7,264 words)
+    Splitting into 5 chunks...
+    Chunk 1/5 (1962w)... → 1945w, retention=98%
+    Chunk 2/5 (1987w)...       Low retention 57% (1987→964w), attempt 1/3
+      Low retention 8% (1987→598w), attempt 2/3
+      Low retention 57% (1987→968w), attempt 3/3
+      WARNING: Best retention only 57%
+→ 968w, retention=57%
+    Chunk 3/5 (1670w)...       Low retention 64% (1670→970w), attempt 1/3
+      Low retention 63% (1670→965w), attempt 2/3
+      Low retention 63% (1670→965w), attempt 3/3
+      WARNING: Best retention only 64%
+→ 970w, retention=64%
+    Chunk 4/5 (1948w)...       Low retention 46% (1948→890w), attempt 1/3
+      Low retention 46% (1948→890w), attempt 2/3
+      Retention OK on attempt 3: 99% (2287w)
+→ 2287w, retention=99%
+    Chunk 5/5 (288w)... → 288w, retention=87%
+    Merged: 6,458w, retention=83%
+  [8/21] Chapter 4: The Different Stages of the Development of Indian Society (2,624 words)
+    Splitting into 2 chunks...
+    Chunk 1/2 (1892w)...       Low retention 67% (1892→1071w), attempt 1/3
+      Low retention 68% (1892→1072w), attempt 2/3
+      Low retention 68% (1892→1072w), attempt 3/3
+      WARNING: Best retention only 68%
+→ 1072w, retention=68%
+    Chunk 2/2 (1106w)... → 1106w, retention=99%
+    Merged: 2,178w, retention=86%
+  [9/21] Chapter 5: The Primitive Communist Society in India: 400000 to 3000 B.C. (11,538 words)
+    Splitting into 8 chunks...
+    Chunk 1/8 (1873w)... → 1862w, retention=99%
+    Chunk 2/8 (1641w)...       Low retention 65% (1641→1027w), attempt 1/3
+      Low retention 65% (1641→1028w), attempt 2/3
+      Low retention 65% (1641→1027w), attempt 3/3
+      WARNING: Best retention only 65%
+→ 1027w, retention=65%
+    Chunk 3/8 (1687w)... → 1696w, retention=99%
+    Chunk 4/8 (1630w)... → 1699w, retention=99%
+    Chunk 5/8 (1976w)...       Low retention 49% (1976→876w), attempt 1/3
+      Retention OK on attempt 2: 95% (2007w)
+→ 2007w, retention=95%
+    Chunk 6/8 (1900w)...       Low retention 62% (1900→1006w), attempt 1/3
+      Low retention 61% (1900→1002w), attempt 2/3
+      Retention OK on attempt 3: 99% (1904w)
+→ 1904w, retention=99%
+    Chunk 7/8 (1671w)... → 1668w, retention=99%
+    Chunk 8/8 (1986w)... → 1999w, retention=99%
+    Merged: 13,862w, retention=98%
+  [10/21] Chapter 6: The Slave-owning Society in India: 3000 to 542 B.C. (16,089 words)
+    Splitting into 12 chunks...
+    Chunk 1/12 (1732w)...       Low retention 60% (1732→1001w), attempt 1/3
+      Low retention 60% (1732→1001w), attempt 2/3
+      Retention OK on attempt 3: 99% (1722w)
+→ 1722w, retention=99%
+    Chunk 2/12 (1881w)... → 1897w, retention=99%
+    Chunk 3/12 (1849w)...       Low retention 62% (1849→1065w), attempt 1/3
+      Low retention 62% (1849→1066w), attempt 2/3
+      Low retention 62% (1849→1064w), attempt 3/3
+      WARNING: Best retention only 62%
+→ 1065w, retention=62%
+    Chunk 4/12 (1931w)...       Low retention 49% (1931→835w), attempt 1/3
+      Low retention 50% (1931→846w), attempt 2/3
+      Low retention 50% (1931→845w), attempt 3/3
+      WARNING: Best retention only 50%
+→ 846w, retention=50%
+    Chunk 5/12 (1996w)... → 2005w, retention=99%
+    Chunk 6/12 (1574w)...       Low retention 59% (1574→824w), attempt 1/3
+      Low retention 60% (1574→837w), attempt 2/3
+      Low retention 60% (1574→837w), attempt 3/3
+      WARNING: Best retention only 60%
+→ 837w, retention=60%
+    Chunk 7/12 (1752w)...       Low retention 59% (1752→923w), attempt 1/3
+      Low retention 58% (1752→922w), attempt 2/3
+      Low retention 59% (1752→923w), attempt 3/3
+      WARNING: Best retention only 59%
+→ 923w, retention=59%
+    Chunk 8/12 (1713w)...       Low retention 61% (1713→945w), attempt 1/3
+      Low retention 62% (1713→955w), attempt 2/3
+      Low retention 62% (1713→954w), attempt 3/3
+      WARNING: Best retention only 62%
+→ 955w, retention=62%
+    Chunk 9/12 (1653w)...       Low retention 62% (1653→919w), attempt 1/3
+      Low retention 63% (1653→924w), attempt 2/3
+      Low retention 63% (1653→924w), attempt 3/3
+      WARNING: Best retention only 63%
+→ 924w, retention=63%
+    Chunk 10/12 (1712w)...       Low retention 55% (1712→900w), attempt 1/3
+      Low retention 56% (1712→914w), attempt 2/3
+      Low retention 55% (1712→913w), attempt 3/3
+      WARNING: Best retention only 56%
+→ 914w, retention=56%
+    Chunk 11/12 (1920w)...       Low retention 2% (1920→603w), attempt 1/3
+      Low retention 60% (1920→946w), attempt 2/3
+      Low retention 60% (1920→948w), attempt 3/3
+      WARNING: Best retention only 60%
+→ 948w, retention=60%
+    Chunk 12/12 (787w)... → 792w, retention=98%
+    Merged: 13,828w, retention=83%
+  [11/21] Chapter 7: The Feudal Society in India: 542 B.C. to 1757 A.D. (24,038 words)
+    Splitting into 18 chunks...
+    Chunk 1/18 (1800w)...       Low retention 58% (1800→976w), attempt 1/3
+      Low retention 58% (1800→979w), attempt 2/3
+      Low retention 59% (1800→978w), attempt 3/3
+      WARNING: Best retention only 59%
+→ 978w, retention=59%
+    Chunk 2/18 (1893w)... → 1896w, retention=100%
+    Chunk 3/18 (1832w)...       Low retention 57% (1832→989w), attempt 1/3
+      Low retention 58% (1832→1003w), attempt 2/3
+      Low retention 59% (1832→1003w), attempt 3/3
+      WARNING: Best retention only 59%
+→ 1003w, retention=59%
+    Chunk 4/18 (1653w)...       Low retention 62% (1653→960w), attempt 1/3
+      Low retention 63% (1653→973w), attempt 2/3
+      Low retention 63% (1653→973w), attempt 3/3
+      WARNING: Best retention only 63%
+→ 973w, retention=63%
+    Chunk 5/18 (1651w)...       Low retention 61% (1651→952w), attempt 1/3
+      Low retention 61% (1651→958w), attempt 2/3
+      Low retention 62% (1651→959w), attempt 3/3
+      WARNING: Best retention only 62%
+→ 959w, retention=62%
+    Chunk 6/18 (1953w)...       Low retention 54% (1953→977w), attempt 1/3
+      Low retention 54% (1953→976w), attempt 2/3
+      Low retention 54% (1953→977w), attempt 3/3
+      WARNING: Best retention only 54%
+→ 977w, retention=54%
+    Chunk 7/18 (1621w)... → 1622w, retention=99%
+    Chunk 8/18 (1698w)...       Low retention 57% (1698→896w), attempt 1/3
+      Low retention 58% (1698→904w), attempt 2/3
+      Low retention 59% (1698→905w), attempt 3/3
+      WARNING: Best retention only 59%
+→ 905w, retention=59%
+    Chunk 9/18 (1607w)...       Low retention 70% (1607→980w), attempt 1/3
+      Low retention 71% (1607→996w), attempt 2/3
+      Low retention 71% (1607→995w), attempt 3/3
+      WARNING: Best retention only 71%
+→ 996w, retention=71%
+    Chunk 10/18 (1716w)...       Low retention 62% (1716→947w), attempt 1/3
+      Low retention 63% (1716→958w), attempt 2/3
+      Retention OK on attempt 3: 98% (1715w)
+→ 1715w, retention=98%
+    Chunk 11/18 (1789w)...       Low retention 57% (1789→898w), attempt 1/3
+      Low retention 57% (1789→909w), attempt 2/3
+      Low retention 57% (1789→910w), attempt 3/3
+      WARNING: Best retention only 57%
+→ 909w, retention=57%
+    Chunk 12/18 (1709w)...       Low retention 60% (1709→880w), attempt 1/3
+      Low retention 62% (1709→888w), attempt 2/3
+      Low retention 62% (1709→889w), attempt 3/3
+      WARNING: Best retention only 62%
+→ 888w, retention=62%
+    Chunk 13/18 (1689w)...       Low retention 48% (1689→833w), attempt 1/3
+      Low retention 49% (1689→835w), attempt 2/3
+      Retention OK on attempt 3: 100% (1687w)
+→ 1687w, retention=100%
+    Chunk 14/18 (1978w)...       Low retention 42% (1978→709w), attempt 1/3
+      Retention OK on attempt 2: 99% (1974w)
+→ 1974w, retention=99%
+    Chunk 15/18 (1605w)...       Low retention 56% (1605→765w), attempt 1/3
+      Retention OK on attempt 2: 100% (1606w)
+→ 1606w, retention=100%
+    Chunk 16/18 (1945w)...       Low retention 49% (1945→966w), attempt 1/3
+      Low retention 49% (1945→963w), attempt 2/3
+      Retention OK on attempt 3: 99% (1945w)
+→ 1945w, retention=99%
+    Chunk 17/18 (1977w)...       Low retention 53% (1977→915w), attempt 1/3
+      Low retention 53% (1977→916w), attempt 2/3
+      Low retention 53% (1977→913w), attempt 3/3
+      WARNING: Best retention only 53%
+→ 915w, retention=53%
+    Chunk 18/18 (790w)... → 789w, retention=99%
+    Merged: 22,737w, retention=87%
+  [12/21] Chapter 8: The Colonial and Semifeudal Society in India: 1757 to 1947 (41,344 words)
+    Splitting into 28 chunks...
+    Chunk 1/28 (1950w)...       Low retention 55% (1950→1004w), attempt 1/3
+      Low retention 55% (1950→1005w), attempt 2/3
+      Retention OK on attempt 3: 99% (1935w)
+→ 1935w, retention=99%
+    Chunk 2/28 (1612w)... → 1607w, retention=99%
+    Chunk 3/28 (1810w)...       Low retention 50% (1810→834w), attempt 1/3
+      Retention OK on attempt 2: 99% (1805w)
+→ 1805w, retention=99%
+    Chunk 4/28 (1831w)... → 1850w, retention=98%
+    Chunk 5/28 (1990w)... → 2005w, retention=99%
+    Chunk 6/28 (1596w)...       Low retention 72% (1596→1035w), attempt 1/3
+      Retention OK on attempt 2: 100% (1597w)
+→ 1597w, retention=100%
+    Chunk 7/28 (1977w)...       Low retention 54% (1977→983w), attempt 1/3
+      Low retention 53% (1977→980w), attempt 2/3
+      Low retention 53% (1977→980w), attempt 3/3
+      WARNING: Best retention only 54%
+→ 983w, retention=54%
+    Chunk 8/28 (1898w)...       Low retention 60% (1898→1028w), attempt 1/3
+      Retention OK on attempt 2: 98% (1964w)
+→ 1964w, retention=98%
+    Chunk 9/28 (1556w)...       Low retention 55% (1556→882w), attempt 1/3
+      Retention OK on attempt 2: 98% (1624w)
+→ 1624w, retention=98%
+    Chunk 10/28 (1948w)...       Low retention 54% (1948→959w), attempt 1/3
+      Retention OK on attempt 2: 99% (1947w)
+→ 1947w, retention=99%
+    Chunk 11/28 (1901w)...       Low retention 56% (1901→970w), attempt 1/3
+      Low retention 56% (1901→967w), attempt 2/3
+      Low retention 56% (1901→967w), attempt 3/3
+      WARNING: Best retention only 56%
+→ 970w, retention=56%
+    Chunk 12/28 (1979w)...       Low retention 59% (1979→1027w), attempt 1/3
+      Retention OK on attempt 2: 99% (1980w)
+→ 1980w, retention=99%
+    Chunk 13/28 (1905w)...       Low retention 39% (1905→692w), attempt 1/3
+      Retention OK on attempt 2: 97% (1900w)
+→ 1900w, retention=97%
+    Chunk 14/28 (1908w)... → 1908w, retention=98%
+    Chunk 15/28 (1845w)... → 1850w, retention=98%
+    Chunk 16/28 (1676w)...       Low retention 63% (1676→974w), attempt 1/3
+      Low retention 64% (1676→979w), attempt 2/3
+      Low retention 64% (1676→979w), attempt 3/3
+      WARNING: Best retention only 64%
+→ 979w, retention=64%
+    Chunk 17/28 (1682w)... → 1685w, retention=99%
+    Chunk 18/28 (1857w)...       Low retention 60% (1857→950w), attempt 1/3
+      Low retention 60% (1857→956w), attempt 2/3
+      Retention OK on attempt 3: 99% (1852w)
+→ 1852w, retention=99%
+    Chunk 19/28 (1746w)...       Low retention 53% (1746→873w), attempt 1/3
+      Low retention 53% (1746→873w), attempt 2/3
+      Low retention 53% (1746→874w), attempt 3/3
+      WARNING: Best retention only 53%
+→ 873w, retention=53%
+    Chunk 20/28 (1942w)... → 1945w, retention=100%
+    Chunk 21/28 (1699w)...       Low retention 63% (1699→968w), attempt 1/3
+      Low retention 63% (1699→973w), attempt 2/3
+      Low retention 63% (1699→974w), attempt 3/3
+      WARNING: Best retention only 63%
+→ 973w, retention=63%
+    Chunk 22/28 (1671w)...       Low retention 62% (1671→965w), attempt 1/3
+      Low retention 62% (1671→972w), attempt 2/3
+      Low retention 63% (1671→972w), attempt 3/3
+      WARNING: Best retention only 63%
+→ 972w, retention=63%
+    Chunk 23/28 (1937w)...       Low retention 56% (1937→950w), attempt 1/3
+      Retention OK on attempt 2: 99% (1944w)
+→ 1944w, retention=99%
+    Chunk 24/28 (1942w)...       Low retention 55% (1942→962w), attempt 1/3
+      Low retention 56% (1942→969w), attempt 2/3
+      Low retention 56% (1942→967w), attempt 3/3
+      WARNING: Best retention only 56%
+→ 969w, retention=56%
+    Chunk 25/28 (1624w)...       Low retention 59% (1624→879w), attempt 1/3
+      Low retention 59% (1624→878w), attempt 2/3
+      Low retention 59% (1624→876w), attempt 3/3
+      WARNING: Best retention only 59%
+→ 878w, retention=59%
+    Chunk 26/28 (1987w)...       Low retention 56% (1987→1026w), attempt 1/3
+      Low retention 56% (1987→1025w), attempt 2/3
+      Low retention 56% (1987→1027w), attempt 3/3
+      WARNING: Best retention only 56%
+→ 1025w, retention=56%
+    Chunk 27/28 (1663w)...       Low retention 61% (1663→916w), attempt 1/3
+      Low retention 62% (1663→930w), attempt 2/3
+      Retention OK on attempt 3: 99% (1663w)
+→ 1663w, retention=99%
+    Chunk 28/28 (1969w)...       Low retention 55% (1969→996w), attempt 1/3
+      Low retention 56% (1969→1004w), attempt 2/3
+      Low retention 56% (1969→1006w), attempt 3/3
+      WARNING: Best retention only 56%
+→ 1004w, retention=56%
+    Merged: 41,431w, retention=90%
+  [13/21] Chapter 9: The History of Indian Polity (the Statecraft) (9,709 words)
+    Splitting into 7 chunks...
+    Chunk 1/7 (1916w)...       Low retention 59% (1916→986w), attempt 1/3
+      Retention OK on attempt 2: 99% (1905w)
+→ 1905w, retention=99%
+    Chunk 2/7 (1618w)... → 1630w, retention=99%
+    Chunk 3/7 (1936w)...       Low retention 53% (1936→1005w), attempt 1/3
+      Low retention 53% (1936→1006w), attempt 2/3
+      Low retention 53% (1936→1004w), attempt 3/3
+      WARNING: Best retention only 53%
+→ 1005w, retention=53%
+    Chunk 4/7 (1626w)...       Low retention 65% (1626→936w), attempt 1/3
+      Low retention 66% (1626→935w), attempt 2/3
+      Retention OK on attempt 3: 99% (1624w)
+→ 1624w, retention=99%
+    Chunk 5/7 (1698w)...       Low retention 65% (1698→967w), attempt 1/3
+      Low retention 65% (1698→968w), attempt 2/3
+      Low retention 65% (1698→970w), attempt 3/3
+      WARNING: Best retention only 65%
+→ 967w, retention=65%
+    Chunk 6/7 (1684w)... → 1681w, retention=99%
+    Chunk 7/7 (1729w)...       Low retention 60% (1729→947w), attempt 1/3
+      Low retention 61% (1729→948w), attempt 2/3

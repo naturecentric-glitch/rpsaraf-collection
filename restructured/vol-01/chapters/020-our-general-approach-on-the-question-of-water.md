@@ -1,0 +1,44 @@
+## Our General Approach On The Question Of Water
+### The Most Essential Thing, Next To Air, For Human And Other Bio-Life On This Earth
+
+The question of water in general has been a human issue throughout the history of mankind. This general human character of water has become more pronounced in the present days when the issue has become the number one problem of the human community.
+
+The reason why water has assumed such a serious position in the world lies in peoples common perception that the availability of water is declining all over our planet. This peoples perception has been confirmed by the whole scientific community and the various experts on water. Many of the scientific experts have even predicted that the water may become extinct by 2050, i.e., in the next coming 46 years. There is also unanimity between peoples and the scientists’ opinion that this change in the position of water has chiefly occurred due to human activity and not by any inter-play of natural forces.
+
+In our view, the worsening state of water is not an isolated phenomenon, but a part of the existing general crisis of the process of environment (comprising the components of air, water, land, forests, biodiversity, etc.) which (i.e., environment) is a precondition for the existence of all bio-life, including human, on our earth. The worsening state of water is only the first symptom of our environmental crisis.
+
+In fact, the ongoing environmental crisis did start some 200 years ago when the existing rule of capital-owners emerged in the world and geared all human and natural resources to multiply the wealth of its owners. It is this 200 year old system of capital that has, by adopting anti-environmental techniques and inhuman practices, done the highest damage to the environmental factors, on the one hand, and harmed the human resources, on the other, thus undermining the human and environmental cause. The serious problem of water (in its various dimensions) is also a part of the general environmental-cum-human crisis.
+
+Specifically, the water in each country today is treated as a national resource and controlled and managed by corporate capital-led governments which, with their latest techniques, are still damaging environmental resources, particularly the water. The Indian capital-led state has also played havoc in the environmental domain, including water.
+
+Today, when the water problem has assumed a menacing global posture, the various corporate nation-states are, in case of inter-state water disputes, accusing each other for their respective water crisis. In case of intra-nation water disputes, the various political groups are charging each other for causing their respective water crises. In this manner, they are orienting the people to treat the water problem as a confrontationist issue and thus trying to extricate themselves from the responsibility for worsening the water problem through their respective harmful agendas and practices.
+
+The Kheti Bari and Kisan Vikas Front, Punjab holds that the people should not get into the “people vs people” trap as laid down by the corporate capital-led rulers and politicians. They should take a just stand in resolving all issues concerning water on a humanitarian and environmental perspective which stands for resolving all issues in the present world by peaceful means and directing the focus of their protest against the ruling corporate-capitalist order and its principal operators who are the actual generators of the entire dangerous problems in our era.
+
+The foregoing facts enable us to study the Punjab water problem in its realistic perspective.
+
+---
+
+## Punjab Water Problem
+### A Creation Of Tricky Politicians
+
+The Punjab water problem is, in general, also a part of the emerging global water crisis. In particular, however, it has its own history.
+
+Without going into its distant past, we look at the Punjab water problem in the post-Indus Water Treaty between India and Pakistan (1960)—a treaty signed through the medium of World Bank, entrusting the full control of three western rivers (i.e., Sindh, Jhelum and Chenab flowing through western Punjab) to Pakistan and the three eastern rivers (i.e., Ravi, Beas and Sutlej passing through Eastern Punjab) to India, with full authority to each country to utilise the available water according to its own priorities. The Indus Water Treaty represented a compromise on a disputed issue of water-sharing between the two sovereign states. The Treaty totally ignored the riparian principles in this compromise.
+
+The complaint made by a number of Punjab leaders (belonging to a variety of political parties and kisan organisations) that justice has not been done to Punjab in the distribution of three river waters (i.e., Sutlej, Beas & Ravi) between Punjab, Haryana and Rajasthan (as contained in the 1976 and 1981 treaties between the center and these three states and also the 1985 Rajiv-Longowal accord) may be holding some ground, but, instead of highlighting the appropriateness of their grievance, many of these leaders, particularly those belonging to big parties (like the Congress & the Akali Dal) have always tried to use the issue for their opportunistic ends.
+
+One Congress Chief Minister, Darbara Singh, signed an agreement on December 31, 1981, to share water with Haryana and Rajasthan, yet another Congress Chief Minister, Amarinder Singh, on July 12, 2004, got enacted the Punjab Termination of Agreements Act, 2004. Next, the Akali Chief Minister, Prakash Singh Badal, during his 1977 tenure, challenged the validity of Sections 78-80 of the Punjab Reorganisation Act, 1966 (concerning the sharing of water between Punjab and Haryana), in the Supreme Court, yet the same Badal, again occupying the Chief Minister’s chair in 2002, as a close ally of the BJP, had no time to challenge the Punjab and Haryana High Court order of January 15, 2002, for the completion of Sutlej-Yamuna Link canal within a year and today he boasts that if the Congress Chief Minister backs out of his stand on river waters, he and his Akali Dal would lead the struggle for achieving Punjab’s due share of water to its logical end.
+
+The ruling Congress and Akali leaders of Punjab have since long been fully aware that the two crop (i .e., rice and wheat) pattern of Punjab agriculture was highly detrimental to Punjab’s water resources and its soil fertility, but they did not undertake any campaign to inform the farmers about the harmful effects of the prevalent two crop pattern. The result is that nearly 50 percent of the underground water resources of Punjab have already been exhausted and the rest are on the way to further exhaustion. Instead of asking New Delhi not to further encourage the two crop pattern in Punjab through its support price policy and instead to help farmers to take the path of diversification of crops, they preferred to remain silent on the prevalent harmful pattern.
+
+It can hardly be denied that the old realities on whose basis the share of water for each of the three states (i.e., Punjab, Haryana & Rajasthan) was apportioned in the 1976 and 1981 agreements had undergone a drastic change, particularly in the case of Punjab. In such a situation, it is fully justified to take a fresh look at the newly emerged facts and, on their basis, make a new apportionment of water to each of the three states.
+
+After the adoption of the Punjab termination of the agreements bill, 2004, in the Punjab Vidhan Sabha on 12th July, 2004, some newly-emerged chauvinists have demanded the realisation of royalty on the waters provided to Haryana and Rajasthan under the previous agreements. They ignore the fact that the Indian Constitution (Schedule 7th, list 1st, Union List, Entry 56), vests the “regulation and development of inter-state rivers and river valleys to the extent to which such regulations and development under the control of the union is declared by parliament by law to be expedient in the public interest.”
+
+Under the Schedule 7th, List 2nd, State List, Entry 17th, the state only manages “water, that is to say, water supplies, irrigation and canals, drainage and embankments, water storage and water power subject to the provisions of Entry 56 of the Union List.”
+
+Given the above facts, it is necessary that the Central governmen. appoints a Water Experts Commission to find out the exact quantity of the availability of water from the concerned 3 rivers on the basis of newly-emerged realities and the precise need of water of the Punjab state at the present moment and, on its basis, make a new recommendation of water-sharing between the three involved states, i.e., Punjab, Haryana and Rajasthan.
+
+21-08-2004
+Maghar Singh Kulerian

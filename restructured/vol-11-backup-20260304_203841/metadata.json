@@ -1,0 +1,466 @@
+{
+  "volume_number": 11,
+  "total_pages": 440,
+  "total_words": 177113,
+  "total_articles": 76,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Untitled Section",
+      "filename": "001-untitled-section.md",
+      "word_count": 46
+    },
+    {
+      "chapter_number": 2,
+      "title": "FOREWORD",
+      "filename": "002-foreword.md",
+      "word_count": 1334
+    },
+    {
+      "chapter_number": 3,
+      "title": "CONTENTS",
+      "filename": "003-contents.md",
+      "word_count": 852
+    },
+    {
+      "chapter_number": 4,
+      "title": "Why A Revolutionary Viewpoint?",
+      "filename": "004-why-a-revolutionary-viewpoint.md",
+      "word_count": 9616
+    },
+    {
+      "chapter_number": 5,
+      "title": "The Present Situation and Our Tasks",
+      "filename": "005-the-present-situation-and-our-tasks.md",
+      "word_count": 12344
+    },
+    {
+      "chapter_number": 6,
+      "title": "The General Line of the Indian Revolution (Draft)",
+      "filename": "006-the-general-line-of-the-indian-revolution-draft.md",
+      "word_count": 1176
+    },
+    {
+      "chapter_number": 7,
+      "title": "The General Programme of the Indian Revolution (Draft)",
+      "filename": "007-the-general-programme-of-the-indian-revolution-draft.md",
+      "word_count": 243
+    },
+    {
+      "chapter_number": 8,
+      "title": "The General Programme of the Indian Revolution (Draft)",
+      "filename": "008-the-general-programme-of-the-indian-revolution-draft.md",
+      "word_count": 835
+    },
+    {
+      "chapter_number": 9,
+      "title": "Why is it that, despite a Favourable Historical Process, the Communist Movement in India Continues to be Split and Divided?",
+      "filename": "009-why-is-it-that-despite-a-favourable-historical-process-the-communist-movement-in.md",
+      "word_count": 15784
+    },
+    {
+      "chapter_number": 10,
+      "title": "One Year of Janata Party Rule: Feudal, Imperialist, Bureaucrat Capitalist Oppression Intensifies",
+      "filename": "010-one-year-of-janata-party-rule-feudal-imperialist-bureaucrat-capitalist-oppressio.md",
+      "word_count": 6653
+    },
+    {
+      "chapter_number": 11,
+      "title": "Party Constitution (Draft)",
+      "filename": "011-party-constitution-draft.md",
+      "word_count": 2128
+    },
+    {
+      "chapter_number": 12,
+      "title": "Chapter Three: Basic Organisational Principle",
+      "filename": "012-chapter-three-basic-organisational-principle.md",
+      "word_count": 409
+    },
+    {
+      "chapter_number": 13,
+      "title": "Chapter Four: Party Structure",
+      "filename": "013-chapter-four-party-structure.md",
+      "word_count": 594
+    },
+    {
+      "chapter_number": 14,
+      "title": "Chapter Five: Concerning the Implementation of Party Norms",
+      "filename": "014-chapter-five-concerning-the-implementation-of-party-norms.md",
+      "word_count": 1160
+    },
+    {
+      "chapter_number": 15,
+      "title": "It is High-time to Challenge the Tide and Face the Storm",
+      "filename": "015-it-is-high-time-to-challenge-the-tide-and-face-the-storm.md",
+      "word_count": 17069
+    },
+    {
+      "chapter_number": 16,
+      "title": "CURRENT DEVIATIONS WITHIN THE INDIAN COMMUNIST MOVEMENT",
+      "filename": "016-current-deviations-within-the-indian-communist-movement.md",
+      "word_count": 6072
+    },
+    {
+      "chapter_number": 17,
+      "title": "Defence of Marxism-Leninism, Mao Tse-tung Thought—a Precondition for the Victory of Revolution",
+      "filename": "017-defence-of-marxism-leninism-mao-tse-tung-thoughta-precondition-for-the-victory-o.md",
+      "word_count": 2628
+    },
+    {
+      "chapter_number": 18,
+      "title": "The Question of Proletarian Hegemony—the Most Fundamental Question in Every Revolution",
+      "filename": "018-the-question-of-proletarian-hegemonythe-most-fundamental-question-in-every-revol.md",
+      "word_count": 1593
+    },
+    {
+      "chapter_number": 19,
+      "title": "Oppose Imperialist War Preparation, Prepare for Revolution",
+      "filename": "019-oppose-imperialist-war-preparation-prepare-for-revolution.md",
+      "word_count": 2468
+    },
+    {
+      "chapter_number": 20,
+      "title": "Proletariat on the Barricades of Class Struggle",
+      "filename": "020-proletariat-on-the-barricades-of-class-struggle.md",
+      "word_count": 471
+    },
+    {
+      "chapter_number": 21,
+      "title": "Mounting Resistance Struggles of the Indian Working Class",
+      "filename": "021-mounting-resistance-struggles-of-the-indian-working-class.md",
+      "word_count": 549
+    },
+    {
+      "chapter_number": 22,
+      "title": "Chinese Revisionism on the Treacherous Course",
+      "filename": "022-chinese-revisionism-on-the-treacherous-course.md",
+      "word_count": 378
+    },
+    {
+      "chapter_number": 23,
+      "title": "Our Views on the Two Worlds Theory",
+      "filename": "023-our-views-on-the-two-worlds-theory.md",
+      "word_count": 585
+    },
+    {
+      "chapter_number": 24,
+      "title": "Reference Material for Study",
+      "filename": "024-reference-material-for-study.md",
+      "word_count": 334
+    },
+    {
+      "chapter_number": 25,
+      "title": "Our Comments on SN Clique’s Line",
+      "filename": "025-our-comments-on-sn-cliques-line.md",
+      "word_count": 1383
+    },
+    {
+      "chapter_number": 26,
+      "title": "Our Comments on UCCRI Line",
+      "filename": "026-our-comments-on-uccri-line.md",
+      "word_count": 1286
+    },
+    {
+      "chapter_number": 27,
+      "title": "India in the Valley of Turmoil",
+      "filename": "027-india-in-the-valley-of-turmoil.md",
+      "word_count": 3753
+    },
+    {
+      "chapter_number": 28,
+      "title": "Imperialism Runs Rampant by Squeezing Our People’s Blood",
+      "filename": "028-imperialism-runs-rampant-by-squeezing-our-peoples-blood.md",
+      "word_count": 939
+    },
+    {
+      "chapter_number": 29,
+      "title": "Compradorism Gets Richer by Extracting Our People’s Blood",
+      "filename": "029-compradorism-gets-richer-by-extracting-our-peoples-blood.md",
+      "word_count": 776
+    },
+    {
+      "chapter_number": 30,
+      "title": "Feudalism Fattens by Drinking Our People’s Blood",
+      "filename": "030-feudalism-fattens-by-drinking-our-peoples-blood.md",
+      "word_count": 1860
+    },
+    {
+      "chapter_number": 31,
+      "title": "Down with State-organised Barbarous Attacks on Harijans",
+      "filename": "031-down-with-state-organised-barbarous-attacks-on-harijans.md",
+      "word_count": 1499
+    },
+    {
+      "chapter_number": 32,
+      "title": "All-round Degeneration and Corruption",
+      "filename": "032-all-round-degeneration-and-corruption.md",
+      "word_count": 579
+    },
+    {
+      "chapter_number": 33,
+      "title": "When the Thieves Fall Out",
+      "filename": "033-when-the-thieves-fall-out.md",
+      "word_count": 229
+    },
+    {
+      "chapter_number": 34,
+      "title": "Reform or Revolution",
+      "filename": "034-reform-or-revolution.md",
+      "word_count": 985
+    },
+    {
+      "chapter_number": 35,
+      "title": "CPM’s “Progressive\" Rule",
+      "filename": "035-cpms-progressive-rule.md",
+      "word_count": 315
+    },
+    {
+      "chapter_number": 36,
+      "title": "CPM’s “Progressive\" Rule",
+      "filename": "036-cpms-progressive-rule.md",
+      "word_count": 1092
+    },
+    {
+      "chapter_number": 37,
+      "title": "“Left and Democratic Front” of the CPI and CPM",
+      "filename": "037-left-and-democratic-front-of-the-cpi-and-cpm.md",
+      "word_count": 867
+    },
+    {
+      "chapter_number": 38,
+      "title": "The CPI and CPM’s 11th and 10th Congresses Respectively",
+      "filename": "038-the-cpi-and-cpms-11th-and-10th-congresses-respectively.md",
+      "word_count": 765
+    },
+    {
+      "chapter_number": 39,
+      "title": "Some Features of the Worsening World Capitalist Crisis",
+      "filename": "039-some-features-of-the-worsening-world-capitalist-crisis.md",
+      "word_count": 2372
+    },
+    {
+      "chapter_number": 40,
+      "title": "Cambodia-Vietnam Border Clashes and Sino-Vietnamese Conflict",
+      "filename": "040-cambodia-vietnam-border-clashes-and-sino-vietnamese-conflict.md",
+      "word_count": 486
+    },
+    {
+      "chapter_number": 41,
+      "title": "The Fraud of “Non”-Alignment",
+      "filename": "041-the-fraud-of-non-alignment.md",
+      "word_count": 472
+    },
+    {
+      "chapter_number": 42,
+      "title": "Fall of the World Capitalist System is Inevitable",
+      "filename": "042-fall-of-the-world-capitalist-system-is-inevitable.md",
+      "word_count": 1112
+    },
+    {
+      "chapter_number": 43,
+      "title": "Some Salient Features of Russian Social Imperialism",
+      "filename": "043-some-salient-features-of-russian-social-imperialism.md",
+      "word_count": 650
+    },
+    {
+      "chapter_number": 44,
+      "title": "THE FIRST MANIFESTATION OF THE TRANSFORMATION OF THE SOCIALIST SOCIETY INTO A CAPITALIST ONE IN RUSSIA",
+      "filename": "044-the-first-manifestation-of-the-transformation-of-the-socialist-society-into-a-ca.md",
+      "word_count": 681
+    },
+    {
+      "chapter_number": 45,
+      "title": "THE SECOND MANIFESTATION OF THE TRANSFORMATION OF THE SOCIALIST SOCIETY INTO A CAPITALIST ONE IN RUSSIA",
+      "filename": "045-the-second-manifestation-of-the-transformation-of-the-socialist-society-into-a-c.md",
+      "word_count": 4370
+    },
+    {
+      "chapter_number": 46,
+      "title": "Concrete Investigation and Study— Our Only Starting-point in all Sorts of Work",
+      "filename": "046-concrete-investigation-and-study-our-only-starting-point-in-all-sorts-of-work.md",
+      "word_count": 541
+    },
+    {
+      "chapter_number": 47,
+      "title": "Chinese Revisionism on the Treacherous Course",
+      "filename": "047-chinese-revisionism-on-the-treacherous-course.md",
+      "word_count": 772
+    },
+    {
+      "chapter_number": 48,
+      "title": "Our Comments on the Three Worlds Theory",
+      "filename": "048-our-comments-on-the-three-worlds-theory.md",
+      "word_count": 2400
+    },
+    {
+      "chapter_number": 49,
+      "title": "Our Comments on CPC’s Message to Renegade Tito",
+      "filename": "049-our-comments-on-cpcs-message-to-renegade-tito.md",
+      "word_count": 39
+    },
+    {
+      "chapter_number": 50,
+      "title": "Albanian “Left” Deviationism on a Reckless Course",
+      "filename": "050-albanian-left-deviationism-on-a-reckless-course.md",
+      "word_count": 433
+    },
+    {
+      "chapter_number": 51,
+      "title": "Our Comments on “The Theory and Practice of Revolution”",
+      "filename": "051-our-comments-on-the-theory-and-practice-of-revolution.md",
+      "word_count": 920
+    },
+    {
+      "chapter_number": 52,
+      "title": "Our Comments on “The Revolution—a Question Taken up for Solution”",
+      "filename": "052-our-comments-on-the-revolutiona-question-taken-up-for-solution.md",
+      "word_count": 586
+    },
+    {
+      "chapter_number": 53,
+      "title": "Our Comments on “The Broadening and Deepening of the Struggle against all the Currents of Modern Revisionism...”",
+      "filename": "053-our-comments-on-the-broadening-and-deepening-of-the-struggle-against-all-the-cur.md",
+      "word_count": 39
+    },
+    {
+      "chapter_number": 54,
+      "title": "Our Comments on “ALP’s Letter to the CPC”",
+      "filename": "054-our-comments-on-alps-letter-to-the-cpc.md",
+      "word_count": 1068
+    },
+    {
+      "chapter_number": 55,
+      "title": "Our Comments on Enver Hoxha's Letter to Mao Tse-tung",
+      "filename": "055-our-comments-on-enver-hoxhas-letter-to-mao-tse-tung.md",
+      "word_count": 74
+    },
+    {
+      "chapter_number": 56,
+      "title": "Our Comments on the pro-CM Bhojpur Group’s Line",
+      "filename": "056-our-comments-on-the-pro-cm-bhojpur-groups-line.md",
+      "word_count": 596
+    },
+    {
+      "chapter_number": 57,
+      "title": "The Question of Life and Death Struggle",
+      "filename": "057-the-question-of-life-and-death-struggle.md",
+      "word_count": 2099
+    },
+    {
+      "chapter_number": 58,
+      "title": "The Question of the International Orientation",
+      "filename": "058-the-question-of-the-international-orientation.md",
+      "word_count": 1658
+    },
+    {
+      "chapter_number": 59,
+      "title": "The Question of India’s Principal Class Contradiction",
+      "filename": "059-the-question-of-indias-principal-class-contradiction.md",
+      "word_count": 5278
+    },
+    {
+      "chapter_number": 60,
+      "title": "The Question of Counter-Revolutionary Coup in China",
+      "filename": "060-the-question-of-counter-revolutionary-coup-in-china.md",
+      "word_count": 3472
+    },
+    {
+      "chapter_number": 61,
+      "title": "Annexures",
+      "filename": "061-annexures.md",
+      "word_count": 1561
+    },
+    {
+      "chapter_number": 62,
+      "title": "Volume III",
+      "filename": "062-volume-iii.md",
+      "word_count": 133
+    },
+    {
+      "chapter_number": 63,
+      "title": "Volume II",
+      "filename": "063-volume-ii.md",
+      "word_count": 263
+    },
+    {
+      "chapter_number": 64,
+      "title": "Volume I",
+      "filename": "064-volume-i.md",
+      "word_count": 629
+    },
+    {
+      "chapter_number": 65,
+      "title": "New Situation and Our Tasks",
+      "filename": "065-new-situation-and-our-tasks.md",
+      "word_count": 4909
+    },
+    {
+      "chapter_number": 66,
+      "title": "The Present Situation and Our Immediate Tasks",
+      "filename": "066-the-present-situation-and-our-immediate-tasks.md",
+      "word_count": 3582
+    },
+    {
+      "chapter_number": 67,
+      "title": "OUR IMMEDIATE TASKS",
+      "filename": "067-our-immediate-tasks.md",
+      "word_count": 1892
+    },
+    {
+      "chapter_number": 68,
+      "title": "Summary of the Three Worlds Theory",
+      "filename": "068-summary-of-the-three-worlds-theory.md",
+      "word_count": 2479
+    },
+    {
+      "chapter_number": 69,
+      "title": "Hua Kuo-feng’s Message to Josip Broz Tito",
+      "filename": "069-hua-kuo-fengs-message-to-josip-broz-tito.md",
+      "word_count": 316
+    },
+    {
+      "chapter_number": 70,
+      "title": "Hua Kuo-feng’s Message to Josip Broz Tito",
+      "filename": "070-hua-kuo-fengs-message-to-josip-broz-tito.md",
+      "word_count": 421
+    },
+    {
+      "chapter_number": 71,
+      "title": "The Theory and Practice of Revolution",
+      "filename": "071-the-theory-and-practice-of-revolution.md",
+      "word_count": 9222
+    },
+    {
+      "chapter_number": 72,
+      "title": "The Revolution, a Question Taken up for Solution",
+      "filename": "072-the-revolution-a-question-taken-up-for-solution.md",
+      "word_count": 10774
+    },
+    {
+      "chapter_number": 73,
+      "title": "Broadening and Deepening of the Struggle against all the Currents of Modern Revisionism is an Historical Necessity",
+      "filename": "073-broadening-and-deepening-of-the-struggle-against-all-the-currents-of-modern-revi.md",
+      "word_count": 419
+    },
+    {
+      "chapter_number": 74,
+      "title": "ALP’s Serious Allegations against the CPC",
+      "filename": "074-alps-serious-allegations-against-the-cpc.md",
+      "word_count": 6925
+    },
+    {
+      "chapter_number": 75,
+      "title": "Enver Hoxha’s Letter to Mao Tse-tung (December 1973)",
+      "filename": "075-enver-hoxhas-letter-to-mao-tse-tung-december-1973.md",
+      "word_count": 888
+    },
+    {
+      "chapter_number": 76,
+      "title": "Three Worlds Theory of Chairman Mao, a Correct Guide for Our Subjective Efforts",
+      "filename": "076-three-worlds-theory-of-chairman-mao-a-correct-guide-for-our-subjective-efforts.md",
+      "word_count": 933
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

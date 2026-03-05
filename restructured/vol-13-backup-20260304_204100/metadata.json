@@ -1,0 +1,406 @@
+{
+  "volume_number": 13,
+  "total_pages": 418,
+  "total_words": 165349,
+  "total_articles": 66,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Untitled Section",
+      "filename": "001-untitled-section.md",
+      "word_count": 110
+    },
+    {
+      "chapter_number": 2,
+      "title": "FOREWORD",
+      "filename": "002-foreword.md",
+      "word_count": 1425
+    },
+    {
+      "chapter_number": 3,
+      "title": "CONTENTS",
+      "filename": "003-contents.md",
+      "word_count": 407
+    },
+    {
+      "chapter_number": 4,
+      "title": "Scientific Dialectics",
+      "filename": "004-scientific-dialectics.md",
+      "word_count": 3110
+    },
+    {
+      "chapter_number": 5,
+      "title": "CHAPTER ONE: THE FIRST AND FOREMOST QUESTION OF MOTIVE FORCE",
+      "filename": "005-chapter-one-the-first-and-foremost-question-of-motive-force.md",
+      "word_count": 4751
+    },
+    {
+      "chapter_number": 6,
+      "title": "CHAPTER TWO: THE BASIC QUESTION OF HUMAN KNOWLEDGE",
+      "filename": "006-chapter-two-the-basic-question-of-human-knowledge.md",
+      "word_count": 3274
+    },
+    {
+      "chapter_number": 7,
+      "title": "CHAPTER THREE THE QUESTION OF PHILOSOPHY",
+      "filename": "007-chapter-three-the-question-of-philosophy.md",
+      "word_count": 2885
+    },
+    {
+      "chapter_number": 8,
+      "title": "CHAPTER FOUR METAPHYSICS AND DIALECTICS—THE TWO OPPOSING WORLD OUTLOOKS",
+      "filename": "008-chapter-four-metaphysics-and-dialecticsthe-two-opposing-world-outlooks.md",
+      "word_count": 1067
+    },
+    {
+      "chapter_number": 9,
+      "title": "CHAPTER FIVE CONTRADICTION: THE FUNDAMENTAL LAW OF THE UNIVERSE",
+      "filename": "009-chapter-five-contradiction-the-fundamental-law-of-the-universe.md",
+      "word_count": 5197
+    },
+    {
+      "chapter_number": 10,
+      "title": "CHAPTER SIX NATURE: A NEVER-ENDING PROCESS OF STRUGGLE OF THE NEW SUPERSEDING THE OLD",
+      "filename": "010-chapter-six-nature-a-never-ending-process-of-struggle-of-the-new-superseding-the.md",
+      "word_count": 254
+    },
+    {
+      "chapter_number": 11,
+      "title": "CHAPTER SIX: NATURE: A NEVER-ENDING PROCESS OF STRUGGLE OF THE NEW SUPERSEDING THE OLD",
+      "filename": "011-chapter-six-nature-a-never-ending-process-of-struggle-of-the-new-superseding-the.md",
+      "word_count": 4319
+    },
+    {
+      "chapter_number": 12,
+      "title": "CHAPTER SEVEN SOCIETY: A CONTINUOUS PROCESS OF CLASS STRUGGLE OF THE NEW CLASSES SUBSTITUTING THE OLD",
+      "filename": "012-chapter-seven-society-a-continuous-process-of-class-struggle-of-the-new-classes.md",
+      "word_count": 3460
+    },
+    {
+      "chapter_number": 13,
+      "title": "(6) The Social Revolution",
+      "filename": "013-6-the-social-revolution.md",
+      "word_count": 632
+    },
+    {
+      "chapter_number": 14,
+      "title": "(7) The Five Types of Societies in History",
+      "filename": "014-7-the-five-types-of-societies-in-history.md",
+      "word_count": 2794
+    },
+    {
+      "chapter_number": 15,
+      "title": "Imperialism",
+      "filename": "015-imperialism.md",
+      "word_count": 403
+    },
+    {
+      "chapter_number": 16,
+      "title": "(E) The Socialist Society",
+      "filename": "016-e-the-socialist-society.md",
+      "word_count": 630
+    },
+    {
+      "chapter_number": 17,
+      "title": "(F) Social Imperialism",
+      "filename": "017-f-social-imperialism.md",
+      "word_count": 410
+    },
+    {
+      "chapter_number": 18,
+      "title": "(G) Communism—the Radiant Future of Mankind",
+      "filename": "018-g-communismthe-radiant-future-of-mankind.md",
+      "word_count": 257
+    },
+    {
+      "chapter_number": 19,
+      "title": "CHAPTER EIGHT THOUGHT: A NEVER-ENDING PROCESS OF STRUGGLE OF THE NEW IDEAS DISPLACING THE OLD",
+      "filename": "019-chapter-eight-thought-a-never-ending-process-of-struggle-of-the-new-ideas-displa.md",
+      "word_count": 753
+    },
+    {
+      "chapter_number": 20,
+      "title": "CHAPTER NINE TRUTH IN NATURE, SOCIETY AND THOUGHT: AN EXPRESSION OF THE NEW SUPERSEDING THE OLD",
+      "filename": "020-chapter-nine-truth-in-nature-society-and-thought-an-expression-of-the-new-supers.md",
+      "word_count": 2222
+    },
+    {
+      "chapter_number": 21,
+      "title": "CHAPTER TEN: THE GENERAL CONCEPTS OF LOGIC: A REFLECTION OF THE UNIVERSAL LAW",
+      "filename": "021-chapter-ten-the-general-concepts-of-logic-a-reflection-of-the-universal-law.md",
+      "word_count": 2831
+    },
+    {
+      "chapter_number": 22,
+      "title": "CHAPTER ELEVEN: CONCRETE INVESTIGATION AND STUDY—THE ONLY WAY TO GET NEAR THE TRUTH",
+      "filename": "022-chapter-eleven-concrete-investigation-and-studythe-only-way-to-get-near-the-trut.md",
+      "word_count": 1695
+    },
+    {
+      "chapter_number": 23,
+      "title": "CHAPTER TWELVE: THE HISTORIC RESPONSIBILITY OF THE PROLETARIAT AND MARXIST-LENINISTS",
+      "filename": "023-chapter-twelve-the-historic-responsibility-of-the-proletariat-and-marxist-lenini.md",
+      "word_count": 3964
+    },
+    {
+      "chapter_number": 24,
+      "title": "CHAPTER THIRTEEN THE VERDICT OF HISTORY",
+      "filename": "024-chapter-thirteen-the-verdict-of-history.md",
+      "word_count": 1115
+    },
+    {
+      "chapter_number": 25,
+      "title": "The Present Indian Society: Its Problems, Nature, Path and Perspective",
+      "filename": "025-the-present-indian-society-its-problems-nature-path-and-perspective.md",
+      "word_count": 16
+    },
+    {
+      "chapter_number": 26,
+      "title": "CHAPTER ONE THE FUNDAMENTAL QUESTION OF OUR STUDY",
+      "filename": "026-chapter-one-the-fundamental-question-of-our-study.md",
+      "word_count": 251
+    },
+    {
+      "chapter_number": 27,
+      "title": "CHAPTER ONE: THE FUNDAMENTAL QUESTION OF OUR STUDY",
+      "filename": "027-chapter-one-the-fundamental-question-of-our-study.md",
+      "word_count": 729
+    },
+    {
+      "chapter_number": 28,
+      "title": "CHAPTER TWO: THE ENEMIES OF OUR SOCIAL PROGRESS",
+      "filename": "028-chapter-two-the-enemies-of-our-social-progress.md",
+      "word_count": 1662
+    },
+    {
+      "chapter_number": 29,
+      "title": "CHAPTER THREE: THE SOCIAL IMPERIALIST, IMPERIALIST, COMPRADOR BUREAUCRATIC AND FEUDAL STRANGLEHOLD OVER INDIA",
+      "filename": "029-chapter-three-the-social-imperialist-imperialist-comprador-bureaucratic-and-feud.md",
+      "word_count": 1775
+    },
+    {
+      "chapter_number": 30,
+      "title": "CHAPTER THREE - A THE SOCIAL IMPERIALIST AND IMPERIALIST GRIP",
+      "filename": "030-chapter-three-a-the-social-imperialist-and-imperialist-grip.md",
+      "word_count": 3232
+    },
+    {
+      "chapter_number": 31,
+      "title": "How do the Matters Stand with regard to the Foreign Monopoly Capital?",
+      "filename": "031-how-do-the-matters-stand-with-regard-to-the-foreign-monopoly-capital.md",
+      "word_count": 2408
+    },
+    {
+      "chapter_number": 32,
+      "title": "CHAPTER THREE - B THE COMPRADOR BUREAUCRATIC CAPITALISM",
+      "filename": "032-chapter-three-b-the-comprador-bureaucratic-capitalism.md",
+      "word_count": 1557
+    },
+    {
+      "chapter_number": 33,
+      "title": "CHAPTER THREE - C THE FEUDALISM",
+      "filename": "033-chapter-three-c-the-feudalism.md",
+      "word_count": 2168
+    },
+    {
+      "chapter_number": 34,
+      "title": "CHAPTER THREE - D CONCLUSION",
+      "filename": "034-chapter-three-d-conclusion.md",
+      "word_count": 221
+    },
+    {
+      "chapter_number": 35,
+      "title": "CHAPTER FOUR THE CRISIS-RIDDEN ECONOMY",
+      "filename": "035-chapter-four-the-crisis-ridden-economy.md",
+      "word_count": 996
+    },
+    {
+      "chapter_number": 36,
+      "title": "Then for Whom This Planning Stands?",
+      "filename": "036-then-for-whom-this-planning-stands.md",
+      "word_count": 7073
+    },
+    {
+      "chapter_number": 37,
+      "title": "CHAPTER FIVE THE MISERABLE LIVING CONDITIONS",
+      "filename": "037-chapter-five-the-miserable-living-conditions.md",
+      "word_count": 3318
+    },
+    {
+      "chapter_number": 38,
+      "title": "CHAPTER SIX: THE DEGENERATED RULING CULTURE",
+      "filename": "038-chapter-six-the-degenerated-ruling-culture.md",
+      "word_count": 3575
+    },
+    {
+      "chapter_number": 39,
+      "title": "CHAPTER SEVEN: THE ALIGNMENT IN EXTERNAL AFFAIRS",
+      "filename": "039-chapter-seven-the-alignment-in-external-affairs.md",
+      "word_count": 2736
+    },
+    {
+      "chapter_number": 40,
+      "title": "CHAPTER EIGHT: THE EXPLOITING CLASSES’ STATE",
+      "filename": "040-chapter-eight-the-exploiting-classes-state.md",
+      "word_count": 1315
+    },
+    {
+      "chapter_number": 41,
+      "title": "CHAPTER NINE: THE INDIAN PEOPLE ON THE MARCH",
+      "filename": "041-chapter-nine-the-indian-people-on-the-march.md",
+      "word_count": 1418
+    },
+    {
+      "chapter_number": 42,
+      "title": "CHAPTER TEN THE CHARACTER OF THE PRESENT INDIAN SOCIETY",
+      "filename": "042-chapter-ten-the-character-of-the-present-indian-society.md",
+      "word_count": 762
+    },
+    {
+      "chapter_number": 43,
+      "title": "CHAPTER ELEVEN THE PATH OF OUR SOCIAL PROGRESS",
+      "filename": "043-chapter-eleven-the-path-of-our-social-progress.md",
+      "word_count": 2968
+    },
+    {
+      "chapter_number": 44,
+      "title": "Why is It that Indian Revolution could not Attain Its Goal as Yet?",
+      "filename": "044-why-is-it-that-indian-revolution-could-not-attain-its-goal-as-yet.md",
+      "word_count": 7422
+    },
+    {
+      "chapter_number": 45,
+      "title": "Situation of Indian People’s Democratic Revolution",
+      "filename": "045-situation-of-indian-peoples-democratic-revolution.md",
+      "word_count": 5748
+    },
+    {
+      "chapter_number": 46,
+      "title": "IV. Question of Clarifying the Right and Wrong",
+      "filename": "046-iv-question-of-clarifying-the-right-and-wrong.md",
+      "word_count": 825
+    },
+    {
+      "chapter_number": 47,
+      "title": "CHAPTER TWO: HISTORICAL SITUATION",
+      "filename": "047-chapter-two-historical-situation.md",
+      "word_count": 265
+    },
+    {
+      "chapter_number": 48,
+      "title": "CHAPTER TWO: HISTORICAL SITUATION",
+      "filename": "048-chapter-two-historical-situation.md",
+      "word_count": 1328
+    },
+    {
+      "chapter_number": 49,
+      "title": "CHAPTER THREE: OBJECTIVE SITUATION",
+      "filename": "049-chapter-three-objective-situation.md",
+      "word_count": 4928
+    },
+    {
+      "chapter_number": 50,
+      "title": "CHAPTER FOUR: SUBJECTIVE SITUATION",
+      "filename": "050-chapter-four-subjective-situation.md",
+      "word_count": 12419
+    },
+    {
+      "chapter_number": 51,
+      "title": "VI. Naxalbari—a Turning Point in the Communist Movement in India",
+      "filename": "051-vi-naxalbaria-turning-point-in-the-communist-movement-in-india.md",
+      "word_count": 395
+    },
+    {
+      "chapter_number": 52,
+      "title": "VII. Two-line Struggle: 1967-75",
+      "filename": "052-vii-two-line-struggle-1967-75.md",
+      "word_count": 6193
+    },
+    {
+      "chapter_number": 53,
+      "title": "VIII. Balance Sheet of post-Naxalbari Period",
+      "filename": "053-viii-balance-sheet-of-post-naxalbari-period.md",
+      "word_count": 2505
+    },
+    {
+      "chapter_number": 54,
+      "title": "CHAPTER FIVE SITUATION OF GENERAL, TACTICAL AND ORGANISATIONAL LINES",
+      "filename": "054-chapter-five-situation-of-general-tactical-and-organisational-lines.md",
+      "word_count": 4716
+    },
+    {
+      "chapter_number": 55,
+      "title": "III. An Outline Regarding Our Tactical Line at the Present Phase",
+      "filename": "055-iii-an-outline-regarding-our-tactical-line-at-the-present-phase.md",
+      "word_count": 3537
+    },
+    {
+      "chapter_number": 56,
+      "title": "(2) Our Tactics of Struggle and Methods of Work at the Present Phase",
+      "filename": "056-2-our-tactics-of-struggle-and-methods-of-work-at-the-present-phase.md",
+      "word_count": 4787
+    },
+    {
+      "chapter_number": 57,
+      "title": "CHAPTER SIX: SITUATION REGARDING THE DEVELOPMENT OF DIFFERENT POSSIBILITIES",
+      "filename": "057-chapter-six-situation-regarding-the-development-of-different-possibilities.md",
+      "word_count": 2756
+    },
+    {
+      "chapter_number": 58,
+      "title": "The Nature of the Present Indian Classes",
+      "filename": "058-the-nature-of-the-present-indian-classes.md",
+      "word_count": 6437
+    },
+    {
+      "chapter_number": 59,
+      "title": "orZeku fganksLrkuh jkT;] oXk¨±] jktuSfrd ikfVZ;ksa vkSj Økafr dk pfj=",
+      "filename": "059-orzeku-fgankslrkuh-jkt-oxk-jktusfrd-ikfvzksa-vksj-økafr-dk-pfj.md",
+      "word_count": 1507
+    },
+    {
+      "chapter_number": 60,
+      "title": ",sfrgkfld ?kVukØe",
+      "filename": "060-sfrgkfld-kvukøe.md",
+      "word_count": 1874
+    },
+    {
+      "chapter_number": 61,
+      "title": "v/;k; n¨",
+      "filename": "061-vk-n.md",
+      "word_count": 3
+    },
+    {
+      "chapter_number": 62,
+      "title": "orZeku fganksLrkuh oXk¨± dk pfj=",
+      "filename": "062-orzeku-fgankslrkuh-oxk-dk-pfj.md",
+      "word_count": 6858
+    },
+    {
+      "chapter_number": 63,
+      "title": "v/;k; rhu",
+      "filename": "063-vk-rhu.md",
+      "word_count": 3
+    },
+    {
+      "chapter_number": 64,
+      "title": "orZeku fganksLrkuh jktuSfrd ikfVZ;¨a dk pfj=",
+      "filename": "064-orzeku-fgankslrkuh-jktusfrd-ikfvza-dk-pfj.md",
+      "word_count": 1915
+    },
+    {
+      "chapter_number": 65,
+      "title": "v/;k; pkj",
+      "filename": "065-vk-pkj.md",
+      "word_count": 3
+    },
+    {
+      "chapter_number": 66,
+      "title": "orZeku fganksLrkuh Økafr dk pfj=",
+      "filename": "066-orzeku-fgankslrkuh-økafr-dk-pfj.md",
+      "word_count": 2780
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

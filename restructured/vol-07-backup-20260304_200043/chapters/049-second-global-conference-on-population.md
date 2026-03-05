@@ -1,0 +1,49 @@
+## Second Global Conference on Population
+
+(1) This conference was held on 6-14 August 1984 at Mexico, convened by the UN and attended by all its members. The agenda was to review the impact and implementation of the plan of action adopted at the first such conference held at Bucharest in 1974.
+
+(2) The 1974 Plan of Action on World Population contained recommendations and guidelines aimed at “a better quality of life and rapid socio-economic development” (particularly in the developing countries) which alone can lead to a balanced population growth. It also stressed the importance of population policy as an integral part of government planning.
+
+(3) In the decade long operation of the 1974 Plan of Action on World Population, two shifts in population trends have taken place. One is that the growth rate of the world population has decelerated from 2 to 1.7% and the other is that another 770 million had been added to the world population. The volume of the global population problem as it today stands is that, according to the World Bank’s 1984 World Development Report, the population of the world in AD 1 was around 300 million and has now reached a figure of 4,800 million—an increase of 16-fold in about 2,000 years.
+
+But the direction of this increase or the rate of growth and the distribution pattern present a peculiar style. The first doubling of global population took 1,500 years and the most recent one only a 30 years. In 1950, the global population was around 2,500 million and 3 decades later it has touched the 4,800 million mark. According to current estimates, the global population is expected to reach 5,750 million by the end of this century. Further projections are for a global population of 10,300 million by the year 2050.
+
+(4) During the week-long Mexico debate, all delegations stressed that the cause of global population boom lies in socio-economic under-development, existing particularly in the developing countries. But they put forward different lines to end the said under-development.
+
+The US delegation maintained that the government interference with economies is the principal reason for socio-economic imbalances and consequently for the global population boom. He asserted that the population problem can only be solved by the “free play of market forces” and the government policy of “laissez faire”—quoting as examples the “free” market models of South Korea, Taiwan, Chile, etc. He also said that the US would not fund agencies and programmes that supported abortion.
+
+The Russian delegation claimed that the “socialist” (i.e., state controlled) planning leading to economic growth, coupled with a “socialist” population policy, has enabled his country and its allies to keep the population problem under control.
+
+Majority of delegations from the developing countries stated that the inadequate economic aid from the developed countries has withheld rapid socio-economic development in their areas, keeping a high rate of population growth and that the availability of this economic aid combined with a planned population policy can result in a proper population growth rate.
+
+A few delegations from the developing countries followed the US and Russian lines respectively.
+
+(5) The conference concluded with the adoption of a consensus declaration which, according to its delegates, is a useful guide for future work in the population field. In the opinion of its participants, it underlines the indivisible link between population and development and stresses the interrelationship between population and development and environment and resources. It calls upon all countries to combat racial discrimination, including apartheid, and to promote social and economic development, human rights and individual freedom. It stresses that all countries should try to make national goals and policies consistent with global ones, as contained in the world population plan of action.
+
+(6) In our opinion, the thesis pertaining to global population adopted by the two UN conferences on global population is a misleading thesis, distorting the existing social reality.
+
+Firstly, it conceals the fact that the basic cause of the present imbalanced rate of population growth is not socio-economic under-development, because the latter itself is an offshoot of the existing world system of monopoly capitalism (or imperialism) whose law of uneven development turns the imperialist part into a developed zone and the neo-colonial one into an under-developed region. In the socio-economically under-developed part, the rate of population growth is above average, because, on the one hand, the
+
+The US delegation maintained that the government interference with economies is the principal reason for socio-economic imbalances and consequently for the global population boom. He asserted that the population problem can only be solved by the “free play of market forces” and the government policy of “laissez faire”—quoting as examples the “free” market models of South Korea, Taiwan, Chile, etc. He also said that the US would not fund agencies and programmes that supported abortion.
+
+The Russian delegation claimed that the “socialist” (i.e., state controlled) planning leading to economic growth, coupled with a “socialist” population policy, has enabled his country and its allies to keep the population problem under control.
+
+Majority of delegations from the developing countries stated that the inadequate economic aid from the developed countries has withheld rapid socio-economic development in their areas, keeping a high rate of population growth and that the availability of this economic aid combined with a planned population policy can result in a proper population growth rate.
+
+A few delegations from the developing countries followed the US and Russian lines respectively.
+
+(5) The conference concluded with the adoption of a consensus declaration which, according to its delegates, is a useful guide for future work in the population field. In the opinion of its participants, it underlines the indivisible link between population and development and stresses the interrelationship between population and development and environment and resources. It calls upon all countries to combat racial discrimination, including apartheid, and to promote social and economic development, human rights and individual freedom. It stresses that all countries should try to make national goals and policies consistent with global ones, as contained in the world population plan of action.
+
+(6) In our opinion, the thesis pertaining to global population adopted by the two UN conferences on global population is a misleading thesis, distorting the existing social reality.
+
+Firstly, it conceals the fact that the basic cause of the present imbalanced rate of population growth is not socio-economic under-development, because the latter itself is an offshoot of the existing world system of monopoly capitalism (or imperialism) whose law of uneven development turns the imperialist part into a developed zone and the neo-colonial one into an under-developed region. in the socio-economically under-developed part, the rate of population growth is above average, because, on the one hand, the availability of normal health technologies have reduced the death rate there, while the continuation of socio-economic under-development has prevented the fall in the birth rate—consequently unbalancing the rate of population growth.
+
+Secondly, it conceals the fact that the basic cause of the present world food shortage, starvation, poverty, etc., is not over-population, but the above-said social system which hinders social progress, including food production. According to an expert estimate (Frontier, July 28, 1984), the earth can, with the planned use of present cultivable land and technology, feed 15,000 million (i.e., 34 times more than the present world population) at this moment. The cultivable area today covers only 1,500 million hectares or about 1/10 of the world total land. Of this, 16% is irrigated which is three times more fertile than the non-irrigated land.
+
+Obviously, both the cultivable land and the irrigated one can be greatly extended all over the world, along with an increase in the crop yields. The experts estimate (ibid) that the present cultivable land can be doubled and, with the comprehensive application of advanced farming methods, this new cultivable land could provide food to another 38,000 to 48,000 million people. A large quantity of food (about 300 million tons) can be obtained by saving it from pests, rodents and diseases. Besides, some sources of food, such as oceans and bio-sphere, are still under-utilised. Oceans can provide 4/5 of man’s protein requirements, instead of 1/4 as at present. Bio-sphere is estimated to produce 83,000 million tons of organic matter annually, whereas mankind uses only 3,000 million tons.
+
+Undoubtedly, there is food scarcity and starvation in the world today not because of “over-population”, but because the world monopoly capitalist system of exploitation and oppression hampers the proper utilisation of existing land and technological factors. At present, when millions are starving in the neo-colonial world (Africa is in the grip of a famine), the private monopoly capitalism in the US and EEC is destroying its surplus milk, butter and other food articles, while the state monopoly capitalism in Russia is, after big purchases from the US, exhausting the world food stocks by feeding its animals (the feudals too over-fed their pet dogs when the common people died of starvation during the famine).
+
+It goes without saying that the above-discussed thesis is an imperialist thesis which serves the world monopoly bourgeoisie as a propaganda ploy to confuse the world people with the falsehood that their starvation, misery and suffering are due to over-population.
+
+September 1984

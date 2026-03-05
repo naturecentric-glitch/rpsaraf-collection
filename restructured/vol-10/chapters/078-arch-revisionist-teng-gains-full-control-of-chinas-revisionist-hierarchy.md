@@ -1,0 +1,11 @@
+## Arch-Revisionist Teng Gains Full Control of China’s Revisionist Hierarchy
+
+Peking reports indicate, that, in the snuggle for power between Teng and Hua revisionist cliques going on since the induction of Teng into the leadership, the former has gained full control both in the party and the government. The reports say that, in the coming few days, Hua will step down as prime minister in favour of Zhao Ziyang, a protege of Teng. A little before, Teng has got another of his henchman, Hu Yao-bang, appointed as the party general secretary who is said to be the overall in-charge of CPC.
+
+Thus, the key positions in the party and government are held by those who firmly support Teng’s four modernisations. With the erosion of real power both in the party and government, Hua remains only a titular chairman of the CPC. Though Teng is also going to resign his official posts, this is only a symbolic act as he has already become the de facto lord of the party as well as the government.
+
+Teng compromised on retaining Hua as party chairman because he still needs Hua’s services in his revisionist game. Specifically, he requires to utilise him for two purposes—to use him as the main crusader for downgrading Mao, and to use him as an accomplice in the trial and conviction of the 4 detained CPC leaders.
+
+And the man to whom Mao legitimised by six Chinese characters (that is, “with you (Hua) in charge, I am at ease”) has fired his first shot by declaring (his interview with the Yugoslav revisionist newspaper Vjesnik on 10.08.1980) that Mao Tse-tung bore responsibility for grievous mistakes made in the last years of his life and that the gang of 4 will be tried in accordance with China’s legal procedures. Events have proved that both Teng and Hua, whatever their individual differentiation, are basically opportunists of the first water. Both have played a leading role in the counter-revolutionary coup in China. Hence, they must be fully exposed and totally opposed by all the class conscious workers in the world.
+
+August 1980

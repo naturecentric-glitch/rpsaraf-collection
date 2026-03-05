@@ -1,0 +1,16 @@
+## World Economic Growth Sluggish in 1986-87
+
+(1) This is evident from three facts—slow economic activity in the developed countries, marking of time by world trade and burgeoning of the third world debt. Despite a more favourable environment than the previous year—i.e., fall in the value of dollar, the price of oil and the interest rates—expected growth did not materialise. Optimism, created by closer economic cooperation on major projects, gave way to doubt.
+
+(2) The growth in the Western developed world in 1986-87 is expected to be 3%. Earlier, the forecast made by the International Monetary Fund (IMF) was 2.75% and by the Organisation of Economic Cooperation and Development (OECD) between 2.5% and 3%. Such a growth would be inadequate to reduce unemployment. 
+The reviewed assessment is most depressing in the US. It has been 2.2% annually, compared with the 4% anticipated by the Reagan administration. Japan, the second most powerful economy in the Western world is expected to register 2.5% annual growth. It has reached the highest unemployment level in the past 30 years. West Germany, the third biggest Western economy, is expected to show a growth of less than 2.5%.
+
+(3) World trade, a great dynamic of global economic activity, has increased slightly from 3% in 1985 to 4%, according to the General Agreement on Tariffs and Trade (GATT), but is far behind from the 9.5% growth figure achieved in 1984. The level of trade is well below the level needed to help the developing countries which require a higher level of exports to earn the foreign exchange for paying their debts. 
+There is expectation of trade disputes among the major Western developed countries, such as between the US and the European Economic Community (EEC) on the question of agricultural commodities and between Japan, on the one side, and between the US and Western Europe, on the other, on the question of balancing their trade which is at present more favourable to Japan. The US trade has again suffered a huge deficit of an estimated $170 billion this year. This could at any time provoke protectionism in the US Congress and lead to disruption of world trade. The third world is the main loser of the present world trade situation.
+
+(4) The third world debt today is greater than ever before. Towards the end of 1986, it has ballooned to $1,000 billion from $960 billion in 1985 and $600 billion in 1980. According to the World Bank data of 1984, the third world countries got only $85 billion as new credit, while they had to pay out $160 billion in over-all debt servicing, including for loans taken from Western private banks. 
+The debt problem is a very serious problem before the third world that is becoming insoluble day by day. Brazil, which is one of the biggest debtors with $107 billion debt threatened this year a moratorium on payments in an attempt to obtain a rescheduling without having to accept the conditions of the IMF. Peru, another Latin American debtor country, refused to pay more than 10% of its trade earnings towards debt payments.
+
+(5) The prospects of world economy in the ensuing year are of modest growth on the basis of present economic trends. 
+
+December 1986

@@ -1,0 +1,6 @@
+## Russian Social Imperialism Supplies Manpower to Zionism 
+June 1979
+
+The Middle East News Agency on 28.09.1978 reported “135,000 Jews have been sent to Israel by the Soviet Union in the last ten years. The figure was released by the Presidium of the World Conference on Soviet Jewry. It was reported that 25,000 Jews will be allowed to leave the Soviet Union this year. The level of Jewish emigration from the Soviet Union is the highest since 1973, said Marshal Shulman, Special Adviser to US Secretary of State, Cyrus Vance, in-charge of Soviet affairs testifying at a House Sub-committee on September 26.” 
+
+The above report reveals the double-dealing nature of Russian social imperialism. Because, on the one hand, it advertises itself as the ‘natural ally’ of the Palestinian and other Arab people, and, on the other, supplies Russian Jews to Zionism for use as cannon-fodder. This double-dealing pays it a great deal. By posing as the ‘natural ally’, it attempts to lull the Palestinian and other Arab people into relying on it and, by supplying Russian Jews to Zionism, it gets credits in its trade with US imperialism, that is, it profits by trafficking in human flesh. How deceptive is Russian social imperialism, indeed!

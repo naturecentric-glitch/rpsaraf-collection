@@ -1,0 +1,18 @@
+## Sharpening US-Russian Contention on Middle East Oil
+August 1981
+
+This pertains to the downing of two Libyan US planes by American F-14 jets on August 19. The pro-Russian Gaddafi clique of Libya has characterised it an international “terrorist act which is bound to create turmoil and instability in the region.” The Russian news agency TASS has severely criticised the US action and warned the latter of serious consequences. The US imperialists have justified their provocative action on the plea that it were Libyan planes which first attacked the US planes in the “international waters” which the US arbitrarily fixes 12 miles beyond the Libyan shore, while Libya claims that its territorial waters extended 200 miles off its coast.
+
+The US imperialism regards Libya’s pro-Russian Gaddafi clique as an enemy. Because the latter has been acting as a cat’s paw for Russian social imperialism in this region as well as in some areas of Africa and West Asia. Only last year it had overtaken Chad in one gulp. Commenting on this incident, our journal No. 13 (March 1981) had stated that it will lead to a chain reaction.
+
+Obviously, by shooting down Libyan planes, US imperialism has tried to humble the Gaddafi clique and undermine his position. The Newsweek had reported just before this happening that “after months of debating how to neutralise Gaddafi, the Reagan administration this week will offer the first direct challenge to the Libyan strongman.” This shows that US naval exercises near the Libyan coast were a pre-planned highhanded act.
+
+The humbling of Gaddafi clique has, accordingly, given some satisfaction to the pro-US stooges, particularly the Anwar Sadat ruling clique of Egypt, the Jaafar Nimmery ruling clique of Sudan and Menachem Begin ruling clique of Israel—which are at dagger’s drawn with the former. Earlier, Reuter had reported (July 12, 1981) that Egypt has drawn up plans in March this year to soon invade Libya with Israeli aid. This means that US had already permitted its Middle East gendarmes “to teach a lesson” to Gaddafi clique.
+
+The reason why US is taking provocative actions in this zone is that recent Middle East developments, such as the anti-imperialist revolution in Iran, Russian social imperialism’s occupation of Afghanistan, pro-Russian Ethiopian ruling clique’s edge over pro-US Somalia ruling clique, Gaddafi clique’s occupation of Chad, etc., have caused setback to US imperialism’s global strategy.
+
+Hence the US imperialism is desperately trying to make up its losses. It is fully abetting Israel’s genocide of the Arab people. It is doing everything possible to disrupt the Iranian revolution. The aim of these aggressive operations is to expand US stranglehold over the entire region by terrorising the people and thus eliminate the Russian hold. The attack on the Libyan planes was carried out just to demonstrate the US might.
+
+Russian social imperialism is also making all out efforts to defend and further spread its domination in this region using Libya as its base. It has recently united its three proteges—Abe Mengistu ruling clique of Ethiopia, the Ali Nasir ruling clique of South Yemen and Gaddafi ruling clique of Libya—into a defence pact under which any aggression against the one will be considered as a direct aggression against the other two.
+
+The intensification of the two super-imperialist powers’ contention in the Middle East is due to their evil designs of controlling this oil-rich region and keeping its people under subjugation. As such, both constitute the enemy of the Middle East people. Only by overthrowing them and their local agents, can the Middle East people become masters of their land and labour.

@@ -1,0 +1,8 @@
+## Dollar’s “Speculative Bubble” May Create Financial Turmoil
+July 1985
+
+(1) This has been stated in the 1985 annual report (released on June 10, 1985) of the Bank for International Settlements (BIS). 
+
+(2) It said that the “speculative bubble” which has driven the dollar to levels “substantially divorced” from reality is a menace to sustaining the upswing of world economic activity. Keeping up that economic upswing “is the pre-requisite for solving almost all other problems”—high unemployment in developed countries, control over inflation, the debt crisis of the developing countries and stability in exchange rates and in international financial markets. The concern in official circles is whether policies are adjusted to foster what is called a “soft landing” for the dollar or whether there is a “hard landing” that creates international turmoil. “The stakes are high and it is the duty of policy makers to do everything to avoid financial disturbances... even if no one can attach any degree of probability to such an occurrence. Preparing the way for an orderly unwinding of the US external imbalance should figure as a priority item on policy making agendas.” 
+
+(3) Thus, like the IMF and the OECD, the BIS emphasises a speedy rectification of the US policy mismatch, particularly the lax fiscal policy fostering a huge budget deficit and a relatively tight monetary policy that keeps interest rates and the dollar high. It is this mismatch, the BIS noted, that has created the imbalances. Whether the imbalances are systematic—requiring an overhaul of the international monetary system—are best delayed until national policies are better adjusted.

@@ -1,0 +1,802 @@
+{
+  "volume_number": 10,
+  "total_pages": 588,
+  "total_words": 226420,
+  "total_articles": 132,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Untitled Section",
+      "filename": "001-untitled-section.md",
+      "word_count": 46
+    },
+    {
+      "chapter_number": 2,
+      "title": "F O R E W O R D",
+      "filename": "002-f-o-r-e-w-o-r-d.md",
+      "word_count": 769
+    },
+    {
+      "chapter_number": 3,
+      "title": "C O N T E N T S",
+      "filename": "003-c-o-n-t-e-n-t-s.md",
+      "word_count": 1532
+    },
+    {
+      "chapter_number": 4,
+      "title": "The Need to Transform Our Proletarian Group into a Proletarian Party",
+      "filename": "004-the-need-to-transform-our-proletarian-group-into-a-proletarian-party.md",
+      "word_count": 576
+    },
+    {
+      "chapter_number": 5,
+      "title": "On the Character of Our Party",
+      "filename": "005-on-the-character-of-our-party.md",
+      "word_count": 1060
+    },
+    {
+      "chapter_number": 6,
+      "title": "On the Guiding Thought of Our Party",
+      "filename": "006-on-the-guiding-thought-of-our-party.md",
+      "word_count": 409
+    },
+    {
+      "chapter_number": 7,
+      "title": "On the Ideological-Political Uplift of Our Party",
+      "filename": "007-on-the-ideological-political-uplift-of-our-party.md",
+      "word_count": 593
+    },
+    {
+      "chapter_number": 8,
+      "title": "The Immediate and Ultimate Objective of Our Party",
+      "filename": "008-the-immediate-and-ultimate-objective-of-our-party.md",
+      "word_count": 782
+    },
+    {
+      "chapter_number": 9,
+      "title": "Proletarian Internationalism—the Fundamental Principle of Our Party",
+      "filename": "009-proletarian-internationalismthe-fundamental-principle-of-our-party.md",
+      "word_count": 956
+    },
+    {
+      "chapter_number": 10,
+      "title": "Democratic Centralism—the Basic Principle of Our Party Life",
+      "filename": "010-democratic-centralismthe-basic-principle-of-our-party-life.md",
+      "word_count": 624
+    },
+    {
+      "chapter_number": 11,
+      "title": "The Linking of Theory and Practice—the Only Scientific Method of Work",
+      "filename": "011-the-linking-of-theory-and-practicethe-only-scientific-method-of-work.md",
+      "word_count": 685
+    },
+    {
+      "chapter_number": 12,
+      "title": "Violent Revolution—the Natural Culmination of Class Struggle",
+      "filename": "012-violent-revolutionthe-natural-culmination-of-class-struggle.md",
+      "word_count": 929
+    },
+    {
+      "chapter_number": 13,
+      "title": "Stalin’s Work will Live through the Ages",
+      "filename": "013-stalins-work-will-live-through-the-ages.md",
+      "word_count": 536
+    },
+    {
+      "chapter_number": 14,
+      "title": "Chinese Social Imperialism and Vietnamese Revisionism at War",
+      "filename": "014-chinese-social-imperialism-and-vietnamese-revisionism-at-war.md",
+      "word_count": 902
+    },
+    {
+      "chapter_number": 15,
+      "title": "Russian Social Imperialism’s Savage Loot of India",
+      "filename": "015-russian-social-imperialisms-savage-loot-of-india.md",
+      "word_count": 2182
+    },
+    {
+      "chapter_number": 16,
+      "title": "The Most Intricate Question Facing Us Today",
+      "filename": "016-the-most-intricate-question-facing-us-today.md",
+      "word_count": 6100
+    },
+    {
+      "chapter_number": 17,
+      "title": "A Brief Comment on APL’s Thesis “Mao Tse-tung Thought—an anti-Marxist Theory”",
+      "filename": "017-a-brief-comment-on-apls-thesis-mao-tse-tung-thoughtan-anti-marxist-theory.md",
+      "word_count": 5630
+    },
+    {
+      "chapter_number": 18,
+      "title": "India in the Grip of an all-Sided Crisis",
+      "filename": "018-india-in-the-grip-of-an-all-sided-crisis.md",
+      "word_count": 4539
+    },
+    {
+      "chapter_number": 19,
+      "title": "Prepare the Subjective Situation by Utilising the Favourable Objective Situation",
+      "filename": "019-prepare-the-subjective-situation-by-utilising-the-favourable-objective-situation.md",
+      "word_count": 256
+    },
+    {
+      "chapter_number": 20,
+      "title": "Prepare the Subjective Situation by Utilising the Favourable Objective Situation",
+      "filename": "020-prepare-the-subjective-situation-by-utilising-the-favourable-objective-situation.md",
+      "word_count": 538
+    },
+    {
+      "chapter_number": 21,
+      "title": "Russian Social Imperialism— a Savage Enemy of the World People",
+      "filename": "021-russian-social-imperialism-a-savage-enemy-of-the-world-people.md",
+      "word_count": 774
+    },
+    {
+      "chapter_number": 22,
+      "title": "Russian Economy Sinks Deeper into Crisis",
+      "filename": "022-russian-economy-sinks-deeper-into-crisis.md",
+      "word_count": 405
+    },
+    {
+      "chapter_number": 23,
+      "title": "KGB Funds, like CIA Money, Manipulate India’s Parliamentary Election",
+      "filename": "023-kgb-funds-like-cia-money-manipulate-indias-parliamentary-election.md",
+      "word_count": 670
+    },
+    {
+      "chapter_number": 24,
+      "title": "US Imperialism— another Brutal Enemy of the World People",
+      "filename": "024-us-imperialism-another-brutal-enemy-of-the-world-people.md",
+      "word_count": 877
+    },
+    {
+      "chapter_number": 25,
+      "title": "Salt II Treaty—an Imperialist “Peace” Fraud to Cover up War Preparations",
+      "filename": "025-salt-ii-treatyan-imperialist-peace-fraud-to-cover-up-war-preparations.md",
+      "word_count": 471
+    },
+    {
+      "chapter_number": 26,
+      "title": "Egypt-Israel “Peace Treaty”— in Fact a Treaty of War",
+      "filename": "026-egypt-israel-peace-treaty-in-fact-a-treaty-of-war.md",
+      "word_count": 664
+    },
+    {
+      "chapter_number": 27,
+      "title": "Russian Social Imperialism Supplies Manpower to Zionism",
+      "filename": "027-russian-social-imperialism-supplies-manpower-to-zionism.md",
+      "word_count": 204
+    },
+    {
+      "chapter_number": 28,
+      "title": "“Non”-Aligned Signboard— a Cover up of pro-Imperialist Regimes",
+      "filename": "028-non-aligned-signboard-a-cover-up-of-pro-imperialist-regimes.md",
+      "word_count": 463
+    },
+    {
+      "chapter_number": 29,
+      "title": "Teng-Hua Revisionist Clique Taking Long Strides on the Counter-Revolutionary Road",
+      "filename": "029-teng-hua-revisionist-clique-taking-long-strides-on-the-counter-revolutionary-roa.md",
+      "word_count": 1799
+    },
+    {
+      "chapter_number": 30,
+      "title": "Albanian Deviationism Takes Right Turn",
+      "filename": "030-albanian-deviationism-takes-right-turn.md",
+      "word_count": 319
+    },
+    {
+      "chapter_number": 31,
+      "title": "Albanian Deviationism Takes Right Turn",
+      "filename": "031-albanian-deviationism-takes-right-turn.md",
+      "word_count": 1013
+    },
+    {
+      "chapter_number": 32,
+      "title": "A Historical Fact Needs No Comment",
+      "filename": "032-a-historical-fact-needs-no-comment.md",
+      "word_count": 210
+    },
+    {
+      "chapter_number": 33,
+      "title": "SNS Clique’s Exposure Going Deeper and Deeper",
+      "filename": "033-sns-cliques-exposure-going-deeper-and-deeper.md",
+      "word_count": 1089
+    },
+    {
+      "chapter_number": 34,
+      "title": "A Comment on the Politics of pro-CM Bhojpur Group",
+      "filename": "034-a-comment-on-the-politics-of-pro-cm-bhojpur-group.md",
+      "word_count": 364
+    },
+    {
+      "chapter_number": 35,
+      "title": "A Comment on the Politics of COC",
+      "filename": "035-a-comment-on-the-politics-of-coc.md",
+      "word_count": 1795
+    },
+    {
+      "chapter_number": 36,
+      "title": "A Comment on the Politics of UCCRI (DV Group)",
+      "filename": "036-a-comment-on-the-politics-of-uccri-dv-group.md",
+      "word_count": 1730
+    },
+    {
+      "chapter_number": 37,
+      "title": "A Comment on the Politics of UCCRI (anti-DV Group)",
+      "filename": "037-a-comment-on-the-politics-of-uccri-anti-dv-group.md",
+      "word_count": 1135
+    },
+    {
+      "chapter_number": 38,
+      "title": "The Pot Calling the Kettle Black—CPI’s Kerala Brand and CPM’s Bengal Model",
+      "filename": "038-the-pot-calling-the-kettle-blackcpis-kerala-brand-and-cpms-bengal-model.md",
+      "word_count": 298
+    },
+    {
+      "chapter_number": 39,
+      "title": "The Pot Calling the Kettle Black—CPI’s Kerala Brand and CPM’s Bengal Model",
+      "filename": "039-the-pot-calling-the-kettle-blackcpis-kerala-brand-and-cpms-bengal-model.md",
+      "word_count": 1634
+    },
+    {
+      "chapter_number": 40,
+      "title": "It is the Reactionary Indian State which Organises Savage Attacks on Muslim Community",
+      "filename": "040-it-is-the-reactionary-indian-state-which-organises-savage-attacks-on-muslim-comm.md",
+      "word_count": 1045
+    },
+    {
+      "chapter_number": 41,
+      "title": "Policemen’s Agitation—One More Expression of India’s all-Sided Crisis",
+      "filename": "041-policemens-agitationone-more-expression-of-indias-all-sided-crisis.md",
+      "word_count": 796
+    },
+    {
+      "chapter_number": 42,
+      "title": "Hail the Glorious Struggle of the CRPF-CISF",
+      "filename": "042-hail-the-glorious-struggle-of-the-crpf-cisf.md",
+      "word_count": 472
+    },
+    {
+      "chapter_number": 43,
+      "title": "Building of the Political Party of the Proletariat—the Decisive Revolutionary Task of Our Times",
+      "filename": "043-building-of-the-political-party-of-the-proletariatthe-decisive-revolutionary-tas.md",
+      "word_count": 5168
+    },
+    {
+      "chapter_number": 44,
+      "title": "Our Proletarian Tactical Line",
+      "filename": "044-our-proletarian-tactical-line.md",
+      "word_count": 4613
+    },
+    {
+      "chapter_number": 45,
+      "title": "We Appeal to Our Countrymen: Boycott the Coming Parliamentary Election",
+      "filename": "045-we-appeal-to-our-countrymen-boycott-the-coming-parliamentary-election.md",
+      "word_count": 3315
+    },
+    {
+      "chapter_number": 46,
+      "title": "India’s Governmental Crisis—Solution Lies only in Armed Proletarian Revolution",
+      "filename": "046-indias-governmental-crisissolution-lies-only-in-armed-proletarian-revolution.md",
+      "word_count": 2836
+    },
+    {
+      "chapter_number": 47,
+      "title": "Our Revolutionary Task in the Coming Parliamentary Election",
+      "filename": "047-our-revolutionary-task-in-the-coming-parliamentary-election.md",
+      "word_count": 5299
+    },
+    {
+      "chapter_number": 48,
+      "title": "Parliamentary Democracy—Biggest Fraud of India’s Ruling Classes to Hoodwink the People",
+      "filename": "048-parliamentary-democracybiggest-fraud-of-indias-ruling-classes-to-hoodwink-the-pe.md",
+      "word_count": 3123
+    },
+    {
+      "chapter_number": 49,
+      "title": "The Issue Facing the Indian People: What is Withholding Our Social Progress",
+      "filename": "049-the-issue-facing-the-indian-people-what-is-withholding-our-social-progress.md",
+      "word_count": 9586
+    },
+    {
+      "chapter_number": 50,
+      "title": "Imperialism Goes on Sucking the Blood of Our People",
+      "filename": "050-imperialism-goes-on-sucking-the-blood-of-our-people.md",
+      "word_count": 541
+    },
+    {
+      "chapter_number": 51,
+      "title": "Compradorism Continues to Extract the Blood of Our People",
+      "filename": "051-compradorism-continues-to-extract-the-blood-of-our-people.md",
+      "word_count": 483
+    },
+    {
+      "chapter_number": 52,
+      "title": "Feudalism Persists in Drinking the Blood of Our People",
+      "filename": "052-feudalism-persists-in-drinking-the-blood-of-our-people.md",
+      "word_count": 726
+    },
+    {
+      "chapter_number": 53,
+      "title": "The Possibility of World Imperialist War Goes up: Be Ready for Revolution",
+      "filename": "053-the-possibility-of-world-imperialist-war-goes-up-be-ready-for-revolution.md",
+      "word_count": 2159
+    },
+    {
+      "chapter_number": 54,
+      "title": "Parliamentary Election Farce is over: One Gang of Compradors Replaces the Other",
+      "filename": "054-parliamentary-election-farce-is-over-one-gang-of-compradors-replaces-the-other.md",
+      "word_count": 2571
+    },
+    {
+      "chapter_number": 55,
+      "title": "A Comment on the Joint Statement of the Kerala State Committee and Andhra Pradesh Reorganisation Committee of CPI (ML)",
+      "filename": "055-a-comment-on-the-joint-statement-of-the-kerala-state-committee-and-andhra-prades.md",
+      "word_count": 6232
+    },
+    {
+      "chapter_number": 56,
+      "title": "A Comment on the Line of UCCRI (DV Group)",
+      "filename": "056-a-comment-on-the-line-of-uccri-dv-group.md",
+      "word_count": 559
+    },
+    {
+      "chapter_number": 57,
+      "title": "A Reply to Our ‘Revolutionary’ Critic— the Bhojpur Clique",
+      "filename": "057-a-reply-to-our-revolutionary-critic-the-bhojpur-clique.md",
+      "word_count": 3229
+    },
+    {
+      "chapter_number": 58,
+      "title": "A Comment on the Line of the Peoples Voice",
+      "filename": "058-a-comment-on-the-line-of-the-peoples-voice.md",
+      "word_count": 3325
+    },
+    {
+      "chapter_number": 59,
+      "title": "A Question of Fundamental Orientation",
+      "filename": "059-a-question-of-fundamental-orientation.md",
+      "word_count": 3808
+    },
+    {
+      "chapter_number": 60,
+      "title": "Our Immediate Revolutionary Task in the Developing International and National Situation",
+      "filename": "060-our-immediate-revolutionary-task-in-the-developing-international-and-national-si.md",
+      "word_count": 5190
+    },
+    {
+      "chapter_number": 61,
+      "title": "Organise the Proletariat and Labouring Masses for Struggle against the Rise in Prices and Unemployment",
+      "filename": "061-organise-the-proletariat-and-labouring-masses-for-struggle-against-the-rise-in-p.md",
+      "word_count": 1801
+    },
+    {
+      "chapter_number": 62,
+      "title": "Hundred Days Balance-sheet of Indira Clique’s Rule Once Again Proves Its anti-Proletarian and anti-People Nature",
+      "filename": "062-hundred-days-balance-sheet-of-indira-cliques-rule-once-again-proves-its-anti-pro.md",
+      "word_count": 725
+    },
+    {
+      "chapter_number": 63,
+      "title": "Mass Upsurge in Assam",
+      "filename": "063-mass-upsurge-in-assam.md",
+      "word_count": 741
+    },
+    {
+      "chapter_number": 64,
+      "title": "A Comment on the Joint Communique by the Vinod Misra and Pulla Reddy Cliques",
+      "filename": "064-a-comment-on-the-joint-communique-by-the-vinod-misra-and-pulla-reddy-cliques.md",
+      "word_count": 260
+    },
+    {
+      "chapter_number": 65,
+      "title": "A Comment on the Joint Communique by the Vinod Misra and Pulla Reddy Cliques",
+      "filename": "065-a-comment-on-the-joint-communique-by-the-vinod-misra-and-pulla-reddy-cliques.md",
+      "word_count": 1293
+    },
+    {
+      "chapter_number": 66,
+      "title": "A Comment on the Political Resolution of the UCCRI (DV Group)",
+      "filename": "066-a-comment-on-the-political-resolution-of-the-uccri-dv-group.md",
+      "word_count": 1691
+    },
+    {
+      "chapter_number": 67,
+      "title": "A Comment on Arch-Revisionist M. Basavapunnaiah’s Article: “Will the CPC’s Corrections Help Naxalites to Rethink”",
+      "filename": "067-a-comment-on-arch-revisionist-m-basavapunnaiahs-article-will-the-cpcs-correction.md",
+      "word_count": 1737
+    },
+    {
+      "chapter_number": 68,
+      "title": "SNS-Pulla Reddy Clique Blasts into Two",
+      "filename": "068-sns-pulla-reddy-clique-blasts-into-two.md",
+      "word_count": 2126
+    },
+    {
+      "chapter_number": 69,
+      "title": "A Comment on the “Tactical Line” (Draft) of the Reorganisation Committee of the CPI (ML)",
+      "filename": "069-a-comment-on-the-tactical-line-draft-of-the-reorganisation-committee-of-the-cpi.md",
+      "word_count": 4197
+    },
+    {
+      "chapter_number": 70,
+      "title": "A Comment on the Central Team (CT)",
+      "filename": "070-a-comment-on-the-central-team-ct.md",
+      "word_count": 324
+    },
+    {
+      "chapter_number": 71,
+      "title": "A Comment on the Central Team (CT)",
+      "filename": "071-a-comment-on-the-central-team-ct.md",
+      "word_count": 795
+    },
+    {
+      "chapter_number": 72,
+      "title": "Imperialism and the Doctrine of ‘Socialism in One Country’",
+      "filename": "072-imperialism-and-the-doctrine-of-socialism-in-one-country.md",
+      "word_count": 2792
+    },
+    {
+      "chapter_number": 73,
+      "title": "Organisation and Practice of the World Communist Movement",
+      "filename": "073-organisation-and-practice-of-the-world-communist-movement.md",
+      "word_count": 1209
+    },
+    {
+      "chapter_number": 74,
+      "title": "August 15—a Black Day Symbolising Imperialist Deception of the Proletariat and Labouring Masses",
+      "filename": "074-august-15a-black-day-symbolising-imperialist-deception-of-the-proletariat-and-la.md",
+      "word_count": 2752
+    },
+    {
+      "chapter_number": 75,
+      "title": "Rising Crimes against Harijans and Muslims by the Reactionary State",
+      "filename": "075-rising-crimes-against-harijans-and-muslims-by-the-reactionary-state.md",
+      "word_count": 881
+    },
+    {
+      "chapter_number": 76,
+      "title": "North Eastern People’s Rebellion against National Oppression by India’s Ruling Classes",
+      "filename": "076-north-eastern-peoples-rebellion-against-national-oppression-by-indias-ruling-cla.md",
+      "word_count": 1375
+    },
+    {
+      "chapter_number": 77,
+      "title": "CPM Leading Clique’s ‘Progressive’ Rule in Tripura",
+      "filename": "077-cpm-leading-cliques-progressive-rule-in-tripura.md",
+      "word_count": 942
+    },
+    {
+      "chapter_number": 78,
+      "title": "CPM’s Much-trumpeted Pension Scheme for Agricultural Workers in Kerala—a Parliamentary Gimmick",
+      "filename": "078-cpms-much-trumpeted-pension-scheme-for-agricultural-workers-in-keralaa-parliamen.md",
+      "word_count": 310
+    },
+    {
+      "chapter_number": 79,
+      "title": "CPM’s Much-trumpeted Pension Scheme for Agricultural Workers in Kerala—a Parliamentary Gimmick",
+      "filename": "079-cpms-much-trumpeted-pension-scheme-for-agricultural-workers-in-keralaa-parliamen.md",
+      "word_count": 308
+    },
+    {
+      "chapter_number": 80,
+      "title": "May 1980 Assembly Poll Shows Growing Indifference of the Electorate",
+      "filename": "080-may-1980-assembly-poll-shows-growing-indifference-of-the-electorate.md",
+      "word_count": 356
+    },
+    {
+      "chapter_number": 81,
+      "title": "The pro-Russian Indira Comprador Clique in a Tight Corner",
+      "filename": "081-the-pro-russian-indira-comprador-clique-in-a-tight-corner.md",
+      "word_count": 696
+    },
+    {
+      "chapter_number": 82,
+      "title": "Indira Comprador Clique’s Bonus Ordinance—the Same Old Stuff",
+      "filename": "082-indira-comprador-cliques-bonus-ordinancethe-same-old-stuff.md",
+      "word_count": 313
+    },
+    {
+      "chapter_number": 83,
+      "title": "Indira Clique Plans to Disrupt the Workers’ Struggle by Hook or by Crook",
+      "filename": "083-indira-clique-plans-to-disrupt-the-workers-struggle-by-hook-or-by-crook.md",
+      "word_count": 481
+    },
+    {
+      "chapter_number": 84,
+      "title": "Characteristic Features of the Three Worldists in India",
+      "filename": "084-characteristic-features-of-the-three-worldists-in-india.md",
+      "word_count": 378
+    },
+    {
+      "chapter_number": 85,
+      "title": "Russian Social Imperialism Aligns and Divides Its Comprador-Revisionist Leading Cliques in a New Order",
+      "filename": "085-russian-social-imperialism-aligns-and-divides-its-comprador-revisionist-leading.md",
+      "word_count": 565
+    },
+    {
+      "chapter_number": 86,
+      "title": "Setback to Teng-Hua Revisionist Clique’s Revisionist Attempt to Woo India’s Comprador-Revisionist Leading Cliques",
+      "filename": "086-setback-to-teng-hua-revisionist-cliques-revisionist-attempt-to-woo-indias-compra.md",
+      "word_count": 911
+    },
+    {
+      "chapter_number": 87,
+      "title": "US Imperialism Twists the Arm of Indira Comprador Clique",
+      "filename": "087-us-imperialism-twists-the-arm-of-indira-comprador-clique.md",
+      "word_count": 400
+    },
+    {
+      "chapter_number": 88,
+      "title": "Arch-Revisionist Teng Gains Full Control of China’s Revisionist Hierarchy",
+      "filename": "088-arch-revisionist-teng-gains-full-control-of-chinas-revisionist-hierarchy.md",
+      "word_count": 349
+    },
+    {
+      "chapter_number": 89,
+      "title": "Workers in Poland Revolt against Russian Social Imperialism and Its Local Stooges",
+      "filename": "089-workers-in-poland-revolt-against-russian-social-imperialism-and-its-local-stooge.md",
+      "word_count": 728
+    },
+    {
+      "chapter_number": 90,
+      "title": "A Comment on the Central Team (CT)",
+      "filename": "090-a-comment-on-the-central-team-ct.md",
+      "word_count": 1446
+    },
+    {
+      "chapter_number": 91,
+      "title": "A Comment on the Political Resolution of the UCCRI (ML) (Harbhajan Group)",
+      "filename": "091-a-comment-on-the-political-resolution-of-the-uccri-ml-harbhajan-group.md",
+      "word_count": 3188
+    },
+    {
+      "chapter_number": 92,
+      "title": "Imperialism and the Proletarian Revolution",
+      "filename": "092-imperialism-and-the-proletarian-revolution.md",
+      "word_count": 9184
+    },
+    {
+      "chapter_number": 93,
+      "title": "Our Mistakes and Shortcomings: Statement by the Proletarian Group of ‘Revolutionary Viewpoint’",
+      "filename": "093-our-mistakes-and-shortcomings-statement-by-the-proletarian-group-of-revolutionar.md",
+      "word_count": 1402
+    },
+    {
+      "chapter_number": 94,
+      "title": "Conscientiously Study and Organise the Mass Struggles Bursting out against India’s Reactionary State",
+      "filename": "094-conscientiously-study-and-organise-the-mass-struggles-bursting-out-against-india.md",
+      "word_count": 2457
+    },
+    {
+      "chapter_number": 95,
+      "title": "Condemn Police Killings of Revolutionaries in Tamil Nadu and Andhra and Sum Them up",
+      "filename": "095-condemn-police-killings-of-revolutionaries-in-tamil-nadu-and-andhra-and-sum-them.md",
+      "word_count": 690
+    },
+    {
+      "chapter_number": 96,
+      "title": "Expose and Oppose the ‘National Security Ordinance’ and Such Other Fascist Laws",
+      "filename": "096-expose-and-oppose-the-national-security-ordinance-and-such-other-fascist-laws.md",
+      "word_count": 717
+    },
+    {
+      "chapter_number": 97,
+      "title": "Oppose the US Imperialist instigated Saddam Clique’s Attack on Iran",
+      "filename": "097-oppose-the-us-imperialist-instigated-saddam-cliques-attack-on-iran.md",
+      "word_count": 1138
+    },
+    {
+      "chapter_number": 98,
+      "title": "Zimbabwe Confirms: Whosoever Compromises with Imperialism Degenerates into an Imperialist Agent",
+      "filename": "098-zimbabwe-confirms-whosoever-compromises-with-imperialism-degenerates-into-an-imp.md",
+      "word_count": 526
+    },
+    {
+      "chapter_number": 99,
+      "title": "Chinese Revisionist Congress Ratifies Teng Revisionist General Line",
+      "filename": "099-chinese-revisionist-congress-ratifies-teng-revisionist-general-line.md",
+      "word_count": 258
+    },
+    {
+      "chapter_number": 100,
+      "title": "Teng Revisionist Clique’s Court Room Drama",
+      "filename": "100-teng-revisionist-cliques-court-room-drama.md",
+      "word_count": 244
+    },
+    {
+      "chapter_number": 101,
+      "title": "Crisis in Poland—a Crisis of International Revisionism",
+      "filename": "101-crisis-in-polanda-crisis-of-international-revisionism.md",
+      "word_count": 583
+    },
+    {
+      "chapter_number": 102,
+      "title": "Severe Shocks Shake the Kremlin Social Imperialist Clique",
+      "filename": "102-severe-shocks-shake-the-kremlin-social-imperialist-clique.md",
+      "word_count": 861
+    },
+    {
+      "chapter_number": 103,
+      "title": "Brezhnev Comes to Recruit Indira Clique as Its Fulltime Storm-trooper in South Asia",
+      "filename": "103-brezhnev-comes-to-recruit-indira-clique-as-its-fulltime-storm-trooper-in-south-a.md",
+      "word_count": 385
+    },
+    {
+      "chapter_number": 104,
+      "title": "In Commemoration of the Great October Socialist Revolution",
+      "filename": "104-in-commemoration-of-the-great-october-socialist-revolution.md",
+      "word_count": 322
+    },
+    {
+      "chapter_number": 105,
+      "title": "US Imperialism Tries to Organise Its Parliamentary Compradors as well as Puppet Army Commanders for Takeover",
+      "filename": "105-us-imperialism-tries-to-organise-its-parliamentary-compradors-as-well-as-puppet.md",
+      "word_count": 308
+    },
+    {
+      "chapter_number": 106,
+      "title": "US Imperialism Tries to Organise Its Parliamentary Compradors as well as Puppet Army Commanders for Takeover",
+      "filename": "106-us-imperialism-tries-to-organise-its-parliamentary-compradors-as-well-as-puppet.md",
+      "word_count": 523
+    },
+    {
+      "chapter_number": 107,
+      "title": "Sino-Vietnam and Sino-Russian Armed Border Clashes—Outcome of the Class Policy of Their Respective Ruling Classes",
+      "filename": "107-sino-vietnam-and-sino-russian-armed-border-clashesoutcome-of-the-class-policy-of.md",
+      "word_count": 366
+    },
+    {
+      "chapter_number": 108,
+      "title": "Under CPM’s ‘Progressive’ Rule Singing of Internationale Becomes a Crime",
+      "filename": "108-under-cpms-progressive-rule-singing-of-internationale-becomes-a-crime.md",
+      "word_count": 762
+    },
+    {
+      "chapter_number": 109,
+      "title": "A Comment on the Political Resolution of the Communist League (Trotskyite Group in India)",
+      "filename": "109-a-comment-on-the-political-resolution-of-the-communist-league-trotskyite-group-i.md",
+      "word_count": 1840
+    },
+    {
+      "chapter_number": 110,
+      "title": "A Comment on the Resolution of ‘Peoples War’ Group (or Seetharamiah Group)",
+      "filename": "110-a-comment-on-the-resolution-of-peoples-war-group-or-seetharamiah-group.md",
+      "word_count": 252
+    },
+    {
+      "chapter_number": 111,
+      "title": "A Comment on the Resolution of ‘Peoples War’ Group (or Seetharamiah Group)",
+      "filename": "111-a-comment-on-the-resolution-of-peoples-war-group-or-seetharamiah-group.md",
+      "word_count": 1235
+    },
+    {
+      "chapter_number": 112,
+      "title": "A Comment on the “Unity” Statement of Vinod Misra Clique",
+      "filename": "112-a-comment-on-the-unity-statement-of-vinod-misra-clique.md",
+      "word_count": 1163
+    },
+    {
+      "chapter_number": 113,
+      "title": "Renegade Pulla Reddy Clique’s New Bluff",
+      "filename": "113-renegade-pulla-reddy-cliques-new-bluff.md",
+      "word_count": 639
+    },
+    {
+      "chapter_number": 114,
+      "title": "A Comment on the Draft Programme of the UCCRI (ML) (Harbhajan Group)",
+      "filename": "114-a-comment-on-the-draft-programme-of-the-uccri-ml-harbhajan-group.md",
+      "word_count": 1613
+    },
+    {
+      "chapter_number": 115,
+      "title": "Wages, Surplus Value in Colonies and Machinery",
+      "filename": "115-wages-surplus-value-in-colonies-and-machinery.md",
+      "word_count": 1014
+    },
+    {
+      "chapter_number": 116,
+      "title": "The Marxist-Leninist Theory of Imperialism",
+      "filename": "116-the-marxist-leninist-theory-of-imperialism.md",
+      "word_count": 8524
+    },
+    {
+      "chapter_number": 117,
+      "title": "Annexures",
+      "filename": "117-annexures.md",
+      "word_count": 13
+    },
+    {
+      "chapter_number": 118,
+      "title": "On the Organisation and Structure of Communist Parties",
+      "filename": "118-on-the-organisation-and-structure-of-communist-parties.md",
+      "word_count": 14467
+    },
+    {
+      "chapter_number": 119,
+      "title": "Annexure 2",
+      "filename": "119-annexure-2.md",
+      "word_count": 18
+    },
+    {
+      "chapter_number": 120,
+      "title": "Mao Tse-tung Thought—an anti-Marxist Theory",
+      "filename": "120-mao-tse-tung-thoughtan-anti-marxist-theory.md",
+      "word_count": 17139
+    },
+    {
+      "chapter_number": 121,
+      "title": "Annexure 3",
+      "filename": "121-annexure-3.md",
+      "word_count": 1236
+    },
+    {
+      "chapter_number": 122,
+      "title": "Annexure 4",
+      "filename": "122-annexure-4.md",
+      "word_count": 11
+    },
+    {
+      "chapter_number": 123,
+      "title": "A Few More Facts about Russian Social Imperialism’s Loot of India",
+      "filename": "123-a-few-more-facts-about-russian-social-imperialisms-loot-of-india.md",
+      "word_count": 465
+    },
+    {
+      "chapter_number": 124,
+      "title": "Annexure 5",
+      "filename": "124-annexure-5.md",
+      "word_count": 11
+    },
+    {
+      "chapter_number": 125,
+      "title": "Opportunism of Comprador-Revisionist Bosses",
+      "filename": "125-opportunism-of-comprador-revisionist-bosses.md",
+      "word_count": 2039
+    },
+    {
+      "chapter_number": 126,
+      "title": "CPM’s Acrobatics",
+      "filename": "126-cpms-acrobatics.md",
+      "word_count": 554
+    },
+    {
+      "chapter_number": 127,
+      "title": "Joint Statement",
+      "filename": "127-joint-statement.md",
+      "word_count": 2590
+    },
+    {
+      "chapter_number": 128,
+      "title": "Facts Speak for Themselves",
+      "filename": "128-facts-speak-for-themselves.md",
+      "word_count": 666
+    },
+    {
+      "chapter_number": 129,
+      "title": "Extract from the “Review of the Past” (August 25, 1980)",
+      "filename": "129-extract-from-the-review-of-the-past-august-25-1980.md",
+      "word_count": 199
+    },
+    {
+      "chapter_number": 130,
+      "title": "Joint Statement",
+      "filename": "130-joint-statement.md",
+      "word_count": 126
+    },
+    {
+      "chapter_number": 131,
+      "title": "The Political Situation in India and Our Tasks",
+      "filename": "131-the-political-situation-in-india-and-our-tasks.md",
+      "word_count": 1776
+    },
+    {
+      "chapter_number": 132,
+      "title": "Unite We Shall",
+      "filename": "132-unite-we-shall.md",
+      "word_count": 1400
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

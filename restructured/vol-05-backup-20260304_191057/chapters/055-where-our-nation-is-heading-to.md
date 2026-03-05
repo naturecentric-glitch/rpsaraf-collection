@@ -1,0 +1,76 @@
+## Where Our Nation is Heading to?
+(This Paper was presented in a Seminar organised by the Institute of Objective Studies, New Delhi, December 22, 1990)
+
+(1) Chaos in the political process, mess in the economic process, manipulation in the cultural process and inconsistency in the external process—this is the sum total of our national process today. There may be differences of emphasis, here or there. But everybody is distressed at the way things are moving in our country.
+
+(2) This distressing situation has not arisen all of a sudden. It is the product of a series of developments of the past many years.
+
+(3) As a matter of fact, things began to go wrong from the very beginning of our post-1947 national process. Thus, it was under J.L. Nehru’s premiership (1947-64) that the Mahalnobis Commission was appointed in 1964 to investigate as to why did our socialist planning during 1951 to 1963 lead to the poor becoming poorer and the rich richer. It was also under Nehru’s premiership that a National Integration Council was set up in 1961 to counter the increasing communal, casteist and regional trends in the country. Again, it was under Nehru’s premiership that the cases of high level corruption—e.g., jeep scandal involving Krishna Menon and numerous charges of corruption against Partap Singh Kairon, Bakshi Gulam Mohammad and Biju Patnaik—began to be kept under the carpet. Further, it was under Nehru’s premiership that the Congress almost turned into a yes-men organisation. More, it was under Nehru’s premiership that, after the 1962 Sino-Indian border war, our external policy became a bi-aligned foreign policy. Lal Bahadur Shastri’s short-lived rule (1964-66) was mainly dominated by low economic growth, food shortages and the 1965 Indo-Pak war. Indira Gandhi’s first authoritarian term (1966 to 1977) accentuated all the inherited problems, resulting in the 1975-77 internal emergency. The Morarji Desai government (1977-79), despite certain new initiatives, collapsed midstream due to its infighting. The Charan Singh ministry (1979-80) was only a makeshift arrangement, remarkable for over 20% rate of inflation. The second term of Indira Gandhi (1980-84) saw the emergence of secessionism in Kashmir, Punjab and Assam alongside the worsening economic position. During the regimes of Rajiv Gandhi (1984-89) and V.P. Singh (1989-90), the matters came to a head.
+
+(4) Today, the country stands divided as never before. Communalism is running havoc all over the country. In its current butchery (October-December 1990), nearly 1,000 lives had been lost, thousands injured and property worth crores of rupees destroyed. Previous to it, caste based reservation conflict has caused about 170 self-immolations by our youngsters, resulting in the loss of about 70 budding lives. Militancy in Kashmir, Punjab and Assam has already assumed a threatening posture. The public security problem has come to such a pass where, on an average, 40 human lives are being daily lost due to violence. Now, it has become impossible even for the Prime Minister to move within his den without commando protection. The official expenditure on the security of Prime Minister alone has risen to Rs 1.3 crore per day, i.e., about Rs 5.5 lakh per hour. Almost all VIPs had come to lead their personal and social lives under the benevolent care of the security personnel. Thus, the entire political process is engulfed by disorder.
+
+(5) Today, our economy has sunk into a morass. The resources crunch has assumed serious proportions. The outlay on defence, interest payments and subsidies has reached a saturation point. Inflation has at last stretched out to double digits and is expected to cross 12% by the year end. However, the crisis of the hour is the balance of payments problem, with the foreign exchange reserves touching the rock bottom, hardly able to meet even a month’s import bill. The rise in unproductive expenditure and loss in import-export trade is raising higher and higher the yearly budget deficits and the external and internal debts. Unemployment and poverty are rising with alarming speed.
+
+(6) Today, our cultural norms have subsided to the lowest ebb. Corruption has become a way of life, while honesty has turned into the worst policy. Criminalisation of politics has gained a new momentum. Manoeuvring and manipulation have come to be the common norms for the top power brokers. Money laundering by fair means or foul has become the single most objective of all sorts of life.
+
+(7) Today, the international rating of India has gone down due to
+
+collapsed midstream due to its infighting. The Charan Singh ministry (1979-80) was only a makeshift arrangement, remarkable for over 20% rate of inflation. The second term of Indira Gandhi (1980-84) saw the emergence of secessionism in Kashmir, Punjab and Assam alongside the worsening economic position. During the regimes of Rajiv Gandhi (1984-89) and V.P. Singh (1989-90), the matters came to a head.
+
+(4) Today, the country stands divided as never before. Communalism is running havoc all over the country. In its current butchery (October-December 1990), nearly 1,000 lives had been lost, thousands injured and property worth crores of rupees destroyed. Previous to it, caste based reservation conflict has caused about 170 self-immolations by our youngsters, resulting in the loss of about 70 budding lives. Militancy in Kashmir, Punjab and Assam has already assumed a threatening posture. The public security problem has come to such a pass where, on an average, 40 human lives are being daily lost due to violence. Now, it has become impossible even for the Prime Minister to move within his den without commando protection. The official expenditure on the security of Prime Minister alone has risen to Rs 1.3 crore per day, i.e., about Rs 5.5 lakh per hour. Almost all VIPs had come to lead their personal and social lives under the benevolent care of the security personnel. Thus, the entire political process is engulfed by disorder.
+
+(5) Today, our economy has sunk into a morass. The resources crunch has assumed serious proportions. The outlay on defence, interest payments and subsidies has reached a saturation point. Inflation has at last stretched out to double digits and is expected to cross 12% by the year end. However, the crisis of the hour is the balance of payments problem, with the foreign exchange reserves touching the rock bottom, hardly able to meet even a month’s import bill. The rise in unproductive expenditure and loss in import-export trade is raising higher and higher the yearly budget deficits and the external and internal debts. Unemployment and poverty are rising with alarming speed.
+
+(6) Today, our cultural norms have subsided to the lowest ebb. Corruption has become a way of life, while honesty has turned into the worst policy. Criminalisation of politics has gained a new momentum. Manoeuvring and manipulation have come to be the common norms for the top power brokers. Money laundering by fair means or foul has become the single most objective of all sorts of life.
+
+(7) Today, the international rating of India has gone down due to its inconsistent policy abroad and poor performance at home.
+
+(8) Obviously, the challenges facing the country are most daunting. But, still they are surmountable, provided we are able to properly sort out their underlying and immediate causes.
+
+(9) The current theories about the origin of our ongoing crisis are varied. The Congress holds that the crisis is the outcome of V.P. Singh government’s opportunist line of unity with the Left Parties, on the one hand, and with the BJP, on the other. The Janata Dal considers that basically it is a product of Rajiv government’s policies, while in the short run it is the result of BJP’s communal offensive on the Ayodhya dispute. The BJP thinks that it is the outcome of the pro-minority secularism, upheld by the Congress-I, Janata Dal and the Left Parties. The Left Parties make the BJP the villain of piece, with the Congress in a supplementary role. And so on.
+
+(10) However, all these theories misrepresent reality in one form or another. The Congress theory covers up the fact that the ongoing crisis did originate around 1981 and was finally bequeathed by the Rajiv government to its successor. The Janata Dal theory conceals the fact that the V.P. Singh government, instead of sorting out a single inherited problem, did further worsen the crisis by generating new troubles, e.g., the caste conflict, Hindi-English controversy, rural-urban divide, etc. The BJP theory gives a false account of Congress, Janata Dal and Left Parties’ secularism which is based on the appeasement of all sorts of religious fundamentalisms (sarva dharma samabhava), particularly the majoritarian. The Left Parties’ theory of apportioning the principal blame on the BJP and secondly on the Congress hides the fact of their tacit collusion with the BJP during Janata Dal’s 11 month rule and their clandestine support to all sorts of Congress governments in the past.
+
+(11) None of these theories commands any influence among the majority of our people. They have become disenchanted with the unprincipled alliances (devoid of any programmatic basis) between different parties, such as between the Janata Dal, the BJP and the Left Parties, between the Congress and Janata Dal (S), etc. They are fed up with the political manoeuvres and manipulations of the top politicians who say one thing and do the other. But since they have no meaningful option other than the said four political schools, they had to make a choice out of them.
+
+(12) The failure of the second non-Congress experiment at the centre (the first having been the 1977-79 Janata Party rule) has provided an opportunity to the Congress to pose itself as the only stable force of managing India and thus to put a lid on all its past acts of omission and commission. The Janata Dal is trying to refurbish its image by falsely preaching that it was voted out of power because of its adherence to the principles of secularism and social justice. The BJP is dishing out the propaganda that only its positive secularism can pull India out of the crisis. The Left Parties go on selling the Janata Dal brand of caste based social justice and revivalist secularism.
+
+(13) The evidence points out that the underlying cause of our ongoing crisis rests in the Nehruvian model—a model characterised by revivalism in ideology, centralism in politics, bureaucratism in economy, opportunist norms in culture and hegemonism in external and defence matters, which, on the one hand, stresses traditionalism in ideology and, on the other, emphasises Westernism in material and institutional development. The immediate cause lies in the mismanagement of the Rajiv government, the confrontationalist line of the V.P. Singh rule and the Hindu nationalism of the BJP.
+
+(14) True, all the countries, according to their given conditions, are at present undergoing changes in their priorities and emphasises at varying costs, as required by the transformation of our old world of separate countries into a new world of interdependent countries. But such a change in our country is taking a negative turn, with very high charges.
+
+(15) The time is running out. If the ongoing crisis is not halted and reversed in time, it would lead to a catastrophe.
+
+(16) In the present day democratic system, an enlightened public opinion is the sole guarantee against the eruption of a grave crisis. But, despite political sagacity, our masses are often influenced by the utilitarian, communal and casteist theories which are being fully exploited by various types of power brokers. In the absence of a fully enlightened public opinion in our country, the main responsibility of resolving the crisis devolves on the democratic forces. The need of the hour is that all democratic forces, which today are divided into various sects, come together, establish their own agenda and then work for its implementation confidently. Our nation at this juncture would be well served by taking the following initiatives.
+
+### Immediate
+
+(A) To resolve the Kashmir and Punjab problems through dialogue with all relevant groups, including the militants, on the basis of granting a meaningful autonomy to these two states (as envisaged in the 1950 and 1952 Delhi-Kashmir agreements). Also to assure the Kashmiris that if Pakistan agrees to the proposal for establishing an Indo-Pak confederation, then an autonomous Kashmir along with defence would constitute the two subjects to be managed by the confederal structure.
+
+(B) To handle the Assam problem through talks by ensuring autonomy to that state.
+
+(C) To tackle the Ram Janambhumi-Babri Masjid dispute, firstly, through mutual talks between the contending parties, secondly, through the judicial verdict, and, thirdly, by holding a referendum on the question whether India is to be a theocratic or a secular state (a state not linked with any religion or caste and committed to protect all religious or ethnic institutions as they did exist in 1947).
+
+(D) To solve the issue of job reservation for OBCs through the criterion of poverty line, while retaining the present 22.5 total job reservation quota for the SCs and STs.
+
+(E) To halt the price rise by decreasing the money supply and proper management of essential supplies with the aid of existing laws.
+
+(F) To improve the position of our exports through further liberalisation and efficient economic management.
+
+### Long-Term
+
+(G) Ideologically: India to uphold an internationalist or rational humanist approach.
+
+(H) Politically: India, in the first place, to be a secular state having no link with any religion or caste, secondly, it is to be a genuine federal union, i.e., a union of states with a centre having only four subjects, viz., currency, foreign affairs, defence and communications, along with residuary powers.
+
+(I) Economically: Indian economy to be made efficient and competitive by linking it to the global market and capital.
+
+(J) Culturally: Indian education, arts and literature to cultivate an internationalist orientation and good norms of behaviour.
+
+(K) Foreign and defence matters: India to have friendly relations with all the neighbours. Disputes with Pakistan, including Kashmir, to be amicably settled and the border problem with China to be properly resolved and, thereafter, to curtail the defence expenditure by 50%. Also, India to propose to Pakistan the setting up of an Indo-Pak confederation on an equal basis with defence and an autonomous Kashmir as the two confederal subjects. Further, India to suggest to the SAARC members the formation of a common market.
+
+(17) We have often made serious errors in judging phenomena. In the 1970s, Indira was hailed as the incarnate of India. In 1985, Rajiv was greeted as the messiah of a new social order. In 1989, V.P. Singh was praised as the only saviour of our nation. All these errors of judgement had flowed from our one-sided approach of viewing only words and not deeds.
+
+(18) Only a realistic approach of seeing things in their real forms can enable us to overcome the formidable national challenges and meet the spirit of our times—the spirit of internationalism or rational humanism
+
+19.12.1990

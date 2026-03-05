@@ -28,645 +28,614 @@ Transform the 13-volume collected works of philosopher R.P. Saraf into a fully s
 
 ---
 
-## Phase 1: Content Extraction & Indexing (Weeks 1–3)
+## Progress Summary (as of March 3, 2026)
 
-### 1.1 PDF Text Extraction Pipeline
-- **Tool:** PyMuPDF (fitz) — best quality for structured text extraction
-- **Fallback:** pdftotext (poppler) for OCR-heavy pages, Tesseract for scanned images
-- Extract text preserving:
-  - Chapter/article boundaries
-  - Headings and subheadings
-  - Page numbers mapped to original PDF pages
-  - Footnotes and references
-- **Output:** Structured JSON/Markdown per volume → per chapter → per section
+| Area | Status | Details |
+|------|--------|--------|
+| PDF Text Extraction | **COMPLETE** | All 13 volumes extracted (vol-12 is cover-only) |
+| Content Structuring | **COMPLETE** | ~1,547 chapters across all volumes, metadata.json + pages.json per volume |
+| Master Index | **COMPLETE** | 6,409 pages, 2,309,517 words indexed |
+| Paragraph Index | **COMPLETE** | 44,753 paragraphs indexed with unique IDs |
+| Topic Index | **COMPLETE** | Keyword-based topic mapping (e.g. humanism: 503 paragraphs) |
+| Vector Embeddings | **COMPLETE** | ChromaDB with 136 MB database, 2 collections |
+| Unified Backend (app.py) | **FUNCTIONAL** | ~1,930-line FastAPI app with Gemini LLM, search, RAG Q&A, audio, translations, presentations, restructuring, tunnel |
+| Frontend (Static SPA) | **FUNCTIONAL** | 2,680-line single-page app with mobile-optimized UX, restructured volume badges, enhanced stats |
+| Text Restructuring | **7/13 COMPLETE** | Vol-01 (145 ch), Vol-03 (93 ch), Vol-04 (104 ch), Vol-05 (73 ch), Vol-06 (105 ch), Vol-11 (76 ch), Vol-12 (1 ch). Vol-02 actively restructuring (38+ chunks cached). Vols 07–10,13 have partial chunks |
+| Translations | **IN PROGRESS** | 3,208 translated chapter files across 12 languages. Vol-01+03 fully translated (12 langs × 145+93 chapters). Hindi vol-04/05/06 in progress. Auto-translating restructured volumes only |
+| Saved Indexes | **IN PROGRESS** | Vol-01 (71K) + Vol-02 (57K) generated |
+| Summaries | **MINIMAL** | Vol-01 only (8.3K) |
+| Presentations | **WORKING** | 2 AI-generated presentations saved |
+| Audio Generation | **WORKING** | 12+ MP3 files via edge-tts (on-demand per chapter, supports 20 languages) |
+| Cloudflare Tunnel | **CONFIGURED** | Cloudflared binary with start/stop/status API endpoints and UI toggle |
 
-### 1.2 Content Structuring & Metadata
-- Parse tables of contents (if present) to identify individual articles/essays
-- Create a master index:
-  - `article_id`, `title`, `volume`, `start_page`, `end_page`, `date_written`, `topics[]`, `summary`
-- Manual curation pass to verify auto-detected boundaries
-- Tag each article with categories: Philosophy, Politics, Society, Economics, Culture, Kashmir, India, etc.
-
-### 1.3 Search Index
-- **Full-text search:** Elasticsearch or Meilisearch (lightweight, fast, typo-tolerant)
-- **Semantic search:** Vector embeddings via OpenAI `text-embedding-3-small` or open-source `all-MiniLM-L6-v2`
-- **Vector store:** ChromaDB (local) or Pinecone/Weaviate (cloud)
-- Index at paragraph level for precise retrieval
-
-### Deliverables
-- [ ] Extracted text for all 13 volumes in structured format
-- [ ] Master content index (JSON + SQLite database)
-- [ ] Full-text search index
-- [ ] Vector embeddings for all paragraphs
+### Changes Since Feb 23
+- **Text Restructuring:** Went from 1 complete volume → 7 complete volumes (01, 03, 04, 05, 06, 11, 12). Vol-02 actively processing (38+ chunks cached)
+- **Translations:** Went from 654 files → 3,208 files. Vol-01 + Vol-03 fully translated to all 12 tier-1 languages. Hindi vol-04/05/06, Nepali vol-05/06 translated
+- **UI Enhancements:** Volume cards now show RESTRUCTURED/ORIGINAL badges. Stats display restructured count + audio files. Restructured volumes show article counts and restructured word counts
+- **Backend Fixes:** Translation reader now correctly uses restructured filenames. Audio generation endpoint fixed for restructured volumes. Volume list API returns restructured metadata
+- **Code Quality:** Priority queue for restructuring, `_process_one_volume()` extracted, improved retry logic
 
 ---
 
-## Phase 2: Core Application Backend (Weeks 3–6)
+## Technical Architecture
 
-### 2.1 Tech Stack
-| Layer | Technology |
-|-------|-----------|
-| Backend API | **FastAPI** (Python) |
-| Database | **PostgreSQL** + pgvector extension |
-| Search | **Meilisearch** (full-text) + **ChromaDB** (semantic) |
-| Cache | **Redis** |
-| Task Queue | **Celery** + Redis broker |
-| Auth | JWT + OAuth2 (Google, GitHub) |
-| Storage | Local filesystem / S3-compatible (MinIO) |
+### LLM Model Strategy
 
-### 2.2 API Modules
+All AI tasks now use a single model: **`gemini-3-flash-preview`** (Google Gemini).
 
-#### Reading & Browsing
-```
-GET  /api/volumes                    — List all volumes
-GET  /api/volumes/{id}               — Volume detail + table of contents
-GET  /api/volumes/{id}/chapters      — Chapters in a volume
-GET  /api/articles/{id}              — Full article text
-GET  /api/articles/{id}/pdf          — Original PDF page range
-GET  /api/browse/topics              — Browse by topic
-GET  /api/browse/timeline            — Browse chronologically
-```
+| Task | Model | Rationale |
+|------|-------|-----------|
+| Q&A (RAG) | gemini-3-flash-preview | Fast, good quality, free tier |
+| Text Restructuring | gemini-3-flash-preview | Reliable, 97-99% word retention |
+| Translations | gemini-3-flash-preview | Works well, ~30s per chapter |
+| Summaries | gemini-3-flash-preview | Consistent quality |
+| Presentations | gemini-3-flash-preview | Good formatting |
 
-#### Search & Discovery
-```
-GET  /api/search?q=...&type=fulltext    — Full-text search
-GET  /api/search?q=...&type=semantic    — AI semantic search
-GET  /api/search/similar/{article_id}   — Find similar articles
-POST /api/extract                        — Extract articles matching NL query
+**Models evaluated and rejected:**
+- `gemini-2.5-flash` — Deprecated from project per user requirement. All output rolled back.
+- `gemini-3.1-pro-preview` — Returns 500 Internal errors intermittently
+- `gemini-3-pro-preview` — 429 quota exhausted on free tier
+- `gemini-3-flash` — Does not exist (404)
+
+### API Key Configuration
+
+```env
+GOOGLE_API_KEY=<key>       # Google AI Studio API key
+AI_MODEL=gemini-3-flash-preview  # Can be overridden via env
 ```
 
-#### Q&A System (RAG — Retrieval-Augmented Generation)
-```
-POST /api/qa/ask                — Ask a question, get answer with citations
-GET  /api/qa/history            — Past Q&A sessions
-POST /api/qa/follow-up          — Follow-up question in context
-POST /api/qa/fact-check         — Verify a claim against the texts
-```
+The `RESTRUCTURE_MODEL` and `TRANSLATE_MODEL` are hardcoded to `gemini-3-flash-preview` in `app.py`.
 
-#### Knowledge Management & Updates
-```
-POST /api/knowledge/update      — Add new fact/annotation
-GET  /api/knowledge/annotations — View all annotations
-PUT  /api/knowledge/correct     — Correct/update existing fact
-GET  /api/knowledge/changelog   — Audit trail of updates
-```
+### Resilience & Reliability
 
-#### Presentations
-```
-POST /api/presentations/generate  — Generate slide deck on a topic
-GET  /api/presentations/{id}      — Retrieve generated presentation
-GET  /api/presentations/{id}/pdf  — Download as PDF
-GET  /api/presentations/{id}/pptx — Download as PPTX
-```
+| Feature | Implementation | Details |
+|---------|---------------|---------|
+| HTTP Timeout | 90 seconds | Fail fast on hung API calls |
+| Retry Strategy | Linear backoff: 5s, 10s, 15s, 20s, 25s, 30s | Max 6 retries per call |
+| Chunk Caching | `.chunks/` directory per volume | Survives server restarts |
+| Word Retention Check | `_word_retention_score()` | Measures % of original unique words preserved, min 80% threshold |
+| Cached Chunk Validation | Retention >= 75% required | Reprocesses low-quality cached chunks |
+| Translation Skip Logic | Compares file count vs metadata.json | Only translates missing chapters |
+| Auto-restart Translation | Continuous loop with 120s re-check | Picks up new restructured volumes automatically |
+| Server Mode | `--no-reload` | Prevents file changes from killing background threads |
 
-#### Collections
-```
-GET  /api/collections              — List curated collections
-GET  /api/collections/{id}         — Collection detail + articles
-POST /api/collections/generate     — Auto-generate collection by topic
-POST /api/collections/custom       — Create custom collection
-```
+### Common API Errors Encountered
 
-#### Translations
-```
-POST /api/translate/article/{id}   — Translate article to target language
-GET  /api/translate/languages      — Supported languages
-GET  /api/translate/status/{job}   — Translation job status
-```
-
-#### Audio
-```
-POST /api/audio/generate/{article_id}  — Generate audiobook for article
-GET  /api/audio/stream/{article_id}    — Stream audio
-GET  /api/audio/download/{article_id}  — Download audio file
-GET  /api/audio/playlist/volume/{id}   — Playlist for entire volume
-```
-
-### 2.3 RAG (Retrieval-Augmented Generation) Pipeline
-1. User query → embed with same model
-2. Retrieve top-k relevant paragraphs from vector store
-3. Re-rank with cross-encoder
-4. Construct prompt with retrieved context + system instructions
-5. Generate answer via LLM (GPT-4o / Claude / Llama 3)
-6. Return answer + source citations (volume, page, article)
-
-### 2.4 Fact Update Mechanism
-- **Knowledge Graph:** Store extracted facts as triples (subject, predicate, object)
-- **Versioning:** Every fact update creates a new version, old version archived
-- **Conflict Detection:** When new data contradicts existing facts, flag for review
-- **Sources:** Each fact linked to source paragraph(s) + external references
-- **Admin Review:** Approval workflow for fact corrections
+| Error | Cause | Mitigation |
+|-------|-------|------------|
+| 504 DEADLINE_EXCEEDED | Gemini server overload | 90s timeout + 6 retries with linear backoff |
+| 500 INTERNAL | Model instability (gemini-3.1-pro-preview) | Switched to gemini-3-flash-preview |
+| 429 RESOURCE_EXHAUSTED | Quota limit (gemini-3-pro-preview) | Use flash model instead |
+| 400 API_KEY_INVALID | Expired or propagating key | Retry or use backup key |
+| Read operation timed out | Network/server timeout | httpx timeout at 90s triggers retry |
 
 ---
 
-## Phase 3: Frontend Application (Weeks 5–9)
+## Phase 1: Content Extraction & Indexing — COMPLETE
 
-### 3.1 Tech Stack
-| Layer | Technology |
-|-------|-----------|
-| Framework | **Next.js 14** (App Router) |
-| UI Library | **shadcn/ui** + Tailwind CSS |
-| State | **Zustand** or React Query |
-| PDF Viewer | **react-pdf** or **PDF.js** |
-| Audio Player | Custom HTML5 player component |
-| Rich Text | **TipTap** editor for annotations |
-| Charts | **Recharts** for analytics |
+### 1.1 PDF Text Extraction Pipeline — DONE
+- **Tool:** PyMuPDF (fitz) — used via `scripts/extract_pdfs.py` (349 lines)
+- Extract text preserving chapter/article boundaries, headings, page numbers
+- **Output:** Structured JSON/Markdown per volume, per chapter
+- **Result:** All 13 volumes extracted. ~1,547 chapters total. Vol-12 is cover-only.
 
-### 3.2 Pages & Features
+| Volume | Chapters | full-text.md Size |
+|--------|----------|-------------------|
+| vol-01 | 181 | 1.4 MB |
+| vol-02 | 286 | 1.2 MB |
+| vol-03 | 445 | 1.5 MB |
+| vol-04 | 23 | 1.3 MB |
+| vol-05 | 87 | 1.4 MB |
+| vol-06 | 57 | 1.3 MB |
+| vol-07 | 98 | 1.1 MB |
+| vol-08 | 30 | 986 KB |
+| vol-09 | 67 | 1.3 MB |
+| vol-10 | 76 | 1.4 MB |
+| vol-11 | 94 | 1.1 MB |
+| vol-12 | 2 | 1.7 KB (cover only) |
+| vol-13 | 101 | 962 KB |
 
-#### Home / Dashboard
-- Search bar (full-text + semantic toggle)
-- Featured collections
-- Recently viewed articles
-- "Ask R.P. Saraf" Q&A widget
-- Quick stats (volumes, articles, topics)
+### 1.2 Content Structuring & Metadata — DONE
+- Master index: `index/master-index.json` — 6,409 pages, 2,309,517 words
+- Topic index: `index/topics.json` — keyword groups with paragraph IDs
+- Paragraph index: `index/paragraphs.json` — 44,753 paragraphs
 
-#### Library / Browse
-- Volume grid with covers
-- Table of contents per volume
-- Filter by: topic, date, volume, keyword
-- Sort by: relevance, chronological, volume order
-
-#### Reader View
-- Clean, readable typography
-- Side-by-side: original PDF page + extracted text
-- Highlight & annotate
-- Bookmark articles
-- Share quotes
-- "Read aloud" button → plays audio
-- Font size, theme (light/dark/sepia)
-
-#### Search Results
-- Tabbed: Full-text / Semantic / Similar
-- Highlighted matches in context
-- Faceted filters (volume, topic, date range)
-- "Did you mean?" suggestions
-
-#### Q&A Interface
-- Chat-style interface
-- Source citations displayed inline with links to original text
-- Follow-up questions
-- Save/share conversations
-- Rate answers (thumbs up/down)
-
-#### Presentation Builder
-- Select a topic or ask in natural language
-- AI generates slide outline
-- Edit slides, reorder, add/remove
-- Export to PDF / PPTX / Google Slides
-- Themes and templates
-
-#### Collections
-- Pre-built thematic collections:
-  - Philosophy of Humanism
-  - Kashmir Question
-  - Indian Democracy & Politics
-  - Economic Thought
-  - Social Justice & Equality
-  - Cultural Analysis
-  - International Relations
-  - Science & Rationalism
-- User-created collections
-- AI-suggested collections based on reading history
-
-#### Translations
-- Language selector per article
-- Side-by-side original + translation
-- Supported languages (initial set):
-  - Hindi, Urdu, Kashmiri, Dogri (regional)
-  - Spanish, French, German, Portuguese (European)
-  - Arabic, Persian (Middle Eastern)
-  - Chinese (Mandarin), Japanese, Korean (East Asian)
-  - Russian, Turkish (Eurasian)
-
-#### Audiobook Player
-- Chapter-by-chapter playback
-- Speed control (0.5x – 3x)
-- Sleep timer
-- Offline download
-- Background playback
-- Playlist by volume or collection
-
-#### Admin Panel
-- Content management (edit metadata, fix OCR errors)
-- Fact update/approval workflow
-- Analytics dashboard (popular articles, searches, Q&A topics)
-- User management
-- Translation management
-- Audio generation queue
+### 1.3 Vector Embeddings — DONE
+- ChromaDB (local) at `data/chromadb/` — 153 MB, 2 collections
+- Indexed at paragraph level with unique IDs (`p-000000` through `p-011000+`)
 
 ---
 
-## Phase 4: AI & Intelligence Layer (Weeks 6–10)
+## Phase 2: Text Restructuring (LLM-Powered) — IN PROGRESS
 
-### 4.1 Natural Language Article Extraction
-- User describes what they want: *"Find all articles where Saraf discusses the relationship between democracy and secularism"*
-- System: semantic search → re-rank → extract matching articles
-- Return curated list with relevance scores and key excerpts
+### Problem
+PDF extraction produces text with hard line breaks at ~65 characters, broken sentences across page boundaries, stray page headers/footers, and no heading markup. This makes reading and translation poor quality.
 
-### 4.2 Smart Summarization
-- Auto-generate summaries at multiple levels:
-  - One-line (tweet-length)
-  - Paragraph summary
-  - Detailed summary with key arguments
-- Per article, per chapter, per volume, per topic
+### Solution: Gemini-Powered Restructuring
+Each volume's full text is split into ~3,000-word chunks and sent to `gemini-3-flash-preview` with instructions to:
+1. Join lines within paragraphs into flowing text
+2. Remove page headers/footers and stray page numbers
+3. Fix broken sentences at page boundaries
+4. Mark essay/article titles with `## (h2)` and section headings with `### (h3)`
+5. **Keep EVERY word of actual content** — no summarization
 
-### 4.3 Concept Mapping
-- Extract key concepts and their relationships
-- Build an interactive knowledge graph visualization
-- Show how ideas connect across volumes and time periods
+### Word Retention Quality Assurance
+A custom `_word_retention_score()` function compares unique words (>2 chars) between original and output:
+- **Minimum threshold:** 80% retention required to pass
+- **Up to 3 attempts** with progressively lower temperature if retention is low
+- **Cached chunks validated:** Old cached chunks below 75% retention are automatically re-processed
+- **Actual results:** 97-99% retention consistently across all processed chunks
 
-### 4.4 Timeline of Ideas
-- Map articles to historical timeline
-- Show evolution of Saraf's thinking on specific topics
-- Correlate with historical events
+### Current Progress
 
-### 4.5 Comparative Analysis
-- Compare Saraf's views with other philosophers
-- Identify influences and intellectual lineage
-- Generate "Saraf vs. X on topic Y" analyses
+| Volume | Words | Chapters | Status |
+|--------|-------|----------|--------|
+| Vol 1 | 233,238 | 145 | **COMPLETE** |
+| Vol 2 | 190,141 | — | IN PROGRESS (38+ chunks cached, actively processing) |
+| Vol 3 | 246,369 | 93 | **COMPLETE** |
+| Vol 4 | 215,566 | 104 | **COMPLETE** |
+| Vol 5 | 235,744 | 73 | **COMPLETE** |
+| Vol 6 | 222,379 | 105 | **COMPLETE** |
+| Vol 7 | ~170K | — | PARTIAL (7 chunks cached) |
+| Vol 8 | ~156K | — | PARTIAL (4 chunks cached) |
+| Vol 9 | ~198K | — | PARTIAL (1 chunk cached) |
+| Vol 10 | ~212K | — | PARTIAL (9 chunks cached) |
+| Vol 11 | 177,113 | 76 | **COMPLETE** |
+| Vol 12 | 235 | 1 | **COMPLETE** (cover only) |
+| Vol 13 | ~142K | — | PARTIAL (24 chunks cached) |
 
-### 4.6 Citation Manager
-- Auto-generate citations in multiple formats (APA, MLA, Chicago)
-- Export to Zotero, Mendeley, BibTeX
+### Output Structure
+After restructuring completes for a volume:
+```
+restructured/vol-XX/
+  full-text.md          # Complete restructured text
+  metadata.json         # Chapter list with word counts
+  chapters/             # Individual chapter files
+    001-title-slug.md
+    002-title-slug.md
+    ...
+  .chunks/              # Temporary checkpoints (deleted after completion)
+```
+
+**Estimated time:** ~30-90s per chunk (depending on API load), ~45 min per volume. All 13 volumes: ~10 hours.
 
 ---
 
-## Phase 5: Audio Book Production (Weeks 8–14)
+## Phase 3: Translation Pipeline — IN PROGRESS (Waiting for Restructuring)
 
-### 5.1 Text-to-Speech Strategy
+### Strategy
+Translations operate on **restructured text only** (not raw extracted text) for much higher quality output.
 
-| Approach | Quality | Cost | Speed |
-|----------|---------|------|-------|
-| **AI TTS (ElevenLabs / Azure Neural)** | Excellent | ~$0.30/1K chars | Fast |
-| **OpenAI TTS** | Very Good | ~$0.015/1K chars | Fast |
-| **Edge TTS (Free)** | Good | Free | Fast |
-| **Coqui/XTTS (Self-hosted)** | Good | Infrastructure only | Medium |
-| **Professional Narrator** | Best | $200–400/hr | Slow |
+### Translation Engine
+- **Model:** `gemini-3-flash-preview` via `translate_chapter_text()` function
+- **Chunking:** Chapters >20,000 chars are split at paragraph boundaries
+- **Rate:** ~30 seconds per chapter translation
+- **Retry:** 3 chapter-level retries with 30s/60s cooldown
+- **Skip logic:** Existing translations are preserved (checks file existence)
+- **Auto-start:** Background thread continuously loops, checking for new restructured volumes
 
-### 5.2 Recommended Approach: Hybrid
-1. **Phase A:** Generate all audiobooks with OpenAI TTS (`tts-1-hd`, `alloy` or `onyx` voice) — cost-effective, good quality
-2. **Phase B:** Commission professional narration for the most popular/important volumes
-3. **Phase C:** Generate multi-lingual audio using ElevenLabs multilingual voices
+### Tier 1 Languages (12 Indian Languages — Auto-Translated)
 
-### 5.3 Audio Production Pipeline
+| Language | Code | Native | Priority |
+|----------|------|--------|----------|
+| Hindi | hi | हिन्दी | Highest |
+| Nepali | ne | नेपाली | High |
+| Urdu | ur | اردو | High |
+| Bengali | bn | বাংলা | High |
+| Telugu | te | తెలుగు | High |
+| Marathi | mr | मराठी | High |
+| Tamil | ta | தமிழ் | High |
+| Gujarati | gu | ગુજરાતી | Medium |
+| Kannada | kn | ಕನ್ನಡ | Medium |
+| Malayalam | ml | മലയാളം | Medium |
+| Punjabi | pa | ਪੰਜਾਬੀ | Medium |
+| Sinhala | si | සිංහල | Medium |
+
+### Translation Status
+All translations use `gemini-3-flash-preview` and operate on **restructured volumes only**.
+
+**Completed:** Vol-01 (145 chapters) and Vol-03 (93 chapters) are fully translated into all 12 tier-1 languages.
+
+**In Progress (as of March 3, 2026):**
+- Hindi: Vol-04 actively translating (3/104 chapters)
+- Auto-translate continues for all restructured volumes (vols 01, 03, 04, 05, 06, 11, 12)
+
+**Translation file count by language-volume:**
+- 12 languages × Vol-01 (145 each) = 1,740 files
+- 12 languages × Vol-03 (93 each) = 1,116 files  
+- Hindi Vol-04 (104), Vol-05 (73), Vol-06 (105) + Nepali Vol-05 (73), Vol-06 (100) = partial
+- **Total: 3,208 translated chapter files**
+
+**Estimated time per volume per language:** ~30s per chapter
+**Total to fully translate all 7 restructured volumes × 12 languages:** ~60 hours
+
+### Additional Supported Languages (On-Demand via UI)
+The platform supports 28 total languages (17 Indian + 11 world) for on-demand translation via the UI. Additional languages include: Kashmiri, Dogri, Spanish, French, German, Portuguese, Arabic, Chinese, Japanese, Korean, Russian, Turkish, Persian.
+
+### Output Structure
 ```
-Text → Pre-processing (clean artifacts, expand abbreviations)
-     → Chunking (by chapter/section, max ~4000 chars)
-     → TTS Generation (parallel processing)
-     → Post-processing (normalize volume, add pauses between sections)
-     → Chapter assembly (concatenate chunks)
-     → Metadata tagging (ID3 tags: title, author, chapter, album art)
-     → Quality review (spot-check samples)
-     → Publishing (MP3 + M4B audiobook format)
-```
-
-### 5.4 Audio Features
-- Chapter markers for navigation
-- Volume cover art as album artwork
-- RSS feed for podcast-style consumption
-- Integration with podcast apps (Apple Podcasts, Spotify via RSS)
-
-### 5.5 Estimated Costs (AI TTS)
-- Assuming ~5,000 pages across 13 volumes, ~500 words/page = 2.5M words ≈ 15M characters
-- **OpenAI TTS:** ~$225 total for all 13 volumes
-- **ElevenLabs:** ~$4,500 total (higher quality)
-- **Edge TTS:** Free (acceptable quality)
-
----
-
-## Phase 6: Translation Pipeline (Weeks 10–16)
-
-### 6.1 Translation Strategy
-
-| Approach | Quality | Cost | Speed |
-|----------|---------|------|-------|
-| **GPT-4o / Claude** | Very Good | ~$5-15/volume | Fast |
-| **DeepL API** | Excellent (European) | ~$20/volume | Fast |
-| **Google Translate API** | Good | ~$10/volume | Fast |
-| **Professional Translator** | Best | $5K-15K/volume | Slow |
-| **Community Translation** | Variable | Free | Slow |
-
-### 6.2 Recommended Approach: AI + Human Review
-1. **Auto-translate** using GPT-4o (best for philosophical nuance)
-2. **Quality scoring** — flag low-confidence passages
-3. **Community review** — crowdsource corrections from native speakers
-4. **Professional review** — for priority languages (Hindi, Urdu, Kashmiri)
-
-### 6.3 Priority Languages (Tier 1 — First 6 Months)
-- **Hindi** — largest potential audience in India
-- **Urdu** — important for Kashmir/Pakistan readership
-- **Kashmiri** — Saraf's native context
-- **Spanish** — 500M+ speakers globally
-- **Arabic** — important for Middle East/North Africa
-- **Chinese (Simplified)** — largest global readership potential
-
-### 6.4 Tier 2 Languages (6–12 Months)
-- French, German, Portuguese, Russian, Japanese, Korean, Turkish, Persian, Dogri, Punjabi
-
-### 6.5 Translation Pipeline
-```
-Source text → Segmentation (sentence-level)
-            → Machine translation (GPT-4o primary)
-            → Back-translation quality check
-            → Terminology consistency check (philosophical terms glossary)
-            → Human review queue
-            → Published translation
-            → Community feedback loop
-```
-
-### 6.6 Philosophical Glossary
-- Build a controlled glossary of Saraf's key terms
-- Ensure consistent translation of philosophical concepts across languages
-- Example: "humanism," "rationalism," "self-determination" → verified translations in each language
-
----
-
-## Phase 7: Deployment & Infrastructure (Weeks 12–16)
-
-### 7.1 Infrastructure
-
-```
-┌─────────────────────────────────────────────────────┐
-│                    CDN (CloudFlare)                  │
-├─────────────────────────────────────────────────────┤
-│               Load Balancer (Nginx)                  │
-├──────────────────┬──────────────────────────────────┤
-│   Next.js App    │         FastAPI Backend           │
-│   (Vercel /      │    (Docker on Railway /           │
-│    Docker)       │     Fly.io / VPS)                 │
-├──────────────────┴──────────────────────────────────┤
-│  PostgreSQL  │  Redis  │  Meilisearch  │  ChromaDB   │
-├─────────────────────────────────────────────────────┤
-│      S3/MinIO (PDFs, Audio, Exports)                 │
-├─────────────────────────────────────────────────────┤
-│      Celery Workers (TTS, Translation, AI tasks)     │
-└─────────────────────────────────────────────────────┘
-```
-
-### 7.2 Deployment Options
-
-| Option | Monthly Cost | Pros | Cons |
-|--------|-------------|------|------|
-| **VPS (Hetzner/DigitalOcean)** | $20–50 | Full control, cheap | Self-managed |
-| **Railway** | $20–100 | Easy deploys, managed | Cost grows with scale |
-| **AWS/GCP** | $50–200 | Scalable, enterprise | Complex, expensive |
-| **Self-hosted** | Hardware cost | Full privacy | Maintenance burden |
-
-### 7.3 Recommended: Start Simple
-- **MVP:** Single VPS (4 CPU, 8GB RAM, 100GB SSD) — ~$30/month
-- **Scale:** Add separate DB server and worker nodes as usage grows
-
----
-
-## Phase 8: Additional Recommended Features
-
-### 8.1 Community & Social
-- **Discussion forums** per article — readers can discuss
-- **Reading groups** — organized study groups with schedules
-- **Expert commentary** — invited scholars annotate texts
-- **Social sharing** — quote cards for social media
-- **Reading challenges** — gamified reading goals
-
-### 8.2 Research Tools
-- **Cross-reference system** — see where Saraf references other works
-- **Bibliography extractor** — compile all works Saraf cites
-- **Influence map** — visual graph of intellectual influences
-- **Export to research formats** — Markdown, LaTeX, EPUB, DOCX
-
-### 8.3 Accessibility
-- **Screen reader optimized** — ARIA labels, semantic HTML
-- **High contrast mode** — for visually impaired users
-- **Dyslexia-friendly font** option (OpenDyslexic)
-- **Keyboard navigation** — full keyboard support
-- **Mobile responsive** — works on all screen sizes
-- **PWA** — installable, offline reading capability
-
-### 8.4 Analytics & Insights
-- **Reading analytics** — most-read articles, average time spent
-- **Search analytics** — what are people looking for?
-- **Q&A analytics** — most common questions
-- **Topic trends** — which topics are gaining interest
-- **Geographic reach** — where are readers located?
-
-### 8.5 Preservation & Archival
-- **IIIF (International Image Interoperability Framework)** — standard for digital collections
-- **DOI assignment** — permanent digital identifiers for each article
-- **Internet Archive integration** — backup to archive.org
-- **Wayback Machine** — periodic snapshots
-- **Git-based content versioning** — full history of all edits
-
-### 8.6 Mobile Apps (Future)
-- React Native or Flutter app
-- Offline reading and audio playback
-- Push notifications for new translations/collections
-- Sync reading position across devices
-
-### 8.7 API for Third Parties
-- Public API for researchers and developers
-- Embeddable widgets (quote of the day, search widget)
-- Webhooks for content updates
-
----
-
-## Implementation Timeline
-
-```
-MONTH 1                    MONTH 2                    MONTH 3
-├─ Phase 1: Extraction ────┤                           │
-│  ├─ PDF extraction       │                           │
-│  ├─ Content structuring  │                           │
-│  └─ Search indexing       │                           │
-│                          ├─ Phase 2: Backend ────────┤
-│                          │  ├─ API development       │
-│                          │  ├─ RAG pipeline          │
-│                          │  └─ Auth & storage        │
-├─ Phase 3: Frontend ──────┼───────────────────────────┤
-│  ├─ Reader view          ├─ Search & Q&A UI          │
-│  ├─ Browse/library       ├─ Presentations            │
-│  └─ Basic layout         └─ Collections              │
-
-MONTH 4                    MONTH 5                    MONTH 6
-├─ Phase 4: AI Layer ──────┤                           │
-│  ├─ NL extraction        │                           │
-│  ├─ Summarization        │                           │
-│  └─ Knowledge graph      │                           │
-│                          ├─ Phase 5: Audio ──────────┤
-│                          │  ├─ TTS pipeline          │
-│                          │  ├─ Production            │
-│                          │  └─ Player integration    │
-│                          ├─ Phase 6: Translation ────┤
-│                          │  ├─ Pipeline setup        │
-│                          │  ├─ Tier 1 languages      │
-│                          │  └─ Review workflow       │
-├─ Phase 7: Deploy ────────┼──────────────────────────┤
-│  ├─ Infrastructure       ├─ Monitoring              │
-│  └─ CI/CD                └─ User testing            │
-│                                                      │
-│                          ├─ Phase 8: Extras ─────────┤
-│                          │  ├─ Community features    │
-│                          │  ├─ Research tools        │
-│                          │  └─ Mobile optimization   │
+translations/
+  {lang_code}/vol-XX/   # e.g. hi/vol-01/
+    001-title.md
+    002-title.md
+    ...
 ```
 
 ---
 
-## Cost Estimates (6-Month Build)
+## Phase 4: Core Application Backend — FUNCTIONAL
 
-| Item | One-Time | Monthly |
-|------|----------|---------|
-| Development (if hired) | $15K–30K | — |
-| LLM API (OpenAI/Claude) | — | $50–200 |
-| TTS (all volumes) | $225–4,500 | — |
-| Translations (Tier 1) | $500–2,000 | — |
-| Hosting (VPS) | — | $30–50 |
-| Domain + SSL | $15/yr | — |
-| Search service | — | $0 (self-hosted) |
-| **Total (DIY)** | **$750–6,500** | **$80–250** |
+### 4.1 Unified Backend: `app.py` (1,856 lines)
+
+The primary backend is a single FastAPI application that handles everything:
+
+| Component | Lines | Description |
+|-----------|-------|-------------|
+| Configuration & Models | ~120 | Env vars, paths, language definitions, Pydantic models |
+| Gemini Client & Retry | ~80 | `get_gemini_client()`, `gemini_generate()` with 6-retry logic |
+| Restructuring Engine | ~320 | Chunk splitting, Gemini restructuring, merge, save, word retention check |
+| Translation Engine | ~200 | `translate_chapter_text()`, `run_translation_job()`, auto-translate loop |
+| Search & Q&A (RAG) | ~150 | Full-text + semantic search, Gemini-powered Q&A with citations |
+| Saved Content | ~200 | Summaries, presentations, Q&A history, indexes |
+| Audio (Edge TTS) | ~150 | On-demand TTS in 22 languages with voice selection |
+| Volume/Chapter APIs | ~200 | REST endpoints for browsing, reading, chapter navigation |
+| Tunnel Management | ~60 | Cloudflared start/stop/status with process management |
+| Translation APIs | ~80 | Status, stop/resume, on-demand translation |
+| Lifespan & Startup | ~80 | Auto-start restructuring + translation threads |
+| Static Files | ~20 | Serve SPA from `static/` |
+
+### 4.2 Key API Endpoints
+
+```
+# Browsing & Reading
+GET  /api/volumes                        — List all volumes with metadata
+GET  /api/volumes/{vol_num}              — Volume detail + table of contents
+GET  /api/volumes/{vol_num}/chapters/{n} — Read a specific chapter
+GET  /api/chapter/{vol}/{filename}       — Read chapter by filename
+
+# Search & Q&A
+GET  /api/search?q=...&mode=...          — Full-text + semantic search
+POST /api/qa/ask                         — Ask a question (RAG with citations)
+POST /api/qa/followup                    — Follow-up in conversation context
+POST /api/qa/fact-check                  — Fact-check a claim against texts
+
+# Translations
+GET  /api/translations/status            — All translation job statuses
+GET  /api/translations/{lang}/{vol}      — List translated chapters
+GET  /api/translations/{lang}/{vol}/{ch} — Read translated chapter
+POST /api/translate                      — On-demand text translation
+POST /api/translations/stop              — Stop auto-translation
+POST /api/translations/resume            — Resume auto-translation
+
+# Audio
+POST /api/audio/generate                 — Generate TTS for a chapter
+GET  /api/audio/stream/{path}            — Stream audio file
+GET  /api/languages                      — List supported languages + voices
+
+# Saved Content
+POST /api/summary/generate               — Generate chapter/volume summary
+POST /api/presentation/generate          — Generate AI presentation
+GET  /api/saved/summaries                — List saved summaries
+GET  /api/saved/presentations            — List saved presentations
+
+# Restructuring
+GET  /api/restructure/status             — Current restructuring progress
+
+# Tunnel (Public Access)
+POST /api/tunnel/start                   — Start cloudflared tunnel
+POST /api/tunnel/stop                    — Stop tunnel
+GET  /api/tunnel/status                  — Tunnel URL and status
+
+# System
+GET  /api/status                         — System health + statistics
+```
+
+### 4.3 RAG Pipeline (Implemented)
+1. User query → parallel full-text search (paragraphs.json) + ChromaDB semantic search
+2. Retrieve top-k relevant paragraphs (default k=8)
+3. Construct prompt with retrieved context + system instructions
+4. Generate answer via Gemini LLM
+5. Return answer + source citations (volume, page, chapter)
+
+### 4.4 Modular Backend (Scaffolded — Secondary)
+A separate `backend/` directory exists with 8 routers scaffolded but no service implementations. The unified `app.py` is the primary backend.
 
 ---
 
-## Project Structure
+## Phase 5: Frontend Application — FUNCTIONAL
+
+### 5.1 Static SPA: `static/index.html` (2,680 lines)
+
+A full single-page application with inline CSS and JavaScript, featuring a polished design system.
+
+### 5.2 Pages & Features
+
+| Page | Features |
+|------|----------|
+| **Home** | Horizontal scrollable volume cards (mobile), search bar, translation progress banner, tunnel toggle banner, quick stats |
+| **Library** | Volume grid with word counts, chapter lists |
+| **Reader** | Clean typography, chapter content (English + translations), collapsible chapter list, language selector |
+| **Search** | Full-text + semantic toggle, highlighted results with context |
+| **Q&A** | Chat interface with Gemini, source citations, follow-up questions |
+| **Presentations** | AI-generated slide decks on any topic |
+| **Audio** | On-demand TTS generation in 22 languages, playback controls |
+| **Saved** | Summaries, presentations, Q&A history |
+
+### 5.3 Mobile UX (Comprehensive Redesign)
+
+The mobile experience was completely redesigned for app-like feel:
+
+| Feature | Implementation |
+|---------|---------------|
+| Horizontal volume scroll | Swipeable cards on home page, no vertical scrolling |
+| Compact volume cards | Smaller cards with essential info only |
+| Collapsible chapter list | Accordion-style, only one open at a time |
+| Mobile back bar | Hides volume grid when reader is active |
+| Book-style navigation | Previous/Next chapter bar at bottom |
+| Swipe gestures | Left/right swipe to navigate chapters |
+| Bottom navigation | Fixed bottom nav bar for mobile |
+| Auto-start translations | Tier-1 languages translate automatically on startup |
+
+### 5.4 Design System
+- **Fonts:** Inter (UI), Merriweather (reading), JetBrains Mono (code)
+- **Theme:** Light mode with warm accents
+- **Responsive:** Mobile-first, works on all screen sizes
+- **No build step:** Pure HTML/CSS/JS, served as static files
+
+---
+
+## Phase 6: Audio Generation — PROOF OF CONCEPT
+
+### 6.1 Technology: Edge TTS (Free)
+- Using **edge-tts** (Microsoft Edge Neural voices) — free, good quality
+- 22 languages supported with optimized voice selection per language
+- On-demand generation via API endpoint
+
+### 6.2 Current Audio Files
+~12 MP3 files generated for Vol 1 in 5 languages (en, hi, ur, bn, te).
+
+### 6.3 Voice Configuration
+
+| Language | Voice |
+|----------|-------|
+| English | en-IN-PrabhatNeural |
+| Hindi | hi-IN-MadhurNeural |
+| Urdu | ur-IN-SalmanNeural |
+| Bengali | bn-IN-BashkarNeural |
+| Telugu | te-IN-MohanNeural |
+| Tamil | ta-IN-ValluvarNeural |
+| Marathi | mr-IN-ManoharNeural |
+| Gujarati | gu-IN-NiranjanNeural |
+| Kannada | kn-IN-GaganNeural |
+| Malayalam | ml-IN-MidhunNeural |
+
+---
+
+## Phase 7: Deployment & Public Access
+
+### 7.1 Current Setup
+- **Server:** FastAPI + Uvicorn on port 8000
+- **Mode:** Single process, no `--reload` (preserves background thread state)
+- **Tunnel:** Cloudflared binary for public HTTPS access
+- **Log:** `server.log` for monitoring
+
+### 7.2 Startup Command
+```bash
+source venv/bin/activate
+nohup uvicorn app:app --host 0.0.0.0 --port 8000 > server.log 2>&1 &
+```
+
+### 7.3 Tunnel (Public Access)
+- Toggle via UI or API: `POST /api/tunnel/start`
+- Provides random `*.trycloudflare.com` HTTPS URL
+- Status shown in UI banner with copy button
+
+### 7.4 GitHub Repository
+- **URL:** https://github.com/naturecentric-glitch/rpsaraf-collection.git
+- **Last push:** Commit 96862bf (Feb 22, 2026)
+
+### 7.5 Docker (Scaffolded)
+- `docker-compose.yml` with 4 services: backend, frontend, redis, meilisearch
+- Frontend container not buildable (no Next.js app)
+- Not the primary deployment method
+
+---
+
+## Development History & Key Decisions
+
+### Session Timeline
+
+| Session | Work Done |
+|---------|-----------|
+| **Sessions 1-5** | PDF extraction (13 vols, 6,409 pages, 2.3M words), paragraph indexing, ChromaDB embeddings, Gemini integration, UI design |
+| **Session 6** | Gemini migration to google-genai SDK, Edge TTS audio in 20+ languages, responsive UI overhaul, saved content system |
+| **Session 7** | LLM-only text restructuring with gemini-2.5-flash, mobile bottom nav, auto-start translations |
+| **Session 8** | Translation filtering for restructured-only, cloudflared tunnel with UI toggle, translation progress banner |
+| **Session 9** | Comprehensive mobile UX redesign — horizontal scrollable cards, collapsible chapters, book-style prev/next navigation, swipe gestures |
+| **Session 10** | GitHub push to naturecentric-glitch/rpsaraf-collection.git |
+| **Session 11** | Internet drop recovery — diagnosed stuck API calls, added 120s timeout, 8-retry logic, chunk caching for restructuring |
+| **Session 12** | Translation completeness bug fix — `_auto_translate()` was skipping languages with even 1 file |
+| **Session 13** | Model evaluation — tested gemini-3-pro-preview (quota exhausted), gemini-3-flash-preview (works), gemini-3-flash (not found). Switched translations to gemini-3-flash-preview |
+| **Session 14** | Eliminated gemini-2.5-flash entirely per user requirement. Added word retention checking. Rolled back ALL gemini-2.5-flash output. Restarting everything with gemini-3-flash-preview |
+| **Session 15** | Speed diagnosis — found 504 DEADLINE_EXCEEDED errors causing 500s+ retry waits. Fixed: linear backoff (max 30s), 90s timeout, 3000-word chunks. API key update |
+
+### Key Technical Decisions
+
+1. **Single model (gemini-3-flash-preview)** — Rather than using different models for different tasks, standardized on one for simplicity and consistency
+2. **No gemini-2.5-flash** — User requirement. All output rolled back and regenerated
+3. **Word retention validation** — Custom metric ensures restructuring preserves content
+4. **Chunk caching** — Survives server restarts, validates quality on reload
+5. **Linear retry backoff** — Exponential backoff (up to 120s) was too slow; linear (5-30s) keeps throughput
+6. **90s HTTP timeout** — Fail fast instead of waiting 120s for dead requests
+7. **3000-word chunks** — Reduced from 4000 to decrease timeout probability
+8. **No --reload** — `uvicorn --reload` kills background threads on file changes
+9. **Restructured-only translations** — Translations use cleaned text, not raw PDF extract
+10. **Continuous translation loop** — Auto-discovers new restructured volumes
+
+---
+
+## Project Structure (Current)
 
 ```
 rpsaraf-collection/
-├── README.md
-├── PROJECT_PLAN.md
-├── pdfs/                          # Original PDF volumes
-├── extracted/                     # Extracted text (JSON + Markdown)
-│   ├── vol-01/
-│   │   ├── metadata.json
-│   │   ├── chapters/
-│   │   │   ├── 01-chapter-title.md
-│   │   │   └── ...
-│   │   └── full-text.md
-│   └── ...
-├── index/                         # Search indices & master catalog
-│   ├── master-index.json
-│   ├── topics.json
-│   └── timeline.json
-├── backend/                       # FastAPI application
-│   ├── app/
-│   │   ├── main.py
-│   │   ├── config.py
-│   │   ├── models/
-│   │   ├── routers/
-│   │   │   ├── volumes.py
-│   │   │   ├── articles.py
-│   │   │   ├── search.py
-│   │   │   ├── qa.py
-│   │   │   ├── collections.py
-│   │   │   ├── translations.py
-│   │   │   ├── audio.py
-│   │   │   └── presentations.py
-│   │   ├── services/
-│   │   │   ├── pdf_extractor.py
-│   │   │   ├── search_service.py
-│   │   │   ├── rag_service.py
-│   │   │   ├── tts_service.py
-│   │   │   ├── translation_service.py
-│   │   │   ├── presentation_service.py
-│   │   │   └── knowledge_service.py
-│   │   ├── db/
-│   │   │   ├── database.py
-│   │   │   └── migrations/
-│   │   └── utils/
-│   ├── requirements.txt
-│   ├── Dockerfile
-│   └── tests/
-├── frontend/                      # Next.js application
-│   ├── src/
-│   │   ├── app/
-│   │   │   ├── page.tsx           # Home/Dashboard
-│   │   │   ├── library/
-│   │   │   ├── reader/
-│   │   │   ├── search/
-│   │   │   ├── qa/
-│   │   │   ├── collections/
-│   │   │   ├── presentations/
-│   │   │   ├── audiobooks/
-│   │   │   └── admin/
-│   │   ├── components/
-│   │   │   ├── Reader/
-│   │   │   ├── Search/
-│   │   │   ├── AudioPlayer/
-│   │   │   ├── QAChat/
-│   │   │   └── common/
-│   │   └── lib/
-│   ├── package.json
-│   └── Dockerfile
-├── scripts/                       # Utility scripts
-│   ├── extract_pdfs.py
-│   ├── build_index.py
-│   ├── generate_embeddings.py
-│   ├── generate_audio.py
-│   ├── translate.py
-│   └── seed_database.py
-├── audio/                         # Generated audiobook files
-│   ├── vol-01/
-│   └── ...
-├── translations/                  # Translated content
-│   ├── hi/                        # Hindi
-│   ├── ur/                        # Urdu
-│   ├── es/                        # Spanish
-│   └── ...
-├── collections/                   # Curated thematic collections
-│   ├── humanism.json
-│   ├── kashmir.json
-│   └── ...
-├── docker-compose.yml
-├── .env.example
-└── Makefile
+  app.py                         # Main unified FastAPI app (1,856 lines)
+  .env                           # API key + model config
+  README.md
+  PROJECT_PLAN.md                # This file
+  docker-compose.yml             # 4 services (scaffolded)
+  Makefile                       # Build commands
+  cloudflared                    # Cloudflare tunnel binary
+  server.log                     # Runtime log output
+
+  pdfs/                          # Original PDF volumes (13 files, ~58 MB)
+    *.pdf
+    selected-topics/
+
+  extracted/                     # Raw extracted text — all 13 volumes
+    vol-01/ ... vol-13/
+      metadata.json
+      pages.json
+      chapters/                  # ~1,547 chapter files total
+      full-text.md
+
+  restructured/                  # LLM-restructured text (in progress)
+    vol-01/
+      .chunks/                   # 16 cached chunks (97-99% retention)
+    # After completion:
+    # vol-XX/
+    #   full-text.md
+    #   metadata.json
+    #   chapters/*.md
+
+  translations/                  # Will populate after restructuring
+    # {lang_code}/vol-XX/*.md
+
+  index/                         # Search indices — fully built
+    master-index.json            # 6,409 pages, 2.3M words
+    paragraphs.json              # 44,753 paragraphs
+    topics.json                  # Keyword-based topic mapping
+
+  data/
+    chromadb/                    # Vector embeddings (153 MB)
+
+  audio/                         # Proof of concept — vol-01 only
+    vol-01/{lang}/{voice}/
+
+  saved/                         # Persistent artifacts
+    indexes/
+    summaries/
+    presentations/               # 2 AI-generated presentations
+    qa/
+
+  static/
+    index.html                   # Frontend SPA (2,680 lines)
+
+  backend/                       # Modular backend (scaffolded, secondary)
+    Dockerfile
+    requirements.txt
+    app/
+      main.py
+      routers/
+      services/                  # Empty — not implemented
+
+  scripts/                       # Utility scripts
+    extract_pdfs.py              # 349 lines — PDF extraction
+    build_index.py               # 201 lines — paragraph index + embeddings
+    generate_audio.py            # 233 lines — TTS generation
+    restructure_text.py          # 567 lines — standalone restructuring
+    translate.py                 # 223 lines — standalone translation
+
+  venv/                          # Python 3.12.3 virtual environment
 ```
 
 ---
 
-## Getting Started (Quick Start Commands)
+## Getting Started
 
 ```bash
-# 1. Clone and setup
+# 1. Clone
+git clone https://github.com/naturecentric-glitch/rpsaraf-collection.git
 cd rpsaraf-collection
+
+# 2. Setup
 python3 -m venv venv && source venv/bin/activate
 pip install -r backend/requirements.txt
 
-# 2. Extract PDFs
-python scripts/extract_pdfs.py
+# 3. Configure
+echo "GOOGLE_API_KEY=your-key-here" > .env
 
-# 3. Build search index
-python scripts/build_index.py
+# 4. Start the app (restructuring + translations auto-start)
+nohup uvicorn app:app --host 0.0.0.0 --port 8000 > server.log 2>&1 &
 
-# 4. Generate embeddings
-python scripts/generate_embeddings.py
+# 5. Open browser
+open http://localhost:8000
 
-# 5. Start backend
-cd backend && uvicorn app.main:app --reload
+# 6. Monitor progress
+tail -f server.log | grep -E 'restructure|translate|retention'
 
-# 6. Start frontend
-cd frontend && npm install && npm run dev
+# 7. Public access (optional)
+curl -X POST http://localhost:8000/api/tunnel/start
 ```
+
+---
+
+## Estimated Timelines (Remaining Work)
+
+### Restructuring (All 13 Volumes)
+- ~3,000 words per chunk, ~30-90s per chunk
+- ~63 chunks per volume (Vol 1), varying for others
+- **Total:** ~800+ chunks across 13 volumes
+- **Estimated:** 10-20 hours (dependent on API stability)
+
+### Translations (12 Languages x 13 Volumes)
+- Must wait for each volume's restructuring to complete
+- ~30s per chapter, ~143 chapters per volume (Vol 1)
+- Per language per volume: ~72 minutes
+- **Total for all languages and volumes:** ~180+ hours
+- Runs automatically in background
+
+### Audio Generation
+- On-demand via UI (not batch-generated)
+- Can be batch-generated later using `scripts/generate_audio.py`
 
 ---
 
 ## Success Metrics
 
-- **Content Coverage:** 100% of text extracted and indexed
-- **Search Quality:** >90% relevant results in top-5
-- **Q&A Accuracy:** >85% factually correct answers with citations
-- **Translation Quality:** >4.0/5.0 average human rating
-- **Audio Quality:** >4.0/5.0 average listener rating
-- **Uptime:** >99.5%
-- **Page Load:** <2 seconds
-- **Mobile Score:** >90 Lighthouse
+| Metric | Target | Current |
+|--------|--------|---------|
+| Content Coverage | 100% extracted and indexed | 100% |
+| Restructuring Quality | >95% word retention | 97-99% |
+| Search Quality | >90% relevant in top-5 | Working |
+| Q&A Accuracy | >85% factually correct | Working (Gemini + RAG) |
+| Translation Coverage | 12 languages x 13 volumes | 0% (restarting) |
+| Audio Coverage | All volumes in 5+ languages | Vol 1 only |
+| Uptime | >99.5% | Running |
+| Mobile UX | App-like experience | Complete |
 
 ---
 
-## Next Steps (Immediate Actions)
+## Future Work (Not Yet Started)
 
-1. **Extract all PDFs** → Run extraction pipeline, verify quality
-2. **Build master index** → Identify all articles, chapters, topics
-3. **Set up backend skeleton** → FastAPI app with basic CRUD
-4. **Set up frontend skeleton** → Next.js with reader view
-5. **Implement search** → Full-text + vector search
-6. **Build RAG pipeline** → Q&A with citations
-7. **Generate first audiobook** → Vol. 1 as proof of concept
-8. **First translation** → Hindi translation of Vol. 1
+### High Priority
+- [ ] Complete restructuring for all 13 volumes
+- [ ] Complete tier-1 translations for all restructured volumes
+- [ ] Batch audio generation for all volumes
+- [ ] Generate summaries for all volumes (only vol-01 done)
+
+### Medium Priority
+- [ ] Knowledge graph / concept mapping
+- [ ] Timeline of ideas visualization
+- [ ] Cross-reference system
+- [ ] Citation manager (APA, MLA, Chicago, BibTeX)
+- [ ] Professional audio narration for key volumes
+
+### Low Priority
+- [ ] Next.js frontend (replace static SPA)
+- [ ] PostgreSQL + pgvector (replace JSON + ChromaDB)
+- [ ] User authentication (JWT + OAuth2)
+- [ ] Community features (discussions, reading groups)
+- [ ] Mobile apps (React Native / Flutter)
+- [ ] CI/CD pipeline
+- [ ] Docker production deployment
+- [ ] Analytics dashboard

@@ -1,0 +1,16 @@
+## South Africa’s New Multi-Sided Manipulations
+March 1984
+
+(1) This is obvious from South Africa’s new “soft” line towards its neighbours and towards the leaders of African National Congress (ANC) and South West African Peoples Organisation (SWAPO). Under the previous hard line, it had carried out pirate raids and destructive bombings on its Western and Northern neighbours and either killed or arrested leaders of ANC and SWAPO. In the past few weeks, it has initiated several new moves, contrary to its past record.
+
+Only last month (February 1984), it reached a ceasefire accord with Angola along the Namibia-Angola border, to be followed by the evacuation of Cuban troops from Angola and the withdrawal of its several hundreds of troops forcibly occupying the Angolan territory.
+
+In the second week of March, it signed a non-aggression pact with Mozambique under which South Africa will stop lending its support to the Mozambiquan rebels, while Mozambique will reciprocate by withholding its support to the African National Congress.
+
+Following these agreements, it made two other meaningful moves. One, it offered to release Nelson Mandela, the leader of the ANC, provided he agreed to voluntarily accept house arrest and freed Herman Toivo, the founder of SWAPO—the two organisations (ANC and SWAPO) waging armed struggle against the pro-imperialist and racialist South African regime for years together. Two, it offered to convene a regional all-party peace meeting on South-West Africa (Namibia), but tagged to this proposal a sinister condition requiring the participation of the Angolan rebel movement, the UNITA, as one of the concerned parties.
+
+By this proposal, it tried to kill many birds with one stone. Firstly, it tried to sidetrack the 6-year old Security Council plan for Namibia’s independence and thus to force its own solution of Namibian problem. Secondly, it tried to isolate the ANC by keeping it out of the said peace meeting. Thirdly, it tried to win legitimacy for UNITA by making it a lawful participant. Fourthly, it tried to isolate Angola and Mozambique from the Russian bloc.
+
+This indicates that South Africa is very much on the old road and the new diversion is merely a shortcut towards its said road. In other words, since the military stick has failed to produce the desired results, the political stick is being given a trial.
+
+(2) Internationally, all the above developments, having been undertaken under the direction of US imperialism, do mean a temporary advance for US foreign policy which, faced with reversals in Central America and Middle East, has been in dire need of some tangible achievement to be presented as a showpiece in the coming US elections. Conversely, these developments constitute a temporary setback for Russian imperialist foreign policy whose two accomplices (Angola and Mozambique) were forced to come to terms with South Africa mostly on latter’s lines. They also mean a disruption of the anti-imperialist movements by the Angolan and Mozambiquan ruling groups representing in general the interests of imperialism, comprador bourgeoisie and landlord class.

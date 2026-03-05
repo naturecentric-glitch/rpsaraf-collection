@@ -1,0 +1,14 @@
+## Not a ‘Peace’ Treaty but a War Pact
+August 1981
+
+This refers to the Indo-Soviet treaty of peace, friendship and cooperation which has been, on the occasion of its 10th anniversary (9th August 1981) lauded by all important Russian leaders and their various followers in India (the leaders of the CPI, CPM, Congress-I, etc.) as a shield for peace, freedom, independence and progress of the world people, an event of the greatest international significance, a historic landmark, a great heritage of the October Revolution, a partnership that has stood the test of time and is not directed against any third state. It means that the authors of this treaty are progressive forces standing for social advance. But the facts speak otherwise.
+
+The first fact is that the very designation of the said treaty is false. As its articles demonstrate, it is essentially a military treaty covered under the peace label (a well-known fact). It goes without saying that no progressive force presents things in false colours before the people. It always upholds the truth, while it is only the reactionaries who resort to double-dealing.
+
+The second fact is that the said treaty had been signed at a time when the two pro-imperialist states in this region—India and Pakistan—were set on a collision course and consequently the Russian ruling clique sided with the former in the Indo-Pak war. Obviously, a progressive force, unless its own security is threatened, does not take sides in an imperialist or reactionary war. On the contrary, it tries to utilise the opportunity for the pushing forward of the proletarian revolution.
+
+The third fact is that the said treaty has, since played a reactionary role. By further cementing the reactionary bond between the two respective states, it has resulted in the increase of Russian economic and military ‘aid’ to India—an aid which has served the interests of Russia’s compradors in this country and harmed those of the people. Evidently, a progressive force does not, and should not, help a reactionary force anywhere.
+
+The fourth fact is that, in the present days of heightening tension due to the sharpening contention between the two super-imperialist powers in this region, the said treaty is being projected by its signatories, particularly by Russia, as a counter-balance against the newly emerging war alliance between US, China and Pakistan and the latter too are characterising the said treaty as a military pact and pressurising India to abrogate it.
+
+The above-said facts demonstrate that the Indo-Soviet ‘peace’ treaty is in fact a war pact designed to further the aggressive interests of the ruling classes and their political cliques of Russia and India—a pact which would ultimately draw the people of India and Russia in the cauldron of an imperialist war. Hence this treaty must be exposed and opposed by all progressive forces.

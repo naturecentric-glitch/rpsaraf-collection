@@ -1,0 +1,10 @@
+## Chart II: The Main Points of Reporting by the Given Units to Their Next Higher Units and by the Comrades to Their Respective Units
+(as required under Part 6c, footnote)
+
+(1) On the implementation of the decisions of the last meeting of the given unit.
+(2) About the economic-political situation in the given place, area or region.
+(3) Concerning the ideo-pol-organisational situation of other parties, especially the line of their ideo-political propaganda and their party, mass and agitational activities.
+(4) Regarding the ideo-political situation of our party, with particular reference to the ideo-political discussions, line of ideo-political propaganda, schools of party members, activists and sympathisers, schools of party contacts or in the working class, etc.
+(5) With regard to the organisational situation of our party, particularly any increase or decrease in membership or in the number of activists and sympathisers; The sale of party magazines and literature; The work on different fronts (proletarian front, semi-proletarian front, anti-imperialist front, cultural front, civil liberties front, other fronts) and mass organisations; Organising of defence squads and work in the army and para-military forces; Contacts in strategic departments; Contacts outside India, their addresses and other particulars, if any; Contacts in different parts of India, their addresses and other particulars, if any; Account of income and expenditure; Sending of booklet, leaflet, poster or any other publication brought about by the given unit.
+(6) The number of class and mass struggles launched under the leadership of our party unit/fraction or any other party, giving details about the slogans, forms of united front and methods of struggle in each case.
+(7) Any other problem worth reporting, with special mention of any suggestion to or any complaint against or criticism of the next higher unit or units above, including the PCC.

@@ -1,0 +1,13 @@
+## Chinese Revisionism on the Treacherous Course
+
+On July 7, 1978, the official Chinese revisionist leadership announced its decision to immediately stop all economic and technical aid and sever payment of civil and military credits to socialist Albania, to leave a number of very important projects uncompleted and to withdraw all Chinese specialists working there. Obviously, this act will create temporary difficulties before socialist Albania.
+
+This act of the Chinese revisionist leadership is not an accidental phenomenon but is the direct outcome of the treacherous course which it has, since October 1976, adopted. Rolling out the red carpets for imperialists (Nixons, Carters, etc.) and their running dogs (Vajpayees, Subramanyam Swamis, Shah of Iran, Marcos, etc.), lauding traitor Tito to the skies, hailing the NATO and imperialist armed interventions in other countries (e.g., Zaire), providing full support to the imperialist lackey, Mobutu, against the people, and stopping of aid to socialist Albania—all have been links in a single chain.
+
+The severance of aid to Albania is a calculated and premeditated step to pressurise and blackmail Albania for toeing the Chinese revisionist line. It is a clear example of Chinese revisionist leadership’s great power chauvinism to bully a small country. It fully exposes its clamour of anti-hegemonism. Its only aim is to damage the economy of socialist Albania and its defence potential and to break and destroy the friendship between the great Chinese and the great Albanian people. It is a repetition in content and form of the savage and chauvinist method of Khrushchevism which China once thoroughly condemned.
+
+This counter-revolutionary move by the Chinese revisionist leadership has violated every principle of Marxism-Leninism and constituted an outright attack on socialism and revolutionary movement. It has filled the revolutionary people all over the world with profound indignation and anger.
+
+This journal firmly denounces the counter-revolutionary action of the Chinese revisionist leadership. It resolutely supports the heroic stand of the Albanian Party of Labour. It whole-heartedly joins the international communist movement and the world’s revolutionary people in condemning this utter reactionary action, in assuring the Albanian Party of Labour of full revolutionary support in its fight against Chinese revisionism, and in pledging for the resolute defence of Marxism-Leninism, Mao Tse-tung Thought.
+
+All genuine Marxist-Leninists must draw appropriate lesson from this reactionary development.

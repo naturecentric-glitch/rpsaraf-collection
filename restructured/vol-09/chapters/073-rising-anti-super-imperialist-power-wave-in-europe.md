@@ -1,0 +1,20 @@
+## Rising anti-Super-Imperialist Power Wave in Europe
+November 1981
+
+This is a new development which is reverberating through the streets of Europe. Its edge is directed against the intensified war activities of the two super-imperialist powers which are bringing the world to the brink of an imperialist world war. Recently big demonstrations have been held in Bonn, London, Paris, Rome, Brussels, etc., in which lakhs of people have participated. These were the largest anti-war demonstrations in Europe since the end of the second world war. Some of the slogans of the demonstrations included: Death to the Warmongers, Dissolve the Warsaw and NATO Pacts, For a Europe Independent of the War Blocs.
+
+The swing in the anti-super-imperialist power wave in Europe has upset the two super-imperialist powers and their respective allies. All these reactionary forces have intensified their activities to sidetrack this movement or to use it for their own ends.
+
+The Russian social imperialism has adopted the tactic of controlling this anti-imperialist movement through the Moscow-inspired “peace committees” which has already joined the former and is trying to give it an anti-US direction.
+
+The US imperialism has adopted the tactic of controlling this anti-imperialist movement by reviving its moribund human rights platform which prominently featured under Jimmy Carter. In its first declaration, the Reagan Administration has said that the question of human rights is “vitally important”, and that, by focussing attention on the “positive force for freedom and decency”, it will help to stave off the “movement towards neutralism” in Europe. The Reagan Administration has already nominated a new Assistant Secretary of State for Human Rights and has stressed the highlighting of Russian human rights abuses as the chief feature of its human rights policy.
+
+The Chinese ruling group has adopted the tactic of winning over this anti-imperialist movement by intensifying the propaganda of its Three World Theory which characterises the Russian social imperialism as the chief warmonger and suggests a united front of “third world”, “second world” and half of “first world” (the USA) against the former.
+
+Besides the three above-said main reactionary forces, their respective accomplices (such as, the pro-US ruling groups of ASEAN and Pakistan or the pro-Russia ruling groups of Vietnam, India and some others) are also trying to divert this anti-imperialist movement towards their respective “non”-aligned models tilted towards one or the other superpower.
+
+Furthermore, some “Marxist” terrorist groups in Western Europe are also trying to link up with this anti-imperialist movement as it provides them a favourable climate for operations. The Red Army Faction (RAF) in West Germany has been reactivated. The post-summer incidents in West Germany—the bomb attacks on the high security US air base at Ramstein and the US Consul’s house in Frankfurt and the grenade attack on General F Kroesen, the commander of the 25,000 American troops in Europe—have synchronised with the rise of this anti-imperialist movement. The Red Brigade in Italy—which has already conducted a series of terrorist actions, including that of the kidnapping and murder of a former Italian PM, Aldo Moro in 1979—has become more active.
+
+However, neither any reactionary force nor any terrorist trend has so far been able to divert this newly rising anti-imperialist movement.
+
+The rise of the anti-super-imperialist power tide in Europe (anti-imperialist war mood in Western Europe and anti-Russian imperialist upheaval in Poland) is a social phenomenon of international significance. Because Europe is a highly developed part of the world. Once the proletariat and labouring masses in Europe activise their movement against imperialism, it will bring about a great change in the world anti-imperialist struggle.

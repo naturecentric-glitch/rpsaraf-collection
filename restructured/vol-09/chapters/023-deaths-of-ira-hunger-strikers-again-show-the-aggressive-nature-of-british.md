@@ -1,0 +1,12 @@
+## Deaths of IRA Hunger-Strikers Again Show the Aggressive Nature of British Imperialism
+May 1981
+
+The recent deaths of the four IRA hunger-strikers, after their protest fasts ranging from 59 to 66 days in the Belfast Jail, have caused worldwide resentment against British imperialism and particularly led to a revolutionary public protest in the Northern Ireland. They had resorted to hunger-strike (still continued by their companions) for being treated by British imperialism as criminals instead of political prisoners. They had not adopted hunger-strike as a means to achieve their fundamental aim (that is, the ending of the British colonial rule in Northern Ireland) about which the IRA firmly holds that this can be realised only through an armed struggle and bridging the communal gulf between the Protestants and Catholics created by British imperialism. However, even their elementary demand, justified by any type of law, has been rejected by British imperialism.
+
+It may be recalled here that the IRA prisoners have been convicted under the British “conveyor belt” system which dispenses with courts and relies exclusively on police satisfaction. This law has already been condemned by the European Commission for Human Rights. But British imperialism has persisted in its anti-human code. Though British imperialism, like the US one, cries, off and on, for the safeguarding of human rights in other parts of the world, it is the main criminal for imprisoning the highest per capita population in Western Europe.
+
+The deaths of the IRA hunger-strikers add one more item in the long list of crimes committed by British imperialism which has—some 50 years after the declaration of the Republic of Ireland (that is, its southern part) as a consequence of the national liberation struggle—continued to keep Northern Ireland under its colonial rule. These deaths show that, though British imperialism has lost its teeth, it still continues its aggressive nature and that both the big parties in Britain—Conservative and Labour—who take an identical line on Ireland, serve the interests of British Imperialism.
+
+The aftermath of the starvation deaths shows that the revolutionaries of the IRA have turned their grief into strength by dealing still more heavy blows to British imperialism.
+
+May 1981

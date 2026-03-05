@@ -1,0 +1,596 @@
+{
+  "volume_number": 7,
+  "total_pages": 450,
+  "total_words": 173476,
+  "total_articles": 84,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 1970
+    },
+    {
+      "chapter_number": 2,
+      "title": "Nuclear World Imperialist War is Not Inevitable; It can, and must, be Averted through Mass Action",
+      "filename": "002-nuclear-world-imperialist-war-is-not-inevitable-it-can-and-must-be-averted-throu.md",
+      "word_count": 1354,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 3,
+      "title": "Declining Economic Position of US Monopoly Capital",
+      "filename": "003-declining-economic-position-of-us-monopoly-capital.md",
+      "word_count": 388,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 4,
+      "title": "Andropov's Demise and Chernenko's Succession",
+      "filename": "004-andropovs-demise-and-chernenkos-succession.md",
+      "word_count": 549,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 5,
+      "title": "Russian Claim on Aid to LDCs Challenged",
+      "filename": "005-russian-claim-on-aid-to-ldcs-challenged.md",
+      "word_count": 464,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 6,
+      "title": "Surfacing of Russo-Cuban Differences",
+      "filename": "006-surfacing-of-russo-cuban-differences.md",
+      "word_count": 210,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 7,
+      "title": "1,400 Hangings in China in 1983",
+      "filename": "007-1400-hangings-in-china-in-1983.md",
+      "word_count": 391,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 8,
+      "title": "China Offers to Store Nuclear Waste",
+      "filename": "008-china-offers-to-store-nuclear-waste.md",
+      "word_count": 374,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 9,
+      "title": "China's Increasing Collaboration with US Capital",
+      "filename": "009-chinas-increasing-collaboration-with-us-capital.md",
+      "word_count": 502,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 10,
+      "title": "Non-aligned Countries the Biggest Customers for Arms",
+      "filename": "010-non-aligned-countries-the-biggest-customers-for-arms.md",
+      "word_count": 413,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 11,
+      "title": "War-Mongering by “Non-Aligned” Ruling Groups",
+      "filename": "011-war-mongering-by-non-aligned-ruling-groups.md",
+      "word_count": 431,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 12,
+      "title": "Debt Crisis in the LDCs",
+      "filename": "012-debt-crisis-in-the-ldcs.md",
+      "word_count": 535,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 13,
+      "title": "Ruling Group's War-Mongering and War Preparations",
+      "filename": "013-ruling-groups-war-mongering-and-war-preparations.md",
+      "word_count": 391,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 14,
+      "title": "Ustinov in India and Li in Pakistan",
+      "filename": "014-ustinov-in-india-and-li-in-pakistan.md",
+      "word_count": 432,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 15,
+      "title": "Myth of Russian Economic Aid to India",
+      "filename": "015-myth-of-russian-economic-aid-to-india.md",
+      "word_count": 465,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 16,
+      "title": "Saddam Clique's Criminal Use of Chemical Weapons",
+      "filename": "016-saddam-cliques-criminal-use-of-chemical-weapons.md",
+      "word_count": 280,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 17,
+      "title": "South Africa's New Multi-Sided Manipulations",
+      "filename": "017-south-africas-new-multi-sided-manipulations.md",
+      "word_count": 494,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 18,
+      "title": "Deadlock Continues in the EEC",
+      "filename": "018-deadlock-continues-in-the-eec.md",
+      "word_count": 348,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 19,
+      "title": "Superpowers Striving to Make UN Defunct",
+      "filename": "019-superpowers-striving-to-make-un-defunct.md",
+      "word_count": 280,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 20,
+      "title": "World Monopoly Capitalism and its Essential Elements",
+      "filename": "020-world-monopoly-capitalism-and-its-essential-elements.md",
+      "word_count": 11743,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 21,
+      "title": "Our Reply to the Criticism Made by RCP, Punjab",
+      "filename": "021-our-reply-to-the-criticism-made-by-rcp-punjab.md",
+      "word_count": 3187,
+      "date": "March 1984"
+    },
+    {
+      "chapter_number": 22,
+      "title": "Introduction to PCC's Resolution on Party Methodology",
+      "filename": "022-introduction-to-pccs-resolution-on-party-methodology.md",
+      "word_count": 882,
+      "date": "June 1984"
+    },
+    {
+      "chapter_number": 23,
+      "title": "On Our Party Methodology",
+      "filename": "023-on-our-party-methodology.md",
+      "word_count": 11261,
+      "date": "June 1984"
+    },
+    {
+      "chapter_number": 24,
+      "title": "A Reign of Terror in Punjab",
+      "filename": "024-a-reign-of-terror-in-punjab.md",
+      "word_count": 3535,
+      "date": "June 1984"
+    },
+    {
+      "chapter_number": 25,
+      "title": "On the “Positions of the International Communist Current”",
+      "filename": "025-on-the-positions-of-the-international-communist-current.md",
+      "word_count": 4368,
+      "date": "June 1984"
+    },
+    {
+      "chapter_number": 26,
+      "title": "On the Declaration of Maoist RIM",
+      "filename": "026-on-the-declaration-of-maoist-rim.md",
+      "word_count": 5671,
+      "date": "June 1984"
+    },
+    {
+      "chapter_number": 27,
+      "title": "National Question in History and Theory",
+      "filename": "027-national-question-in-history-and-theory.md",
+      "word_count": 6346,
+      "date": "June 1984"
+    },
+    {
+      "chapter_number": 28,
+      "title": "In India's Coming Election, Our Party's Task is to Expose Parliamentarianism, Without Putting Up Any Candidate",
+      "filename": "028-in-indias-coming-election-our-partys-task-is-to-expose-parliamentarianism-withou.md",
+      "word_count": 4464,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 29,
+      "title": "World Bank's 1984 World Development Report",
+      "filename": "029-world-banks-1984-world-development-report.md",
+      "word_count": 832,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 30,
+      "title": "Fourth Conference of UN Industrial Development Organisation",
+      "filename": "030-fourth-conference-of-un-industrial-development-organisation.md",
+      "word_count": 647,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 31,
+      "title": "Second Global Conference on Population",
+      "filename": "031-second-global-conference-on-population.md",
+      "word_count": 1524,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 32,
+      "title": "UNCTAD's 1984 Trade and Development Report",
+      "filename": "032-unctads-1984-trade-and-development-report.md",
+      "word_count": 621,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 33,
+      "title": "IMF's 1984 Annual Report",
+      "filename": "033-imfs-1984-annual-report.md",
+      "word_count": 870,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 34,
+      "title": "GATT's Assessment of International Trade Situation, 1984",
+      "filename": "034-gatts-assessment-of-international-trade-situation-1984.md",
+      "word_count": 414,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 35,
+      "title": "Commonwealth Expert Group Report, 1984",
+      "filename": "035-commonwealth-expert-group-report-1984.md",
+      "word_count": 503,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 36,
+      "title": "Two Imperialist Summits",
+      "filename": "036-two-imperialist-summits.md",
+      "word_count": 1119,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 37,
+      "title": "Moscow's Tricky Attitude towards Disarmament and Detente",
+      "filename": "037-moscows-tricky-attitude-towards-disarmament-and-detente.md",
+      "word_count": 538,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 38,
+      "title": "Disillusionment of pro-Russian Regimes in Africa",
+      "filename": "038-disillusionment-of-pro-russian-regimes-in-africa.md",
+      "word_count": 465,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 39,
+      "title": "Another Instance of Sino-US Collision",
+      "filename": "039-another-instance-of-sino-us-collision.md",
+      "word_count": 228,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 40,
+      "title": "Libya-Morocco Union Treaty",
+      "filename": "040-libya-morocco-union-treaty.md",
+      "word_count": 610,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 41,
+      "title": "Another CPM Duplicity",
+      "filename": "041-another-cpm-duplicity.md",
+      "word_count": 270,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 42,
+      "title": "Toppling Game in Sikkim, Kashmir and Andhra",
+      "filename": "042-toppling-game-in-sikkim-kashmir-and-andhra.md",
+      "word_count": 373,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 43,
+      "title": "Present State of Global Economy and Political Economics",
+      "filename": "043-present-state-of-global-economy-and-political-economics.md",
+      "word_count": 13194,
+      "date": "September 1984"
+    },
+    {
+      "chapter_number": 44,
+      "title": "Indira Gandhi's Assassination and Its Aftermath—A Historical Review",
+      "filename": "044-indira-gandhis-assassination-and-its-aftermatha-historical-review.md",
+      "word_count": 13930,
+      "date": "March 1985"
+    },
+    {
+      "chapter_number": 45,
+      "title": "India's Post-Election Situation and Our Immediate Tasks",
+      "filename": "045-indias-post-election-situation-and-our-immediate-tasks.md",
+      "word_count": 2524,
+      "date": "March 1985"
+    },
+    {
+      "chapter_number": 46,
+      "title": "State of World Monopoly Capitalism",
+      "filename": "046-state-of-world-monopoly-capitalism.md",
+      "word_count": 8184,
+      "date": "March 1985"
+    },
+    {
+      "chapter_number": 47,
+      "title": "Oppose Manufacture of A-Bomb, Pak or Indian; Campaign for an Anti-Imperialist Confederation of India and Pakistan",
+      "filename": "047-oppose-manufacture-of-a-bomb-pak-or-indian-campaign-for-an-anti-imperialist-conf.md",
+      "word_count": 592,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 48,
+      "title": "Organise Movement against 2 Super-Imperialist Powers",
+      "filename": "048-organise-movement-against-2-super-imperialist-powers.md",
+      "word_count": 1216,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 49,
+      "title": "Air India Tragedy Being Used for Nefarious Aims",
+      "filename": "049-air-india-tragedy-being-used-for-nefarious-aims.md",
+      "word_count": 238,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 50,
+      "title": "India's High Cost Economy",
+      "filename": "050-indias-high-cost-economy.md",
+      "word_count": 691,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 51,
+      "title": "Rs 37,000 Crore Black Money in India",
+      "filename": "051-rs-37000-crore-black-money-in-india.md",
+      "word_count": 190,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 52,
+      "title": "Sarkaria Commission Indicts Government",
+      "filename": "052-sarkaria-commission-indicts-government.md",
+      "word_count": 258,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 53,
+      "title": "Rajiv's Neo-Colonial Approach All Along the Line",
+      "filename": "053-rajivs-neo-colonial-approach-all-along-the-line.md",
+      "word_count": 3786,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 54,
+      "title": "Rajiv-Longowal Pact is Unlikely to Lessen Tension",
+      "filename": "054-rajiv-longowal-pact-is-unlikely-to-lessen-tension.md",
+      "word_count": 3398,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 55,
+      "title": "Setback for Tripura Ruling Left Front",
+      "filename": "055-setback-for-tripura-ruling-left-front.md",
+      "word_count": 173,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 56,
+      "title": "AITUC Delegation Visits China",
+      "filename": "056-aituc-delegation-visits-china.md",
+      "word_count": 234,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 57,
+      "title": "45% of Private Corporate Sector Owned by Govt.",
+      "filename": "057-45-of-private-corporate-sector-owned-by-govt.md",
+      "word_count": 284,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 58,
+      "title": "243.2 Lakh Workers in Organised Sector in 1984",
+      "filename": "058-2432-lakh-workers-in-organised-sector-in-1984.md",
+      "word_count": 172,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 59,
+      "title": "Bulging Arsenals of US and Russia",
+      "filename": "059-bulging-arsenals-of-us-and-russia.md",
+      "word_count": 342,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 60,
+      "title": "US Budget Deficits Threaten Global Economy",
+      "filename": "060-us-budget-deficits-threaten-global-economy.md",
+      "word_count": 281,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 61,
+      "title": "USA's Foreign Debt Nearing 500 Billion Dollar",
+      "filename": "061-usas-foreign-debt-nearing-500-billion-dollar.md",
+      "word_count": 467,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 62,
+      "title": "Dollar's “Speculative Bubble” May Create Financial Turmoil",
+      "filename": "062-dollars-speculative-bubble-may-create-financial-turmoil.md",
+      "word_count": 261,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 63,
+      "title": "US Stands Fourth in World Per Capita Income",
+      "filename": "063-us-stands-fourth-in-world-per-capita-income.md",
+      "word_count": 178,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 64,
+      "title": "Eleven Million US Youth Live in Poverty",
+      "filename": "064-eleven-million-us-youth-live-in-poverty.md",
+      "word_count": 79,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 65,
+      "title": "Moscow Relates One More Misinformation",
+      "filename": "065-moscow-relates-one-more-misinformation.md",
+      "word_count": 350,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 66,
+      "title": "Russian Block Takes More UN Aid than Its Contribution",
+      "filename": "066-russian-block-takes-more-un-aid-than-its-contribution.md",
+      "word_count": 198,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 67,
+      "title": "Fall in World Bank Lending",
+      "filename": "067-fall-in-world-bank-lending.md",
+      "word_count": 288,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 68,
+      "title": "UNO's 1985 World Population Report",
+      "filename": "068-unos-1985-world-population-report.md",
+      "word_count": 640,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 69,
+      "title": "Situation of the World Poverty, Malnutrition and Disease",
+      "filename": "069-situation-of-the-world-poverty-malnutrition-and-disease.md",
+      "word_count": 338,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 70,
+      "title": "Crime Rate Rises in Developed Countries",
+      "filename": "070-crime-rate-rises-in-developed-countries.md",
+      "word_count": 260,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 71,
+      "title": "Indonesia Violating Human Rights in East Timor",
+      "filename": "071-indonesia-violating-human-rights-in-east-timor.md",
+      "word_count": 210,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 72,
+      "title": "Women—A Highly Oppressed Lot",
+      "filename": "072-womena-highly-oppressed-lot.md",
+      "word_count": 193,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 73,
+      "title": "A Robot Goes Wild",
+      "filename": "073-a-robot-goes-wild.md",
+      "word_count": 164,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 74,
+      "title": "Trends and Tendencies in the Movement of Capital",
+      "filename": "074-trends-and-tendencies-in-the-movement-of-capital.md",
+      "word_count": 8985,
+      "date": "June 1985"
+    },
+    {
+      "chapter_number": 75,
+      "title": "Expose Bourgeois Parliamentarianism by Rousing the Masses on Important Mass Demands",
+      "filename": "075-expose-bourgeois-parliamentarianism-by-rousing-the-masses-on-important-mass-dema.md",
+      "word_count": 1008,
+      "date": "December 1985"
+    },
+    {
+      "chapter_number": 76,
+      "title": "Programme and Constitution of the Front against Imperialist War (Draft)",
+      "filename": "076-programme-and-constitution-of-the-front-against-imperialist-war-draft.md",
+      "word_count": 1534,
+      "date": "December 1985"
+    },
+    {
+      "chapter_number": 77,
+      "title": "Challenge of Education—A Policy Perspective (Summary)",
+      "filename": "077-challenge-of-educationa-policy-perspective-summary.md",
+      "word_count": 1016,
+      "date": "December 1985"
+    },
+    {
+      "chapter_number": 78,
+      "title": "On the Conception of Reality",
+      "filename": "078-on-the-conception-of-reality.md",
+      "word_count": 6658,
+      "date": "December 1985"
+    },
+    {
+      "chapter_number": 79,
+      "title": "Political Change Demands Broad Mass Unity Based on Both Non-Armed and Armed Struggle",
+      "filename": "079-political-change-demands-broad-mass-unity-based-on-both-non-armed-and-armed-stru.md",
+      "word_count": 940,
+      "date": "March 1986"
+    },
+    {
+      "chapter_number": 80,
+      "title": "On Two Documents Authored by Some Comrades",
+      "filename": "080-on-two-documents-authored-by-some-comrades.md",
+      "word_count": 8743,
+      "date": "March 1986"
+    },
+    {
+      "chapter_number": 81,
+      "title": "Programme and Constitution of the Internationalist Democratic Front (IDF) (Draft)",
+      "filename": "081-programme-and-constitution-of-the-internationalist-democratic-front-idf-draft.md",
+      "word_count": 2885,
+      "date": "March 1986"
+    },
+    {
+      "chapter_number": 82,
+      "title": "Relation between Nature and Society and between Man and Man",
+      "filename": "082-relation-between-nature-and-society-and-between-man-and-man.md",
+      "word_count": 3610,
+      "date": "March 1986"
+    },
+    {
+      "chapter_number": 83,
+      "title": "Annexure 1: Facts Speak for Themselves",
+      "filename": "083-annexure-1-facts-speak-for-themselves.md",
+      "word_count": 1986
+    },
+    {
+      "chapter_number": 84,
+      "title": "Annexure 2: Facts Concerning Science, Imperialist Rearmament and System and India",
+      "filename": "084-annexure-2-facts-concerning-science-imperialist-rearmament-and-system-and-india.md",
+      "word_count": 12056
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T20:00:43.564742",
+  "reorganization_note": "Restructured to match PDF Table of Contents (81 articles + Foreword + 2 Annexures = 84 entries). Duplicates removed, split sections merged."
+}

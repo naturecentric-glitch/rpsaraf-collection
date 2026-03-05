@@ -1,0 +1,20 @@
+## CPM’s Latest About-turn
+May 1981
+
+On April 20, 1981, at the end of a three-day meeting of his party’s politburo, E.M.S. Namboodiripad made a press statement that “his party is prepared to collaborate with the BJP in resisting the authoritarian moves of the Congress-I and attacks on the democratic rights of the people.” He categorically stated that “the CPM did not believe in treating other parties or individuals as ‘untouchables’ and dividing them in water-tight compartments. He saw nothing wrong in cooperating with the BJP on one issue and fighting it on other fronts.” (Indian Express, 23.04.1981).
+
+This statement was, rightly, commented upon as a shift in the CPM’s party line. Besides, the CPM’s collaboration offer was outrightly rejected by the BJP itself which hit the CPM by declaring to oppose its totalitarianism. This adverse reaction created resentment among the CPM’s cadre as well as within its new ally, the CPI. Thereupon the CPM tried to retrace its position through a clarification which, as published in its official organ, the Peoples Democracy (03.05.1981), reads as follows:
+
+“The politburo of the Communist Party of India (Marxist) is amused at a press report about our ‘political offer’ to the BJP and still more amused at the reaction of certain BJP leaders who are setting conditions before accepting the ‘offer’. It should be clear to all sane persons that, there could be no such ‘offer’ considering the wide gulf that yawns between the two parties on vital questions of internal and external policies. All that was said at the press conference after the politburo meeting was that the BJP, in view of its declared opposition to the Congress (I) government, cannot be excluded in an appeal to fight the authoritarian forces.
+
+It is for the BJP to decide whether it wants to fight the authoritarian forces without setting any conditions. It seems it is out for setting conditions before agreeing to support the fight. Our party has always held that maximum understanding among political parties on such issues as defence of democracy, opposition to presidential form of government, conspiracies against Left-oriented governments will be of great help in the fight against authoritarianism.”
+
+This clarification, despite being substantially different from EMS’s above-stated press statement, too fails to conceal the shift in CPM’s stand. Obviously, it confers upon the BJP the right to join any opposition front if the latter chooses to join one. But who does not know that, times out of number, the CPM has, during the past two years, condemned the BJP as a communal and reactionary party and declared communalism as its main enemy. In this period, one of its main conditions in seeking joint action with other “opposition parties” in a common front was to keep the BJP out. Now, overnight it is ready to join with the BJP in its game of power.
+
+This is not the first or last of its kind in the history of CPM’s about-turns. Since its formation, it has often changed its ideo-political position within the framework of the same basic situation.
+
+For example, around 1970, the CPM used to regard the then opposition parties (the JS, BLD, etc.) as reactionary and the then ruling Indira clique as progressive (that is why, at that time, it pronounced bank nationalisation as a step forward; supported V.V. Giri, a candidate of the ruling clique in the Presidential election; and voted in favour of the Indira government at the time of the famous 1970 no-confidence motion in the Parliament against the former). But around 1974, it made an about-turn and, though the situation had undergone no basic change, it began to consider the Indira clique as the main enemy and the “opposition parties” as its friends.
+
+Similarly, before the fourth general election (1967), it used to hold the then Jan Sangh as “anti-national.” But, after the formation of the Jan Sangh-dominated united front governments in Punjab, UP, Bihar, etc., it lent its full support to the former.
+
+May 1981

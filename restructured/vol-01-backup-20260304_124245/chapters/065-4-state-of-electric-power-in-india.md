@@ -1,0 +1,29 @@
+## 4. State Of Electric Power In India
+
+The electric power industry in India is now more than a century old. During the first 50 years of its existence, it was able to establish a total installed capacity of 1362 MW (at the time of India’s independence in 1947). In the post-1947 period, it began to develop at a little faster speed. In 1950, it grew to 1,713 MW and has today grown to around 1,09,973 MW (Thermal 78,340 MW, i.,e., 71.2 percent; Hydal 28,910 MW, i.e., 26.3 percent; and Nuclear 2,720 MW, i.e., 2.5 percent). Obviously, most of the generation is thermal one and predominated by the central and state governments.
+
+To regulate the electric power sector, the first Indian Electricity Act was enacted in 1910, followed by a comprehensive legislation to regulate the electric power supply, called the Electricity Supply Act 1948. It was first amended in 1976. Thereafter in 1991, it was again modified to facilitate private investment. To provide healthy competition and transparency to private investors, the Electricity Regulatory Commission Act, 1998 was enacted. Now the newly enacted Electricity Act 2003 has replaced all the preceding electricity laws.
+
+In the pre-2003 Electricity Act period, the traditional or the regulated electric power system, including its processes of generation, transmission and distribution, was managed by the central government or a single utility. Now when the generation, transmission and distribution and the controlling system under the new Electricity Act, 2003 are separated in terms of management and ownership, the electric power system is said to be deregulated. The deregulation process has already started with the restructuring of State Electricity Boards.
+
+The electric power position as it stands today presents a poor picture. As against the world’s average per capita consumption of 2,074 units (kilowatt hour), India has 350. Forty-four percent of its population live without electricity and the majority of those who get electricity receive poor supplies with frequent breakdowns. With investment required far exceeding the available resources, additions to generation capacity have constantly fallen short of target by 40-50 percent. Energy and peak shortages of 7 percent and 12 percent respectively have led to blackouts despite improvements in the plant load factor of thermal stations all over the country. Transmission and distribution (T&D) losses which are equivalent to power produced and not paid for, are at the level around 45-50 percent, pilferage being the major contributor. Cross subsidies continue to foster an imbalance in the tariffs leading to some State Electricity Boards (SEB) officials conniving in power theft which is rampant due to deficiencies in metering and aggregating activities based on energy audit principles.
+
+Given the above facts, if we look at the actual availability of electric power in India, it is in fact 50 percent of the total output. The reason being 50 percent of the entire generated electric power is wasted in the transmission losses (24-27 percent) and the theft (about 25 percent). If the officially estimated 7 percent deficit (in the total electric power production) is added to the wasted 50 percent power, the total deficiency of electric power in the country comes up to 57 percent. This deficit implies that India’s present system of electrical distribution is only 43 percent or at the most 50 percent efficient. This huge gap in the supply and demand of electric power is reflected in constant blackouts in the countryside and urban slum areas plus bastis of poor people.
+
+Power shortage constantly goes on retarding the production, both in industry and agriculture. The loss to the Indian economy due to power shortage is now estimated to be around 3 percent of India’s GDP. According to one estimate, it ( i.e., economic loss) amounted to Rs 50,000 crores last year.
+
+As per the latest expert reports, the cost of electric power production stands at Rs 3 per unit, while it is being sold at a little over Rs 2 per unit. Still, in the global context, India’s reduced electric price (a little over Rs 2 per unit ) is twice that of international rates. Irregular supply and frequent voltage fluctuations are some other notable features.
+
+Coming to different states in India, the situation, if not worse, is equally bad. All SEBs are running on loss which runs into billions of rupees. In the year 2000-01, it amounted to Rs 26,013 crores. Obviously, this vital resource has financially become unsustainable. The amount of loss differs from state to state, but every SEB is in the grip of a financial crisis.
+
+Other significant features as mentioned in an official publication (orientation programme on power sector reforms- 2001, issued by the ministry of power, GOI ) of the Indian electric power sector are as under:
+
+* Commercial losses of SEBs increased from Rs 11,305 crores in 1996-97 to Rs 26,013 crores in 2000-01.
+* Internal resources generation deteriorated from Rs (-)2,091 crores in 1996-97 to RS (-)13,093 crores in 2000-01.
+* Out of total energy generated, it is estimated that only 55 percent (Rs 62,000 crores) is billed and only 41 percent (Rs 46,000 crores) is realised.
+* Gap between the average revenue realisation / unit of power and the average cost of supply went up from 50 paise in 1996-97 to 92 paise in 2000-01.
+* Industrial and commercial consumers are charged tariff higher than the average cost.
+* Reported T&D losses of 25 percent have been grossly under-estimated. Actual T&D loss varies between 40 percent to 50 percent (in developed countries, T&D losses account for 10 percent). The loss to SEB’s due to theft is estimated at Rs 20,000 crores annually.
+* Inefficient use of electricity by the end consumers.
+* Lack of grid disciplines.
+* Inadequate inter-regional transmission links.

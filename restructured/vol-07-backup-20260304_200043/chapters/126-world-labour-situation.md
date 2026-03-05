@@ -1,0 +1,4 @@
+## World Labour Situation
+Indian Express, 26.01.1985, P 8
+
+There had been a general deterioration in the world labour situation, according to ILO’s second world labour report which was released in Geneva recently. The report said in many developing countries occupational safety record was dismal. In the agricultural sector alone, the third world labour suffered an annual death rate of 33,000 and 8,000,000 non-fatal injuries. Sector-wise, mining and building industries were more accident prone...The developing countries had total of 665 million young people. By 1990 the figure was expected to go up to 815 and by the turn of the century to 900 million. However, this man-power was not getting sufficient training in productive areas contributing to the unemployment explosion. One main stumbling block was lack of financial resources to organise training facilities.

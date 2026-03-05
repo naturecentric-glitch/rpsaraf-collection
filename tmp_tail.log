@@ -1,0 +1,100 @@
+    [restructure] Retrying in 15s...
+INFO:     127.0.0.1:59272 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59282 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59296 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:48632 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48646 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48648 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48632 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [restructure] API error attempt 4/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    [restructure] Retrying in 20s...
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:51588 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51598 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51608 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51624 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:40560 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40576 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40580 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40560 - "GET /api/translations/status HTTP/1.1" 200 OK
+→ 3745w (98%) retention=98%
+[restructure] Vol 1 chunk 18/63 (3945w)... [auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:59244 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59254 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59266 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59276 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [restructure] API error attempt 1/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    [restructure] Retrying in 5s...
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:52496 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52504 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52508 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52496 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:41244 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41256 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41262 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41270 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [restructure] API error attempt 2/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    [restructure] Retrying in 10s...
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:43850 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43858 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43860 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43850 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+    [restructure] API error attempt 3/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    [restructure] Retrying in 15s...
+INFO:     127.0.0.1:43512 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43528 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43532 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43542 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:53796 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53800 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53796 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [restructure] API error attempt 4/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    [restructure] Retrying in 20s...
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:59868 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59872 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59882 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59892 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:56410 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56418 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56432 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56448 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [restructure] API error attempt 5/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+    [restructure] Retrying in 25s...
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:53170 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53190 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53194 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:57020 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57030 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57034 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57020 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [restructure] API error attempt 6/6: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+
+    [restructure] Chunk 18 failed (round 1/3), cooling down 60s...
+INFO:     127.0.0.1:44864 - "GET /api/status HTTP/1.1" 404 Not Found
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:51488 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51492 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51500 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51504 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51514 - "GET /api/translations/status HTTP/1.1" 200 OK
+[auto-translate] No restructured volumes yet — waiting 60s
+INFO:     127.0.0.1:56986 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56990 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56998 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56986 - "GET /api/translations/status HTTP/1.1" 200 OK
+→ 3881w (98%) retention=99%
+[restructure] Vol 1 chunk 19/63 (3861w)... 

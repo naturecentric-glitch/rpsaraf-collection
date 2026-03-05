@@ -1,4 +1,0 @@
-## I. Why Nature-Human Centric Peoples Movement (NHCPM)?
-1. The need for the above movement arises from the present basic world reality where humankind (as well as other bio-phenomena) has been challenged by a grave environmental threat, on the one hand, and an extremely serious social crisis, on the other. Such a life and death issue makes it incumbent upon us to build a peoples movement which stands for a realistic response to defuse the enviro-bio crisis and to rally and organise the people around this programme.
-2. The Nature-Human Centric Peoples Movement is a voluntary organisation, not dependent on any grant or financial help from the government or any other external or internal agency for its activities. It raises all the necessary funds from its members, sympathisers and rational and reasonable people in all walks of life.
-3. For special initiatives, like running a major campaign or function, it collects donations from the public.

@@ -1,0 +1,19 @@
+## More on Poland’s All-round Crisis
+
+The above-said crisis knows no abating. The seven months old mass ferment goes on with full steam ahead. The situation continues to be inflammatory.
+
+Reports from Poland indicate that the Polish economy is in shambles. It is under debt (particularly Russian, but western imperialist powers too) from head to foot. Unemployment, price rise and shortages of essential goods are its recurring features. There is serious food deficiency. Meat and butter are available only against special grocery coupons. All commodities are less than demand. New price increases could be expected for groceries and services. Politically, the “Communist” Party in Poland is totally isolated.
+
+According to an estimate, only 3 per cent of the population support the party leadership. Party functionaries abhor mass meetings, because, at very such meetings a bundle of allegations is hurled at them. One-third of the old Central Committee has been thrown out; of the 49 regional party leaders, 29 have already been dismissed. Four Prime Ministers have been replaced one after the other in the past one year.
+
+Why did, after 35 years of proletarian revolution, Poland reach this stage of degeneration—this question has been dealt with in the 12th (December 1980) issue of our magazine. Here we only state that the process of degeneration in Poland from a revolutionary to a capitalist (or revisionist) country, is not a Polish phenomenon alone. But it has, in varying degrees, occurred in all the former proletarian countries (excepting Albania as yet). This means that the root of this process has everywhere been the same.
+
+Some rightly say that the root of this process lies in revisionism. But this needs further elaboration. Because revisionism itself is an affect (the ideology and politics of the bourgeoisie under Marxian garb) and not a cause (the bourgeois relations of production or basis). So, the question arises: Did such a powerful revisionism which engulfed the superstructures of all the former proletarian countries arise from the old or the new basis? To say that its basis lies in the remnants of the old exploiting classes and imperialism is tantamount to stating half the truth. From the old basis, there of course do emerge a few revisionists here and there and these revisionists may, in a given international and domestic balance of forces, be able to cause degeneration in one or two proletarian countries. But the emergence of all-powerful revisionist cliques in all the proletarian countries and the degeneration of their entire lot in the same manner could not have happened without the development of a powerful capitalist force and its representative class.
+
+As already discussed in our previous issues, this new basis has been the bureaucratic monopoly capitalistic one from which has emerged its representative class—the bureaucratic monopoly capitalist one. It consists of three strata: the party capitalist roaders, the bureaucrats and specialists, and the remnants of the old exploiting classes.
+
+Since the new basis and its representative class originated in more or less identical way in all the former proletarian countries, logically its source should, and must, be traced in a single thing. In our view, it lies in the un-Marxist theory of “socialism in one country” (dealt with in the June 1980 issue of our magazine). It is this theory which has, both economically and politically, transformed the former proletarian countries from revolutionary into capitalist ones.
+
+Obviously, the way out lies in summing-up the process of degeneration and its root. Only then the proletariat, whether in Poland or anywhere else can fulfil its historical mission of overthrowing the moribund imperialist society and of establishing the new socialist one.
+
+February 1981

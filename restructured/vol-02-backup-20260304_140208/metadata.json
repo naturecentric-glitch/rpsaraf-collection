@@ -1,0 +1,514 @@
+{
+  "volume_number": 2,
+  "total_pages": 525,
+  "total_words": 205007,
+  "total_articles": 84,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Untitled Section",
+      "filename": "001-untitled-section.md",
+      "word_count": 123
+    },
+    {
+      "chapter_number": 2,
+      "title": "FOREWORD",
+      "filename": "002-foreword.md",
+      "word_count": 1251
+    },
+    {
+      "chapter_number": 3,
+      "title": "CONTENTS",
+      "filename": "003-contents.md",
+      "word_count": 818
+    },
+    {
+      "chapter_number": 4,
+      "title": "Marxism—A Theory Of Economic Fundamentalism",
+      "filename": "004-marxisma-theory-of-economic-fundamentalism.md",
+      "word_count": 5432
+    },
+    {
+      "chapter_number": 5,
+      "title": "Gandhism—A Theory Of Reformed Hindu Humanism",
+      "filename": "005-gandhisma-theory-of-reformed-hindu-humanism.md",
+      "word_count": 4509
+    },
+    {
+      "chapter_number": 6,
+      "title": "V. Gandhian Practice",
+      "filename": "006-v-gandhian-practice.md",
+      "word_count": 1241
+    },
+    {
+      "chapter_number": 7,
+      "title": "VI. Was Satyagraha Main Weapon For Freedom",
+      "filename": "007-vi-was-satyagraha-main-weapon-for-freedom.md",
+      "word_count": 623
+    },
+    {
+      "chapter_number": 8,
+      "title": "VII. Satyagraha As A Weapon For Social Regeneration",
+      "filename": "008-vii-satyagraha-as-a-weapon-for-social-regeneration.md",
+      "word_count": 215
+    },
+    {
+      "chapter_number": 9,
+      "title": "VIII. Why Gandhism Could Not Work",
+      "filename": "009-viii-why-gandhism-could-not-work.md",
+      "word_count": 1268
+    },
+    {
+      "chapter_number": 10,
+      "title": "RSS’ Hindutva—A Theory Of Hindu Fundamentalism",
+      "filename": "010-rss-hindutvaa-theory-of-hindu-fundamentalism.md",
+      "word_count": 12152
+    },
+    {
+      "chapter_number": 11,
+      "title": "Mandalism—A Caste-Based Theory Of Fake Justice",
+      "filename": "011-mandalisma-caste-based-theory-of-fake-justice.md",
+      "word_count": 2591
+    },
+    {
+      "chapter_number": 12,
+      "title": "Caste Hierarchy—An Outgoing Unjust And Oppressive Theory",
+      "filename": "012-caste-hierarchyan-outgoing-unjust-and-oppressive-theory.md",
+      "word_count": 4223
+    },
+    {
+      "chapter_number": 13,
+      "title": "Indo-Pak Summit",
+      "filename": "013-indo-pak-summit.md",
+      "word_count": 4788
+    },
+    {
+      "chapter_number": 14,
+      "title": "Indian Budget 1999-2000 On The Fiscal Brink",
+      "filename": "014-indian-budget-1999-2000-on-the-fiscal-brink.md",
+      "word_count": 6085
+    },
+    {
+      "chapter_number": 15,
+      "title": "India’s 1999-General Elections: Change For The Better Or Face Gradual Destabilisation",
+      "filename": "015-indias-1999-general-elections-change-for-the-better-or-face-gradual-destabilisat.md",
+      "word_count": 3499
+    },
+    {
+      "chapter_number": 16,
+      "title": "Kargil Conflict And Festering Jammu-Kashmir Problem Product Of Jingoist Indo-Pak Nationalisms Way Out In Inter-Dependent National Vision",
+      "filename": "016-kargil-conflict-and-festering-jammu-kashmir-problem-product-of-jingoist-indo-pak.md",
+      "word_count": 2452
+    },
+    {
+      "chapter_number": 17,
+      "title": "Quality Of Human Rights Reflects The Nature Of A Social System, Peoples Awakening Main Guarantee For Ensuring Human Rights",
+      "filename": "017-quality-of-human-rights-reflects-the-nature-of-a-social-system-peoples-awakening.md",
+      "word_count": 3497
+    },
+    {
+      "chapter_number": 18,
+      "title": "Challenges Facing India At The Threshold Of 3rd Millennium Heading Towards An Uncertain Future, Needed A New Vision of Inter-Dependence Of Nations",
+      "filename": "018-challenges-facing-india-at-the-threshold-of-3rd-millennium-heading-towards-an-un.md",
+      "word_count": 4923
+    },
+    {
+      "chapter_number": 19,
+      "title": "(I) Indian Systemic Norms Of Behaviour",
+      "filename": "019-i-indian-systemic-norms-of-behaviour.md",
+      "word_count": 617
+    },
+    {
+      "chapter_number": 20,
+      "title": "II. Causes Of Getting Matters Wrong",
+      "filename": "020-ii-causes-of-getting-matters-wrong.md",
+      "word_count": 1285
+    },
+    {
+      "chapter_number": 21,
+      "title": "III. Managing Matters Realistically",
+      "filename": "021-iii-managing-matters-realistically.md",
+      "word_count": 2724
+    },
+    {
+      "chapter_number": 22,
+      "title": "Humanity Entering A New Millennium",
+      "filename": "022-humanity-entering-a-new-millennium.md",
+      "word_count": 4667
+    },
+    {
+      "chapter_number": 23,
+      "title": "II. Reasons Underlying Human Challenges",
+      "filename": "023-ii-reasons-underlying-human-challenges.md",
+      "word_count": 866
+    },
+    {
+      "chapter_number": 24,
+      "title": "III. A Rational Option",
+      "filename": "024-iii-a-rational-option.md",
+      "word_count": 1500
+    },
+    {
+      "chapter_number": 25,
+      "title": "N-weapons—A Threat To All Living Organisms: A Product of Hawkish Nationalism, Demand Time-bound Destruction And Interim UN Control",
+      "filename": "025-n-weaponsa-threat-to-all-living-organisms-a-product-of-hawkish-nationalism-deman.md",
+      "word_count": 3345
+    },
+    {
+      "chapter_number": 26,
+      "title": "1999-Peoples Message No Single Party Worthy Of Ruling Alone",
+      "filename": "026-1999-peoples-message-no-single-party-worthy-of-ruling-alone.md",
+      "word_count": 2258
+    },
+    {
+      "chapter_number": 27,
+      "title": "Jammu-Kashmir Problem Hawkish Line Will Doom Us All, Common Solution Saves Jammu-Kashmir, Pakistan And India",
+      "filename": "027-jammu-kashmir-problem-hawkish-line-will-doom-us-all-common-solution-saves-jammu.md",
+      "word_count": 3928
+    },
+    {
+      "chapter_number": 28,
+      "title": "Presidential Address: Vajpayee Government’s Misdirected Agenda",
+      "filename": "028-presidential-address-vajpayee-governments-misdirected-agenda.md",
+      "word_count": 1125
+    },
+    {
+      "chapter_number": 29,
+      "title": "(B) Vajpayee Government’s National Perspective",
+      "filename": "029-b-vajpayee-governments-national-perspective.md",
+      "word_count": 818
+    },
+    {
+      "chapter_number": 30,
+      "title": "(C) Vajpayee Government’s Political Perspective",
+      "filename": "030-c-vajpayee-governments-political-perspective.md",
+      "word_count": 529
+    },
+    {
+      "chapter_number": 31,
+      "title": "(D) Vajpayee Government’s Economic Agenda",
+      "filename": "031-d-vajpayee-governments-economic-agenda.md",
+      "word_count": 931
+    },
+    {
+      "chapter_number": 32,
+      "title": "(E) Vajpayee Government’s Anti-Corruption Agenda",
+      "filename": "032-e-vajpayee-governments-anti-corruption-agenda.md",
+      "word_count": 328
+    },
+    {
+      "chapter_number": 33,
+      "title": "(F) Vajpayee Government’s Social Agenda",
+      "filename": "033-f-vajpayee-governments-social-agenda.md",
+      "word_count": 838
+    },
+    {
+      "chapter_number": 34,
+      "title": "(G) Vajpayee Government’s First Few Deeds",
+      "filename": "034-g-vajpayee-governments-first-few-deeds.md",
+      "word_count": 525
+    },
+    {
+      "chapter_number": 35,
+      "title": "More On Trade Unionism Today*",
+      "filename": "035-more-on-trade-unionism-today.md",
+      "word_count": 6517
+    },
+    {
+      "chapter_number": 36,
+      "title": "VI. Some Important Issues Of Discussion",
+      "filename": "036-vi-some-important-issues-of-discussion.md",
+      "word_count": 2377
+    },
+    {
+      "chapter_number": 37,
+      "title": "A Note On The Issue Of Autonomy In J&K with special reference to reports of the State Autonomy Committee (SAC) and the Regional Autonomy Committee (RAC)— a topic of discussion in a seminar organised by the Political Science Department of the Jammu University",
+      "filename": "037-a-note-on-the-issue-of-autonomy-in-jk-with-special-reference-to-reports-of-the-s.md",
+      "word_count": 44
+    },
+    {
+      "chapter_number": 38,
+      "title": "Rationality And Relevance Of Autonomy In The Context Of Jammu-Kashmir Problem",
+      "filename": "038-rationality-and-relevance-of-autonomy-in-the-context-of-jammu-kashmir-problem.md",
+      "word_count": 4438
+    },
+    {
+      "chapter_number": 39,
+      "title": "Problem of Child Labour—The Worst Social Crime",
+      "filename": "039-problem-of-child-labourthe-worst-social-crime.md",
+      "word_count": 3815
+    },
+    {
+      "chapter_number": 40,
+      "title": "Jammu-Kashmir Problem",
+      "filename": "040-jammu-kashmir-problem.md",
+      "word_count": 6350
+    },
+    {
+      "chapter_number": 41,
+      "title": "VIII. Historic Responsibility Of Jammu-Kashmir People",
+      "filename": "041-viii-historic-responsibility-of-jammu-kashmir-people.md",
+      "word_count": 350
+    },
+    {
+      "chapter_number": 42,
+      "title": "IX. To Sum Up",
+      "filename": "042-ix-to-sum-up.md",
+      "word_count": 40
+    },
+    {
+      "chapter_number": 43,
+      "title": "A Note To APHC Executive",
+      "filename": "043-a-note-to-aphc-executive.md",
+      "word_count": 3046
+    },
+    {
+      "chapter_number": 44,
+      "title": "Our Party’s Chronic Problem",
+      "filename": "044-our-partys-chronic-problem.md",
+      "word_count": 3428
+    },
+    {
+      "chapter_number": 45,
+      "title": "National Formulas Are Not Answers To Global Problems Times Call For An Environment And Human-Friendly Agenda",
+      "filename": "045-national-formulas-are-not-answers-to-global-problems-times-call-for-an-environme.md",
+      "word_count": 3167
+    },
+    {
+      "chapter_number": 46,
+      "title": "A Pro-Nature And Pro-Human Agriculture Alone Can Serve Human Community",
+      "filename": "046-a-pro-nature-and-pro-human-agriculture-alone-can-serve-human-community.md",
+      "word_count": 806
+    },
+    {
+      "chapter_number": 47,
+      "title": "Programme Of the Kheti Bari And Kisan Vikas Front, Punjab",
+      "filename": "047-programme-of-the-kheti-bari-and-kisan-vikas-front-punjab.md",
+      "word_count": 3838
+    },
+    {
+      "chapter_number": 48,
+      "title": "CHAPTER THREE",
+      "filename": "048-chapter-three.md",
+      "word_count": 2142
+    },
+    {
+      "chapter_number": 49,
+      "title": "CONSTITUTION OF THE KHETI BARI AND KISAN VIKAS FRONT, PUNJAB",
+      "filename": "049-constitution-of-the-kheti-bari-and-kisan-vikas-front-punjab.md",
+      "word_count": 238
+    },
+    {
+      "chapter_number": 50,
+      "title": "CONSTITUTION OF THE KHETI BARI AND KISAN VIKAS FRONT, PUNJAB",
+      "filename": "050-constitution-of-the-kheti-bari-and-kisan-vikas-front-punjab.md",
+      "word_count": 814
+    },
+    {
+      "chapter_number": 51,
+      "title": "Situation Of Electric Power Sector With Particular Reference To Punjab",
+      "filename": "051-situation-of-electric-power-sector-with-particular-reference-to-punjab.md",
+      "word_count": 1814
+    },
+    {
+      "chapter_number": 52,
+      "title": "State Of The Telecom Sector In India",
+      "filename": "052-state-of-the-telecom-sector-in-india.md",
+      "word_count": 2286
+    },
+    {
+      "chapter_number": 53,
+      "title": "Basic Declaration Of The Front For Trilateral Resolution Of JK Problem Its Evolutionary Process And Future",
+      "filename": "053-basic-declaration-of-the-front-for-trilateral-resolution-of-jk-problem-its-evolu.md",
+      "word_count": 1874
+    },
+    {
+      "chapter_number": 54,
+      "title": "Tripartite Dialogue—A Realistic Way To Solve JK Problem; Tripartite Solution—The Most Appropriate Answer To JK Problem; Shared Development—The Only Future of JK, Pak And India",
+      "filename": "054-tripartite-dialoguea-realistic-way-to-solve-jk-problem-tripartite-solutionthe-mo.md",
+      "word_count": 3079
+    },
+    {
+      "chapter_number": 55,
+      "title": "World’s General Trend Points Out A Common Future Of India, Pakistan And JK People",
+      "filename": "055-worlds-general-trend-points-out-a-common-future-of-india-pakistan-and-jk-people.md",
+      "word_count": 2954
+    },
+    {
+      "chapter_number": 56,
+      "title": "Front For The Trilateral Resolution Of JK Problem, Press Release",
+      "filename": "056-front-for-the-trilateral-resolution-of-jk-problem-press-release.md",
+      "word_count": 424
+    },
+    {
+      "chapter_number": 57,
+      "title": "An Appeal To The Indo-Pak Summit By The Front For The Trilateral Resolution Of JK Problem",
+      "filename": "057-an-appeal-to-the-indo-pak-summit-by-the-front-for-the-trilateral-resolution-of-j.md",
+      "word_count": 2454
+    },
+    {
+      "chapter_number": 58,
+      "title": "Agra Summit And Thereafter",
+      "filename": "058-agra-summit-and-thereafter.md",
+      "word_count": 1402
+    },
+    {
+      "chapter_number": 59,
+      "title": "Declaration of Jammu Division As A Disturbed Area Is No Answer To JK Problem",
+      "filename": "059-declaration-of-jammu-division-as-a-disturbed-area-is-no-answer-to-jk-problem.md",
+      "word_count": 439
+    },
+    {
+      "chapter_number": 60,
+      "title": "Defining Moment For The World Both Super-Powerism And Terrorism Are Socially Undesirable; Needed A Pro-Human And Pro-Nature Agenda",
+      "filename": "060-defining-moment-for-the-world-both-super-powerism-and-terrorism-are-socially-und.md",
+      "word_count": 4810
+    },
+    {
+      "chapter_number": 61,
+      "title": "A Pro-human And Pro-Nature Agenda",
+      "filename": "061-a-pro-human-and-pro-nature-agenda.md",
+      "word_count": 1223
+    },
+    {
+      "chapter_number": 62,
+      "title": "Statement On September 11 Tragic Events By The Front For The Trilateral Resolution Of Jammu-Kashmir Problem",
+      "filename": "062-statement-on-september-11-tragic-events-by-the-front-for-the-trilateral-resoluti.md",
+      "word_count": 452
+    },
+    {
+      "chapter_number": 63,
+      "title": "Nation-State: Main Factor Of Creating Terrorism",
+      "filename": "063-nation-state-main-factor-of-creating-terrorism.md",
+      "word_count": 5111
+    },
+    {
+      "chapter_number": 64,
+      "title": "Peace And Reconciliation Is The Demand Of Our Times",
+      "filename": "064-peace-and-reconciliation-is-the-demand-of-our-times.md",
+      "word_count": 2146
+    },
+    {
+      "chapter_number": 65,
+      "title": "Rising Tension Between India And Pakistan And The Way-Out",
+      "filename": "065-rising-tension-between-india-and-pakistan-and-the-way-out.md",
+      "word_count": 3342
+    },
+    {
+      "chapter_number": 66,
+      "title": "A Letter From Front For The Trilateral Resolution Of JK Problem Addressed To Mr. Colin Powell, The US Foreign Secretary On Present Indo-Pak Stand-off And JK Problem",
+      "filename": "066-a-letter-from-front-for-the-trilateral-resolution-of-jk-problem-addressed-to-mr.md",
+      "word_count": 953
+    },
+    {
+      "chapter_number": 67,
+      "title": "Way Out Of Workers Spiraling Depression Ending Labour Subordination And Establishing Labour-Capital Partnership",
+      "filename": "067-way-out-of-workers-spiraling-depression-ending-labour-subordination-and-establis.md",
+      "word_count": 6957
+    },
+    {
+      "chapter_number": 68,
+      "title": "An Attempt To Understand Change And Development In Human Society",
+      "filename": "068-an-attempt-to-understand-change-and-development-in-human-society.md",
+      "word_count": 3128
+    },
+    {
+      "chapter_number": 69,
+      "title": "VII. Evolution Of Human Species—A Part Of General Process Of Nature",
+      "filename": "069-vii-evolution-of-human-speciesa-part-of-general-process-of-nature.md",
+      "word_count": 1257
+    },
+    {
+      "chapter_number": 70,
+      "title": "VIII. Basis Of Human Society",
+      "filename": "070-viii-basis-of-human-society.md",
+      "word_count": 108
+    },
+    {
+      "chapter_number": 71,
+      "title": "IX. Inter-action Between Nature And Human Society And Within Human Society",
+      "filename": "071-ix-inter-action-between-nature-and-human-society-and-within-human-society.md",
+      "word_count": 5414
+    },
+    {
+      "chapter_number": 72,
+      "title": "X. Sum Up",
+      "filename": "072-x-sum-up.md",
+      "word_count": 554
+    },
+    {
+      "chapter_number": 73,
+      "title": "* Various Viewpoints (from page 426)",
+      "filename": "073--various-viewpoints-from-page-426.md",
+      "word_count": 1541
+    },
+    {
+      "chapter_number": 74,
+      "title": "2002-Themes Of World Economic Forum, UN-World Summit And World Social Forum On World Inequality And Poverty And An Alternative Nature-Human Centric Model",
+      "filename": "074-2002-themes-of-world-economic-forum-un-world-summit-and-world-social-forum-on-wo.md",
+      "word_count": 2525
+    },
+    {
+      "chapter_number": 75,
+      "title": "II. Implications of Three World Meets",
+      "filename": "075-ii-implications-of-three-world-meets.md",
+      "word_count": 1139
+    },
+    {
+      "chapter_number": 76,
+      "title": "III. An Alternative Model",
+      "filename": "076-iii-an-alternative-model.md",
+      "word_count": 3791
+    },
+    {
+      "chapter_number": 77,
+      "title": "An Appeal to 2002-UN World Summit On Sustainable Development In Johannesburg",
+      "filename": "077-an-appeal-to-2002-un-world-summit-on-sustainable-development-in-johannesburg.md",
+      "word_count": 173
+    },
+    {
+      "chapter_number": 78,
+      "title": "Choice Is Clear: Survival Or Extinction; There Is No Third Alternative; Let This Summit Be A Turning-Point In Securing Our Future",
+      "filename": "078-choice-is-clear-survival-or-extinction-there-is-no-third-alternative-let-this-su.md",
+      "word_count": 3444
+    },
+    {
+      "chapter_number": 79,
+      "title": "II. Sociological Roots As Well As Basic And Immediate Reasons Of Eco-Bio Crisis",
+      "filename": "079-ii-sociological-roots-as-well-as-basic-and-immediate-reasons-of-eco-bio-crisis.md",
+      "word_count": 1891
+    },
+    {
+      "chapter_number": 80,
+      "title": "III. A Response To Eco-Bio Crisis Can Come From A Nature-Human Centric Agenda",
+      "filename": "080-iii-a-response-to-eco-bio-crisis-can-come-from-a-nature-human-centric-agenda.md",
+      "word_count": 2509
+    },
+    {
+      "chapter_number": 81,
+      "title": "2002-Johannesburg UN Earth Summit Pushes Human Community Towards A Dangerous Course By Adopting Corporate Agenda As the Engine Of Sustainable Development",
+      "filename": "081-2002-johannesburg-un-earth-summit-pushes-human-community-towards-a-dangerous-cou.md",
+      "word_count": 219
+    },
+    {
+      "chapter_number": 82,
+      "title": "UN Earth Summit Pushes Human Community Towards A Dangerous Course By Adopting Corporate Agenda As the Engine Of Sustainable Development",
+      "filename": "082-un-earth-summit-pushes-human-community-towards-a-dangerous-course-by-adopting-co.md",
+      "word_count": 4425
+    },
+    {
+      "chapter_number": 83,
+      "title": "VII. How Corpotate-Based Sustainable Development Model Will Affect Eco-Bio Crisis",
+      "filename": "083-vii-how-corpotate-based-sustainable-development-model-will-affect-eco-bio-crisis.md",
+      "word_count": 443
+    },
+    {
+      "chapter_number": 84,
+      "title": "VIII. A Realistic Response To The Eco-Bio Crisis",
+      "filename": "084-viii-a-realistic-response-to-the-eco-bio-crisis.md",
+      "word_count": 3342
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

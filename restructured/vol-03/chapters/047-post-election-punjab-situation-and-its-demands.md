@@ -1,0 +1,60 @@
+## Post-Election Punjab Situation And Its Demands
+
+### I. Present State Of Affairs In Punjab
+The post-election situation in Punjab is still marked by peoples expectations from the Prakash Singh Badal government. Nearly forty days after the formation of this government, they are closely watching how this government, which has come into power on the pledge of bringing peace and prosperity to Punjab, fulfils its promises in practice.
+
+No doubt, the Badal government has, since its assumption of office, taken certain helpful measures, like the providing of free power and water to the agriculturists, concessions to the prisoners, the on spot action on individual and collective public complaints, etc., to provide relief to certain sections of people. But this constitutes only a very small part of the social needs of the Punjabis.
+
+The challenges facing Punjab are varied and gigantic. The principle ones are: the agricultural crisis (as reflected by the land degradation, air and water pollution and deforestation), unemployment, poverty, corruption, defective educational system, poor health services (particularly the increasing pollution of the drinking water), inadequate infrastructure (particularly the erratic supply of power), the nominal rule of law, securing autonomy for Punjab, Punjabi unity (or the establishing of close Hindu-Sikh relations), the stability of the present government, etc. So far, the Badal government has found no time to attend to these issues.
+
+### II. Government’s Attitude Towards Challanges Facing Punjab
+How does the Badal government propose to tackle the above problems in the days ahead has not yet appeared in a concrete form. However, the official signals concerning these issues do not indicate any change in the desirable direction.
+
+(a) On the agricultural front, the Badal regime seems inclined to pursue the same old policy of chemotherapy, with certain enhanced concessions to the farmers concerning the supply of inputs and the marketing of output. This means that it has no alternative options to the present crisis-ridden agricultural policy. Obviously, Punjab is going to face a grave threat from the severe degeneration of its agricultural land, pollution of drinking water, exhaustion of water resources, deforestation of its already depleted forest cover—thus resulting in the unsustainability of its agriculture, fall in its agricultural production and, above all, worsening the health of its people.
+
+(b) On the question of unemployment, it has not unfolded any new policy, except continuously making general promises to provide employment to all (while there is little scope for absorbing even a fraction of the present huge number of unemployed, both in the rural and urban traditional sectors).
+
+(c) On the question of poverty too, it has no fresh plan to fulfil its electoral declarations. The maximum it could do is to somewhat reinforce the central poverty alleviation schemes. But this is only a course of offering doles to the poor and not of eradicating poverty.
+
+(d) On the question of corruption, it has not gone beyond making statements for its eradication. Instead, its response to the CBI’s recent enquiry against its favoured principal secretary, R.S. Mann, on corruption charges has raised doubts about its genuineness towards ending corruption. Whatever the motive and the nature of the CBI enquiry, the social morality demanded that the Badal government should not have gone to the extent of blocking the CBI investigations and defending an allegedly offending officer.
+
+(e) On the question of reform in the educational system, no concrete step has yet been taken in this regard. May be, its sectarian vision may complicate the matter further.
+
+(f) On the question of bettering the health services, the old order remains fully in place. The problem of the supply of unhygienic drinking water causing many gastric troubles goes on spoiling the peoples health.
+
+(g) On the infrastructural front, no new planning has yet come to light. The erratic supply of power to all sectors—household, agricultural and industrial—stays on as usual.
+
+(h) On the question of improving the rule of law, there seems no visible sign of any significant change in the behaviour of the law enforcing agencies in the state, except that they have become more cautious to cover up all traces of evidence making them liable for prosecution in the courts. The recent killing of Kashmira Singh in Taran Taran has raised doubts about the government’s sincerity to the cause of protecting human rights and upholding proper law and order.
+
+(i) On the question of securing autonomy for Punjab as promised in its manifesto, there is hardly any official reference to it. It appears that the coalition government, with the two different approaches of its two constituents on this issue, lacks the capacity to undertake any initiative on this issue.
+
+(j) On the question of Punjabi unity, no ruling politician talks of it any more. The reason is that the two coalition partners each swearing by its own religious politics, understands this question not as a problem of common Punjabi identity and forging emotional integration between different sections of Punjabis but the united front of two disparate religious identities as represented by the SAD-BJP alliance.
+
+### III. Need For A Realistic Agenda
+The present challenges facing Punjab, though complex, are quite soluble, provided they are addressed to through a realistic agenda, based on the existing social realities. This agenda may comprise the following fundamentals.
+
+(a) The first fundamental should be the issue of Punjabi unity, based on the future vision of uniting several crores of Punjabis the world over.
+
+(b) The second fundamental should be the issue of granting special status to Punjab within the Indian framework. It should be modelled on the pattern of pre-1952 autonomy to Jammu-Kashmir state which vests the residuary powers in the state and which implies the restructuring of India on a federal basis. The special status would help in resolving the issues of Sikh identity, Hindu security, Punjabi unity and decentralisation of power from the state to the village levels, on the one hand, and in linking Punjab’s agriculture to the world market, boost its agro-industry and develop human resources, on the other. It insures the interests of the entire Punjabi community in contrast to the slogan of Khalistan (which divides not only the Sikh and the Hindu masses but also the Sikh community, i.e., between those living in Punjab and those in India and abroad) as well as the SAD’s demand of autonomy (where the residuary powers vest with the centre).
+
+(c) The third fundamental should be the issue of sustainable development which ensures the harmonising of the interests of nature (or environment) and society, on the one hand, and the balancing of the interests of various social groups, on the other (i.e., conserving of environmental resources of land, forests, water and air, on the one hand, and the developing of environment friendly technology, on the other). It uses market mechanism for attaining productive efficiency, on the one hand, and state mechanism for accomplishing social justice in society (i.e., concentrating on the removing of poverty, unemployment, illiteracy, disease, poor infrastructure, particularly in the rural areas, bridging the gap between rich and poor, woman and man, and urban and rural, etc.), on the other.
+
+(d) The fourth fundamental should be the issue of the substitution of the present unsustainable agricultural pattern (which has resulted in land degradation, water pollution and decrease in its availability, deforestation, new threats to human health, etc.) by a sustainable agricultural model which ensures environmental protection, on the one hand, and more productivity, on the other,
+
+(e) The fifth fundamental should be the issue of the elimination of poverty and unemployment by ensuring productive employment to at least one member of every family. This can be done both by developing the traditional sectors as well as by opening new work avenues, like the regeneration of land, de-pollution and efficient management of water, all-round forestation, establishment of agro-industry, diversification of agriculture (i.e., horticulture, floriculture, sowing of vegetables, fishery, poultry, livestock, dairying, bee-keeping, etc.).
+
+(f) The sixth fundamental should be the issue of the development of a democratic culture by organising a campaign for the eradication of all sorts of social crime, particularly corruption (which has become a way of life in India), and for inculcating value based norms in all social processes.
+
+(g) The seventh fundamental should be the issue of the establishment of a participatory democracy in India (which fully federalises the Indian social structure; gives maximum autonomy to the states; follows the rule of law in letter and spirit; decentralises the system of power at all levels; empowers the people, especially the women, with the maximum practicable decision making power at all levels; makes the executive, bureaucracy and political parties accountable to the people; abrogates all the undemocratic laws, like the Official Secrets Act, Contempt of Courts Act, Special Privileges to Legislators, army’s right to court martial, all detention laws, etc; legalises the state funding of all types of elections; provides the right to information to every citizen; guarantees human rights as per the UN charter and its covenants, etc.) instead of the present parliamentary democracy (which centralises the whole power in the executive and the administration; generates an environment in which crime flourishes and corruption becomes a lifestyle and where money and power become the be-all and the end-all of the human existence).
+
+(h) The eighth fundamental should be the issue of the adoption of a foreign policy of peace instead of the existing confrontationist one. Today, a genuine peace can be ensured only by reconciling the interests of various nations and the national peace can be achieved only by balancing the interests of various social groups within a nation. Applied to the sub-continent, this means the establishment of the relations of friendship and cooperation between India and Pakistan by sorting out a proper solution to the Jammu-Kashmir problem through a trilateral process (involving India, Pakistan and the Jammu-Kashmir people). By consensus between the three parties, it may be an Indo-Pak or SAARC Condominium which, while handling defence, foreign affairs and currency, ensures semi-independence to Jammu-Kashmir and maximum autonomy to each of its eight ethnic identities. The establishing of peace in South Asia can, by ending the arms race and reducing the defence expenditure by billions of rupees, unleash an era of social harmony and justice, democracy, development and prosperity for over 120 million people of this region.
+
+(i) The ninth fundamental should be the issue of the upholding of the perspective of globular nationalism (now being practically followed by almost all countries in varying degrees, while parroting the respective names of their traditional sectarian and chauvinistic nationalisms), South Asian nationalism or rational humanism.
+
+(j) The tenth fundamental should be the issue of following a realistic approach towards the Badal Ministry—welcoming those of its measures which benefit the people, while opposing the anti-people ones.
+
+(k) The eleventh fundamental should be the issue of involving all social categories of people at all levels, especially the grassroots one, in the discussion of various mass problems, both immediate and basic. Such an interaction would lead to the social awakening of our people and the forging of closer social bonds between them.
+
+The afore-mentioned agenda can be put into practice only by motivating and involving the people in the initiation and the carrying forward of its process.
+
+22-03-1997

@@ -1,0 +1,8 @@
+## Chinese Revisionist Congress Ratifies Teng Revisionist General Line
+November 1980
+
+The third session of the 5th Chinese revisionist Congress held during August-September 1980, had approved the said clique’s revisionist general line of building capitalism in China and serving imperialism in the world. This general line is characterised by three features: (a) to build capitalism in China as a junior partner of US and Western imperialism under the slogan of carrying out four ‘modernisations’; (b) to pursue a foreign policy of serving US counter-revolutionary global strategy; and (c) to appoint those persons as state and government leaders who are firmly committed to Teng Hsiao-ping revisionist general line.
+
+The approval of Teng revisionist general line coupled with denigration of Mao Tse-tung, the rehabilitation of Liu Shao-chi and all other revisionists, the denunciation of the great leap forward (1958) and the great proletarian cultural revolution (1966-76) and their theoretical foundations and the restoration of policies discarded during 1966-76, signify Teng revisionist clique’s clear victory for the time being in the power struggle.
+
+True, the revisionist clique has succeeded in gaining control of the party and government in China. But China still is in a melting pot. It is marked by serious conflicts—the conflicts between the revisionist leadership and the revolutionary ranks, between the Hua revisionist clique and the Teng revisionist clique, between the party and the army. The issue is not yet finally settled. If the revolutionary ranks are able to sum up the past mistakes and chalk out a future course of action, the counter-revolutionary current can be reversed.

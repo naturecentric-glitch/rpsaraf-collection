@@ -1,0 +1,12 @@
+## Ruling Group’s War-Mongering and War Preparations
+March 1984
+
+(1) This is obvious from the words as well as deeds of the leaders of the ruling group, especially of Indira Gandhi.
+
+(2) With regard to words, hardly a day passes when the prime minister does not raise the alarm of “nation in danger”. This frenzied war cry is mainly directed against Pakistan, but, to a lesser extent, it is also meant against other neighbours, like Sri Lanka, Bangladesh, Nepal, etc. To provoke this chauvinist hysteria, the usual theme is that the US is trying to encircle and destabilise India with a ring of hostile regimes.
+
+(3) As regards its deeds, the ruling group is rapidly developing India’s military power. Under the slogan of matching every Pakistani weapon with a counter-weapon (the statement made by the defence minister in the Lok Sabha on March 8, 1984), the military machine, which is already stronger than the combined military forces of all the neighbouring countries, is being fastly strengthened with the latest modern armaments, procured from various imperialist powers, especially from Russia. A few months before, sophisticated arms were purchased from Britain and France. Now a big arms deal is being made with Russia which is, and has been, its mainstay in weaponry and whose defence minister has, in his just concluded visit to India (during the first fortnight of March 1984), offered to it the most modern weapons Russia presently possesses.
+
+(4) The anti-Pakistan war hysteria and activity quite accords with Russia’s global strategy of world domination (whose immediate need is to crush Pakistan), while opposing that of the US one. This has further increased the tension in this region already created by the contention between the two super-imperialist powers for world supremacy, posed a threat to peace and turned India into a war zone. Obviously, it is against the interests of the people in India, Pakistan and the world, serves the interests of Russian imperialism and its compradors in India and thus should be opposed by the proletariat and other labouring masses.
+
+(5) Clearly, the all-round policy of chauvinist war hysteria projected by the ruling group completely explodes the myth of its slogans of peace, peaceful coexistence and non-alignment and thoroughly exposes the real nature of CPI, CPM and the like who are backing up this jingoism by presenting it as anti-imperialist.

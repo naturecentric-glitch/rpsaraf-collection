@@ -1,0 +1,12 @@
+## May 1980 Assembly Poll Shows Growing Indifference of the Electorate
+August 1980
+
+At no other poll in the past, has the electorate shown as much apathy towards electioneering as in May 1980 Assembly match. Even some comprador-revisionist leaders and their papers have admitted this fact. However, this did not happen due to any mass revolutionary perspective, because there does not yet exist a revolutionary alternative. It was simply a result of the disenchantment of large sections of the population with parliamentarism. This disenchantment is the product of various factors.
+
+Firstly, the people have realised that the process of parliamentary or assembly election cannot solve any basic mass problem. It only makes or mars the career of the parliamentary politicians, to whichever party (whether pro-US or pro-Russia) they may belong. So long as this process lasts, the comprador-revisionist politicians make hundreds of high-sounding declarations to make India a ‘paradise’ where rivers of milk and streams of honey will flow. But no sooner this drama is over, they, without caring an iota for their election promises, begin to make their personal fortunes with both hands. This demonstrates that all of them are double-dealers whose catchy election phrases are mere vote-securing devices.
+
+Secondly, the people have seen that all parliamentary politicians are opportunists to the core who make and break alliances without any regard to their ideological positions, whose only concern is to make money and seek privileges and for whom the words ‘principles’, ‘patriotism’, ‘democracy’, ‘socialism’, etc., are only meant to hoodwink the people.
+
+Thirdly, the people have learnt that no ordinary person—a worker or a poor peasant—can contest any parliamentary / assembly election because it involves lakhs of rupees and that this is the plaything of only the rich people.
+
+The mass disillusionment with parliamentarianism is a spontaneous process, so far confined to indifference towards electioneering and consequently non-voting. We must try to give it a concrete shape by exposing and attacking the fraud of parliamentary democracy in India, on the one hand, and by preparing the working class and rousing the people for the armed people’s democratic revolution under the proletarian leadership, on the other.

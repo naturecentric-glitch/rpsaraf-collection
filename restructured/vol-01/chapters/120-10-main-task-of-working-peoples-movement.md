@@ -1,4 +1,0 @@
-## 10. Main Task Of Working Peoples Movement
-1. The trade unions need to perform a three-sided integrated activities: (a) to enhance the workers social consciousness by raising their political, economic, legal and cultural levels; (b) to strive for the democratic functioning of the trade unions, and (c) to unite the workers on the basis of their immediate and long-range demands in conformity with the rule of one trade-one union.
-2. For enhancing the workers social consciousness, it is necessary to create an adequate understanding of the workers about global social reality and its demands.
-3. For democratic functioning of the trade unions, it is necessary to follow the democratic principle at all times and all levels. This also implies the adoption of legal and peaceful means to achieve every labour demand. This includes negotiations, conciliation, arbitration, and lastly strike.

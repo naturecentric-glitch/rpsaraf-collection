@@ -1,0 +1,12 @@
+## Brezhnev Comes to Recruit Indira Clique as Its Fulltime Storm-trooper in South Asia
+November 1980
+
+The chieftain of the social imperialist Kremlin clique is coming to India on December 8, 1980. Why is he coming at this time when he is surrounded by hundred and one problems, both at home and abroad? It cannot be an ordinary visit, because ordinary problems can be sorted out through other official or diplomatic channels.
+
+Taking into account the Kremlin official media, one can easily observe that Kremlin clique is desperately trying to enlist as many international recruits as is possible to serve its counter-revolutionary global strategy in various parts of the world. This strategy aims at establishing the Kremlin clique’s world hegemony which ipso facto comes into confrontation with the US counter-revolutionary global strategy of establishing US imperialist hegemony over the globe. That is, the recruitment by one in any area leads to counter-recruitment by the other, heightening world tension.
+
+Sometimes back, the Kremlin clique had recruited the ruling clique in Vietnam as its policeman in South East Asia and the result was Vietnam’s aggression against Kampuchea (whose ruling clique was the protege of Teng clique) and China’s (whose ruling clique is the US imperialism’s new policeman in Asia) attack on Vietnam. Recently, the Kremlin clique has recruited the ruling Syrian clique as one of its guards in the Middle East and the result is the heightening of tension on the Syrian-Jordan border.
+
+Once upon a time (1971), the Kremlin clique had recruited Indira clique as its patrolman in the subcontinent and the result was the delinking of East Bengal from Pakistan. Similarly, the recruitment of US imperialist gendarmerie—like the ruling cliques of Israel, South Africa, Thailand, Chile, etc.—has resulted in counter revolutionary happenings and events.
+
+Thus, Brezhnev is coming to India in pursuance of his counter-revolutionary global strategy. At this moment, it badly needs a paratrooper in South Asia. The Indira clique has already undertaken this job as a part-timer. But the Kremlin clique wants it to be a full-timer. Immediately, it wants to use the Indira clique to teach a lesson to Pakistan (whose ruling clique is a protege of US) which is causing headache to the former in Afghanistan. Understandably, the Brezhnev visit is bound to heighten the two superpowers’ tension in this area.

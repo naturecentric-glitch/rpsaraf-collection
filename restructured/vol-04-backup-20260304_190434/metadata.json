@@ -1,0 +1,634 @@
+{
+  "volume_number": 4,
+  "total_pages": 573,
+  "total_words": 215566,
+  "total_articles": 104,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "COLLECTED WORKS OF R.P. SARAF (Volume IV)",
+      "filename": "001-collected-works-of-rp-saraf-volume-iv.md",
+      "word_count": 104
+    },
+    {
+      "chapter_number": 2,
+      "title": "FOREWORD",
+      "filename": "002-foreword.md",
+      "word_count": 1435
+    },
+    {
+      "chapter_number": 3,
+      "title": "CONTENTS",
+      "filename": "003-contents.md",
+      "word_count": 979
+    },
+    {
+      "chapter_number": 4,
+      "title": "1991-92 Central Budget: National Gains & Pains (Restructuring With A Wrinkled Human Face)",
+      "filename": "004-1991-92-central-budget-national-gains-pains-restructuring-with-a-wrinkled-human.md",
+      "word_count": 10004
+    },
+    {
+      "chapter_number": 5,
+      "title": "New Context Demands A New Approach On Jammu-Kashmir",
+      "filename": "005-new-context-demands-a-new-approach-on-jammu-kashmir.md",
+      "word_count": 5607
+    },
+    {
+      "chapter_number": 6,
+      "title": "Statement of the Punjab State Committee Internationalist Democratic Party On Punjab Elections",
+      "filename": "006-statement-of-the-punjab-state-committee-internationalist-democratic-party-on-pun.md",
+      "word_count": 308
+    },
+    {
+      "chapter_number": 7,
+      "title": "Statement of the Punjab State Committee Internationalist Democratic Party On Punjab Elections",
+      "filename": "007-statement-of-the-punjab-state-committee-internationalist-democratic-party-on-pun.md",
+      "word_count": 2075
+    },
+    {
+      "chapter_number": 8,
+      "title": "Historic Earth Summit First Step Towards A New Environmental & Developmental International Order",
+      "filename": "008-historic-earth-summit-first-step-towards-a-new-environmental-developmental-inter.md",
+      "word_count": 5216
+    },
+    {
+      "chapter_number": 9,
+      "title": "Nature and Man",
+      "filename": "009-nature-and-man.md",
+      "word_count": 264
+    },
+    {
+      "chapter_number": 10,
+      "title": "Nature and Man",
+      "filename": "010-nature-and-man.md",
+      "word_count": 10
+    },
+    {
+      "chapter_number": 11,
+      "title": "I. How They Are Interrelated",
+      "filename": "011-i-how-they-are-interrelated.md",
+      "word_count": 207
+    },
+    {
+      "chapter_number": 12,
+      "title": "II. Nature’s Three Basic Features",
+      "filename": "012-ii-natures-three-basic-features.md",
+      "word_count": 79
+    },
+    {
+      "chapter_number": 13,
+      "title": "III. Nature’s Systematic Existence",
+      "filename": "013-iii-natures-systematic-existence.md",
+      "word_count": 1042
+    },
+    {
+      "chapter_number": 14,
+      "title": "IV. Nature’s Methodical Movement",
+      "filename": "014-iv-natures-methodical-movement.md",
+      "word_count": 653
+    },
+    {
+      "chapter_number": 15,
+      "title": "V. Nature’s Orderly Change",
+      "filename": "015-v-natures-orderly-change.md",
+      "word_count": 659
+    },
+    {
+      "chapter_number": 16,
+      "title": "VI. Two Hypotheses About Universe’s Origin",
+      "filename": "016-vi-two-hypotheses-about-universes-origin.md",
+      "word_count": 617
+    },
+    {
+      "chapter_number": 17,
+      "title": "VII. Nature’s Consistent Order And Man’s Distorted Understanding",
+      "filename": "017-vii-natures-consistent-order-and-mans-distorted-understanding.md",
+      "word_count": 332
+    },
+    {
+      "chapter_number": 18,
+      "title": "VIII. Basis Of Human Social Community",
+      "filename": "018-viii-basis-of-human-social-community.md",
+      "word_count": 106
+    },
+    {
+      "chapter_number": 19,
+      "title": "IX. Nature’s Role Concerning Human Social Community",
+      "filename": "019-ix-natures-role-concerning-human-social-community.md",
+      "word_count": 4623
+    },
+    {
+      "chapter_number": 20,
+      "title": "Sustained Development Model Calls For An Agenda",
+      "filename": "020-sustained-development-model-calls-for-an-agenda.md",
+      "word_count": 6639
+    },
+    {
+      "chapter_number": 21,
+      "title": "Emerging Global Reality— Implications And Options",
+      "filename": "021-emerging-global-reality-implications-and-options.md",
+      "word_count": 268
+    },
+    {
+      "chapter_number": 22,
+      "title": "Emerging Global Reality— Implications And Options",
+      "filename": "022-emerging-global-reality-implications-and-options.md",
+      "word_count": 6387
+    },
+    {
+      "chapter_number": 23,
+      "title": "Historical March Of Human Rights With Special Reference To Kashmir And Punjab",
+      "filename": "023-historical-march-of-human-rights-with-special-reference-to-kashmir-and-punjab.md",
+      "word_count": 5963
+    },
+    {
+      "chapter_number": 24,
+      "title": "India’s Future Demands A Just Kashmir Solution That Is Fair To All Concerned Entities",
+      "filename": "024-indias-future-demands-a-just-kashmir-solution-that-is-fair-to-all-concerned-enti.md",
+      "word_count": 2066
+    },
+    {
+      "chapter_number": 25,
+      "title": "Supreme Court’s Ambiguous Verdict On Reservations",
+      "filename": "025-supreme-courts-ambiguous-verdict-on-reservations.md",
+      "word_count": 2626
+    },
+    {
+      "chapter_number": 26,
+      "title": "Ayodhya Mandir-Masjid Dispute: A Totally Unproductive But Highly Emotive Agenda",
+      "filename": "026-ayodhya-mandir-masjid-dispute-a-totally-unproductive-but-highly-emotive-agenda.md",
+      "word_count": 3097
+    },
+    {
+      "chapter_number": 27,
+      "title": "Nation’s Survival At Stake",
+      "filename": "027-nations-survival-at-stake.md",
+      "word_count": 1222
+    },
+    {
+      "chapter_number": 28,
+      "title": "Trade Unionism Today",
+      "filename": "028-trade-unionism-today.md",
+      "word_count": 3954
+    },
+    {
+      "chapter_number": 29,
+      "title": "India’s Survival Calls For Two Types Of Democratic Unity",
+      "filename": "029-indias-survival-calls-for-two-types-of-democratic-unity.md",
+      "word_count": 3717
+    },
+    {
+      "chapter_number": 30,
+      "title": "A Moment Of Truth For Our Nation",
+      "filename": "030-a-moment-of-truth-for-our-nation.md",
+      "word_count": 2112
+    },
+    {
+      "chapter_number": 31,
+      "title": "Need To Get To The Root Of Our National Malady",
+      "filename": "031-need-to-get-to-the-root-of-our-national-malady.md",
+      "word_count": 1711
+    },
+    {
+      "chapter_number": 32,
+      "title": "What Realism Demands Of Our Nation",
+      "filename": "032-what-realism-demands-of-our-nation.md",
+      "word_count": 2521
+    },
+    {
+      "chapter_number": 33,
+      "title": "Union Budget 1993-94: Dual Perspective, Correct Priorities And Dubious Style",
+      "filename": "033-union-budget-1993-94-dual-perspective-correct-priorities-and-dubious-style.md",
+      "word_count": 2257
+    },
+    {
+      "chapter_number": 34,
+      "title": "Dunkel Draft—An Attempt At Recolonisation Or Globalisation?",
+      "filename": "034-dunkel-draftan-attempt-at-recolonisation-or-globalisation.md",
+      "word_count": 1979
+    },
+    {
+      "chapter_number": 35,
+      "title": "Indian Economy’s Modernisation Demands Agricultural Restructuring",
+      "filename": "035-indian-economys-modernisation-demands-agricultural-restructuring.md",
+      "word_count": 2164
+    },
+    {
+      "chapter_number": 36,
+      "title": "The Eighth Congress Of The IDP",
+      "filename": "036-the-eighth-congress-of-the-idp.md",
+      "word_count": 907
+    },
+    {
+      "chapter_number": 37,
+      "title": "Constitution Of The Internationalist Democratic Party",
+      "filename": "037-constitution-of-the-internationalist-democratic-party.md",
+      "word_count": 5231
+    },
+    {
+      "chapter_number": 38,
+      "title": "Politics Of Scam Stars: Country Heading Towards Destabilisation",
+      "filename": "038-politics-of-scam-stars-country-heading-towards-destabilisation.md",
+      "word_count": 1686
+    },
+    {
+      "chapter_number": 39,
+      "title": "Pollution And Population Challenge To Bio-Survival",
+      "filename": "039-pollution-and-population-challenge-to-bio-survival.md",
+      "word_count": 1242
+    },
+    {
+      "chapter_number": 40,
+      "title": "Realism Demands A Joint Indo-Pak Control Over Kashmir",
+      "filename": "040-realism-demands-a-joint-indo-pak-control-over-kashmir.md",
+      "word_count": 3786
+    },
+    {
+      "chapter_number": 41,
+      "title": "Bloody Saga Of Bosnian-Yugoslavian Tragedy—Culpability Of Germany, EC & US",
+      "filename": "041-bloody-saga-of-bosnian-yugoslavian-tragedyculpability-of-germany-ec-us.md",
+      "word_count": 2587
+    },
+    {
+      "chapter_number": 42,
+      "title": "Pakistani Politics Towards A Positive Direction",
+      "filename": "042-pakistani-politics-towards-a-positive-direction.md",
+      "word_count": 1774
+    },
+    {
+      "chapter_number": 43,
+      "title": "Indian Nationalism Faces Its Moment Of Truth",
+      "filename": "043-indian-nationalism-faces-its-moment-of-truth.md",
+      "word_count": 3036
+    },
+    {
+      "chapter_number": 44,
+      "title": "Issues In Focus",
+      "filename": "044-issues-in-focus.md",
+      "word_count": 541
+    },
+    {
+      "chapter_number": 45,
+      "title": "National Scenario",
+      "filename": "045-national-scenario.md",
+      "word_count": 2996
+    },
+    {
+      "chapter_number": 46,
+      "title": "Politics Of Gun Will Complicate Kashmir Problem",
+      "filename": "046-politics-of-gun-will-complicate-kashmir-problem.md",
+      "word_count": 3400
+    },
+    {
+      "chapter_number": 47,
+      "title": "Sino-Indian Border Agreement: A Great Step Taken After Huge National Loss",
+      "filename": "047-sino-indian-border-agreement-a-great-step-taken-after-huge-national-loss.md",
+      "word_count": 1492
+    },
+    {
+      "chapter_number": 48,
+      "title": "Israeli-Palestinian Accord: Opening To A Historic Mid-East Peace",
+      "filename": "048-israeli-palestinian-accord-opening-to-a-historic-mid-east-peace.md",
+      "word_count": 2410
+    },
+    {
+      "chapter_number": 49,
+      "title": "PSLV Fad Should It Be A Priority For A Poor Country?",
+      "filename": "049-pslv-fad-should-it-be-a-priority-for-a-poor-country.md",
+      "word_count": 1079
+    },
+    {
+      "chapter_number": 50,
+      "title": "Seven Time Bombs Ticking Before Our Country",
+      "filename": "050-seven-time-bombs-ticking-before-our-country.md",
+      "word_count": 2990
+    },
+    {
+      "chapter_number": 51,
+      "title": "National Human Rights Commission: A Cosmetic Entity",
+      "filename": "051-national-human-rights-commission-a-cosmetic-entity.md",
+      "word_count": 1120
+    },
+    {
+      "chapter_number": 52,
+      "title": "Question Of Jammu-Kashmir’s Accession To India",
+      "filename": "052-question-of-jammu-kashmirs-accession-to-india.md",
+      "word_count": 3105
+    },
+    {
+      "chapter_number": 53,
+      "title": "1993 Assembly Elections Further Boost To Primordialism And Devaluation",
+      "filename": "053-1993-assembly-elections-further-boost-to-primordialism-and-devaluation.md",
+      "word_count": 2150
+    },
+    {
+      "chapter_number": 54,
+      "title": "Armed Confrontation In Kashmir: No End Of Tunnel In Sight",
+      "filename": "054-armed-confrontation-in-kashmir-no-end-of-tunnel-in-sight.md",
+      "word_count": 2788
+    },
+    {
+      "chapter_number": 55,
+      "title": "Statement By Forum For Peaceful Resolution Of Jammu-Kashmir Problem",
+      "filename": "055-statement-by-forum-for-peaceful-resolution-of-jammu-kashmir-problem.md",
+      "word_count": 259
+    },
+    {
+      "chapter_number": 56,
+      "title": "Statement By Forum For Peaceful Resolution Of Jammu-Kashmir Problem",
+      "filename": "056-statement-by-forum-for-peaceful-resolution-of-jammu-kashmir-problem.md",
+      "word_count": 1413
+    },
+    {
+      "chapter_number": 57,
+      "title": "GATT’s New Global Trade Order",
+      "filename": "057-gatts-new-global-trade-order.md",
+      "word_count": 1671
+    },
+    {
+      "chapter_number": 58,
+      "title": "JPC Report Indicates Scams Will Go On Happening",
+      "filename": "058-jpc-report-indicates-scams-will-go-on-happening.md",
+      "word_count": 431
+    },
+    {
+      "chapter_number": 59,
+      "title": "Sustainable Lifestyle: The Way Out",
+      "filename": "059-sustainable-lifestyle-the-way-out.md",
+      "word_count": 299
+    },
+    {
+      "chapter_number": 60,
+      "title": "Sustainable Lifestyle: The Way Out",
+      "filename": "060-sustainable-lifestyle-the-way-out.md",
+      "word_count": 1109
+    },
+    {
+      "chapter_number": 61,
+      "title": "East Asia Economic Miracle",
+      "filename": "061-east-asia-economic-miracle.md",
+      "word_count": 728
+    },
+    {
+      "chapter_number": 62,
+      "title": "South Asia: World’s Poorest Region",
+      "filename": "062-south-asia-worlds-poorest-region.md",
+      "word_count": 479
+    },
+    {
+      "chapter_number": 63,
+      "title": "Possibility of An Indo-Pak Conflict Goes up",
+      "filename": "063-possibility-of-an-indo-pak-conflict-goes-up.md",
+      "word_count": 2858
+    },
+    {
+      "chapter_number": 64,
+      "title": "Should We Support Parties That Criminalise Political Life",
+      "filename": "064-should-we-support-parties-that-criminalise-political-life.md",
+      "word_count": 1584
+    },
+    {
+      "chapter_number": 65,
+      "title": "Geneva UNHRC Meet",
+      "filename": "065-geneva-unhrc-meet.md",
+      "word_count": 2545
+    },
+    {
+      "chapter_number": 66,
+      "title": "Union Budget 1994-95 Why Manmohanomics Is Going Bust",
+      "filename": "066-union-budget-1994-95-why-manmohanomics-is-going-bust.md",
+      "word_count": 4394
+    },
+    {
+      "chapter_number": 67,
+      "title": "GATT’s Myths And Realities",
+      "filename": "067-gatts-myths-and-realities.md",
+      "word_count": 3748
+    },
+    {
+      "chapter_number": 68,
+      "title": "Judiciary Needs Cleansing Effect Of Peoples ‘Sunlight’",
+      "filename": "068-judiciary-needs-cleansing-effect-of-peoples-sunlight.md",
+      "word_count": 1327
+    },
+    {
+      "chapter_number": 69,
+      "title": "A Desirable and Viable Jammu-Kashmir Solution—Indo-Pak Condominium over The State With Full Autonomy To Each Ethnic Identity",
+      "filename": "069-a-desirable-and-viable-jammu-kashmir-solutionindo-pak-condominium-over-the-state.md",
+      "word_count": 1619
+    },
+    {
+      "chapter_number": 70,
+      "title": "For A N-Weapons Free World—Vest N-Weapons Control In UN",
+      "filename": "070-for-a-n-weapons-free-worldvest-n-weapons-control-in-un.md",
+      "word_count": 1120
+    },
+    {
+      "chapter_number": 71,
+      "title": "Seshan-Khairnar Phenomenon Highlights Rottenness Of Indian System",
+      "filename": "071-seshan-khairnar-phenomenon-highlights-rottenness-of-indian-system.md",
+      "word_count": 1943
+    },
+    {
+      "chapter_number": 72,
+      "title": "VP-Mulayam-Kanshi Parivar Caste Politics In Crisis",
+      "filename": "072-vp-mulayam-kanshi-parivar-caste-politics-in-crisis.md",
+      "word_count": 1588
+    },
+    {
+      "chapter_number": 73,
+      "title": "Narsimha Rao’s Three Years: High On Corruption, Low On Human Development",
+      "filename": "073-narsimha-raos-three-years-high-on-corruption-low-on-human-development.md",
+      "word_count": 2359
+    },
+    {
+      "chapter_number": 74,
+      "title": "Khalistani Militancy: Punjab Crisis, Minorities And Unity Of India",
+      "filename": "074-khalistani-militancy-punjab-crisis-minorities-and-unity-of-india.md",
+      "word_count": 1994
+    },
+    {
+      "chapter_number": 75,
+      "title": "Unitary Indian Nationalism: Basis Of Hindu-Muslim Discord",
+      "filename": "075-unitary-indian-nationalism-basis-of-hindu-muslim-discord.md",
+      "word_count": 6804
+    },
+    {
+      "chapter_number": 76,
+      "title": "Constitutional Aspect: Demand For Special Status To Punjab",
+      "filename": "076-constitutional-aspect-demand-for-special-status-to-punjab.md",
+      "word_count": 1930
+    },
+    {
+      "chapter_number": 77,
+      "title": "Jammu-Kashmir Problem",
+      "filename": "077-jammu-kashmir-problem.md",
+      "word_count": 1511
+    },
+    {
+      "chapter_number": 78,
+      "title": "TADA",
+      "filename": "078-tada.md",
+      "word_count": 1973
+    },
+    {
+      "chapter_number": 79,
+      "title": "Population Problem Needed A People-Oriented, Women-Centred, Rational Approach",
+      "filename": "079-population-problem-needed-a-people-oriented-women-centred-rational-approach.md",
+      "word_count": 1772
+    },
+    {
+      "chapter_number": 80,
+      "title": "Purpose Of Education To Promote Search For Truth",
+      "filename": "080-purpose-of-education-to-promote-search-for-truth.md",
+      "word_count": 3681
+    },
+    {
+      "chapter_number": 81,
+      "title": "Riots And Law Enforcement",
+      "filename": "081-riots-and-law-enforcement.md",
+      "word_count": 3339
+    },
+    {
+      "chapter_number": 82,
+      "title": "India’s Chronic Price Rise",
+      "filename": "082-indias-chronic-price-rise.md",
+      "word_count": 2094
+    },
+    {
+      "chapter_number": 83,
+      "title": "Poverty Alleviation Demands Change in Anti-Poor, Anti-Ecology Model",
+      "filename": "083-poverty-alleviation-demands-change-in-anti-poor-anti-ecology-model.md",
+      "word_count": 3273
+    },
+    {
+      "chapter_number": 84,
+      "title": "Sustainable Development A Pro-Nature Pro-People Process",
+      "filename": "084-sustainable-development-a-pro-nature-pro-people-process.md",
+      "word_count": 2970
+    },
+    {
+      "chapter_number": 85,
+      "title": "India, Pakistan And Jammu-Kashmir All Would Gain In Partnership",
+      "filename": "085-india-pakistan-and-jammu-kashmir-all-would-gain-in-partnership.md",
+      "word_count": 3713
+    },
+    {
+      "chapter_number": 86,
+      "title": "Human Gender Equity",
+      "filename": "086-human-gender-equity.md",
+      "word_count": 2857
+    },
+    {
+      "chapter_number": 87,
+      "title": "Where Corruption Holds Sway; Fairness And Justice Run Away",
+      "filename": "087-where-corruption-holds-sway-fairness-and-justice-run-away.md",
+      "word_count": 3354
+    },
+    {
+      "chapter_number": 88,
+      "title": "World Unemployment Solution Lies In Sustainable Development",
+      "filename": "088-world-unemployment-solution-lies-in-sustainable-development.md",
+      "word_count": 3275
+    },
+    {
+      "chapter_number": 89,
+      "title": "Will The Centre Hold Together?",
+      "filename": "089-will-the-centre-hold-together.md",
+      "word_count": 1789
+    },
+    {
+      "chapter_number": 90,
+      "title": "APPENDICES",
+      "filename": "090-appendices.md",
+      "word_count": 2
+    },
+    {
+      "chapter_number": 91,
+      "title": "Declaration Adopted At The UN Conference On Environment And Development (Rio de Janeiro, June 3-14, 1992)",
+      "filename": "091-declaration-adopted-at-the-un-conference-on-environment-and-development-rio-de-j.md",
+      "word_count": 247
+    },
+    {
+      "chapter_number": 92,
+      "title": "Declaration Adopted At The UN Conference On Environment And Development (Rio de Janeiro, June 3-14, 1992)",
+      "filename": "092-declaration-adopted-at-the-un-conference-on-environment-and-development-rio-de-j.md",
+      "word_count": 1154
+    },
+    {
+      "chapter_number": 93,
+      "title": "Universal Declaration Of Human Rights",
+      "filename": "093-universal-declaration-of-human-rights.md",
+      "word_count": 1801
+    },
+    {
+      "chapter_number": 94,
+      "title": "Dunkel Draft",
+      "filename": "094-dunkel-draft.md",
+      "word_count": 674
+    },
+    {
+      "chapter_number": 95,
+      "title": "Will the Dunkel text interfere in India following its policies on public procurement operations/public distribution system?",
+      "filename": "095-will-the-dunkel-text-interfere-in-india-following-its-policies-on-public-procure.md",
+      "word_count": 1092
+    },
+    {
+      "chapter_number": 96,
+      "title": "Some GATT Related Concepts",
+      "filename": "096-some-gatt-related-concepts.md",
+      "word_count": 606
+    },
+    {
+      "chapter_number": 97,
+      "title": "Referendum And Sovereign Kashmir Not Feasible: US",
+      "filename": "097-referendum-and-sovereign-kashmir-not-feasible-us.md",
+      "word_count": 387
+    },
+    {
+      "chapter_number": 98,
+      "title": "(The following are the historical documents regarding Jammu-Kashmir’s accession to India, reproduced from the archives)",
+      "filename": "098-the-following-are-the-historical-documents-regarding-jammu-kashmirs-accession-to.md",
+      "word_count": 1876
+    },
+    {
+      "chapter_number": 99,
+      "title": "Lord Mountbatten to Maharaja Hari Singh",
+      "filename": "099-lord-mountbatten-to-maharaja-hari-singh.md",
+      "word_count": 213
+    },
+    {
+      "chapter_number": 100,
+      "title": "Article 370",
+      "filename": "100-article-370.md",
+      "word_count": 403
+    },
+    {
+      "chapter_number": 101,
+      "title": "The Constitution (Application to J&K) Order 1950",
+      "filename": "101-the-constitution-application-to-jk-order-1950.md",
+      "word_count": 1122
+    },
+    {
+      "chapter_number": 102,
+      "title": "Delhi Agreement, 1952",
+      "filename": "102-delhi-agreement-1952.md",
+      "word_count": 348
+    },
+    {
+      "chapter_number": 103,
+      "title": "Present Constitutional Position Of Jammu-Kashmir",
+      "filename": "103-present-constitutional-position-of-jammu-kashmir.md",
+      "word_count": 151
+    },
+    {
+      "chapter_number": 104,
+      "title": "Terrorism And Law Enforcement",
+      "filename": "104-terrorism-and-law-enforcement.md",
+      "word_count": 364
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

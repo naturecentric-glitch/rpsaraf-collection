@@ -1,0 +1,18 @@
+## Crisis in Poland—a Crisis of International Revisionism
+November 1980
+
+The recent events in Poland—the massive strike movement involving almost the whole working class on the issue of rising prices of food and other essential commodities resulting in the dismissal of the old team of Russian stooges headed by Edward Gierek and the installation of a new puppet team under Stanislaw Kania—point out that the crisis in Poland is not an ordinary crisis but an all-round one. It is a structural crisis—political, economic and cultural.
+
+Politically, the crisis is evident from the general mass upheaval leading to the resignation of the entire party and government leadership. Economically, it is obvious from the rising prices and unemployment. Culturally, it is plain from the increasing influence and role of the church in social affairs.
+
+Naturally, the question arises how did, after 35 years of proletarian revolution, Poland reach this state of degeneration? This has happened, because the communist party in Poland, like the CPSU and other East European parties degenerated into a revisionist party and began to follow a capitalist path.
+
+Internationally, it became a stooge of Russian revisionist leadership and turned Poland into a neocolony of Russia which still maintains a 20,000 strong force in Poland under the Warsaw treaty. Internally, it followed the Russian example of building socialism in one country. Under this model, it made some radical changes in the basis and superstructure immediately after the victory of the revolution, but later it reversed many of them (e.g., the continuation of 80% private enterprise in agriculture). It made its economy as an appendage of the Russian economy resulting in an unequal exchange. Despite deficiency in food, it has recently exported foodstuffs to Russia in order to pay for the hike in oil prices effected by the former. This has resulted in price rise of food articles.
+
+For some years past, it has opened its doors to western imperialist capital and consequently many multinationals have started their operations in Poland. It has borrowed a huge $20 billion debt from various imperialist powers. This huge debt has either been garbled by the ruling clique or gone into unproductive channels. All these negative economic developments have led to the evils of the capitalist system, such as anarchy in production, exploitation of the working class and labouring people.
+
+Having become a part of the world capitalist system, Poland is being gravely hit by the world capitalist crisis. The Polish revisionist bourgeoisie is doing its utmost to shift the burden of its crisis on to the backs of the people through increasing prices, wage cuts, and other capitalist measures. This is the main source of discontent among the working class and labouring people in Poland that has erupted in the recent wave of strikes.
+
+Now when the crisis of revisionism has burst asunder, the US imperialism is trying to use it in its favour by hijacking the workers’ struggle through the Polish Catholic Church and other imperialist agencies. Cashing on the anti-Russian sentiment, it is making all-out efforts to get Poland out of the Russian stranglehold and bring it under its own domination.
+
+The only salvation road for the proletariat and labouring masses in Poland lies in overthrowing Russian social imperialism and its Polish stooges, to establish the dictatorship of the proletariat and to fight for the overthrow of world imperialism. But this can be accomplished only if the proletariat in Poland builds its political party which alone can provide a correct orientation to the Polish masses.

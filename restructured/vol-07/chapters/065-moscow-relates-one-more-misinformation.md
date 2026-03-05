@@ -1,0 +1,10 @@
+## Moscow Relates One More Disinformation
+July 1985
+
+(1) This pertains to Moscow Radio’s recent broadcast that “ill health” was the reason for Romanov losing his position as Polit Bureau member and member of the CPSU Secretariat in the beginning of July 1985. 
+
+(2) The whole history of the post-Lenin CPSU shows that ill health has never been a reason for removing any one from a position of authority. Brezhnev, Andropov, and Chernenko, all the three had held the highest party and state offices even when they were breathing their last (while the Moscow media was misinforming the world that they had been confined to bed due to an acute bad cold or some ordinary ailment). Similarly Suslov, Ustinov and so many other high party and state officials of the recent period died while still holding their jobs. Evidently, in Russia’s “socialist democracy”, it has become a tradition to hold on the high offices in particular till the end. And if ever one becomes out of tune with the dominant group, he is removed by the party. But this removal is presented to the masses as a voluntary resignation on grounds of ill health. One such example was that of Khrushchev, the other of Kosygin and recently of Romanov. 
+
+(3) Whether Romanov resigned on his own or was removed by his party is not known to us and may not be known to the world for some time more. But, taking into account the historical experience of Russia’s “socialist democracy”, it can be safely said that the cause of ill health for Romanov’s resignation does not look plausible, for, being around 60, he is far better off than the octogenarian Prime Minister, Tikhanov, and a few other same age leaders of the Russian hierarchy. 
+
+(4) The only valid reason behind Romanov’s exit seems to be his bold act of proposing the name of Girishan for the General Secretaryship of the CPSU as against Gorbachev after Chernenko’s death in the month of March 1985—thus showing a political exit instead of an exit on health grounds advertised by the Moscow disinformation service.

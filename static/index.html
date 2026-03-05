@@ -418,6 +418,23 @@ a:hover { text-decoration: underline; }
 .audio-element { flex: 1; height: 36px; min-width: 200px; border-radius: 20px; }
 .audio-element::-webkit-media-controls-panel { background: rgba(255,255,255,0.85); }
 #audioBtn.audio-active { background: var(--c-primary); color: #fff; border-radius: var(--radius-sm); }
+/* ── TTS Text Sync Highlighting ── */
+.reader-content [data-para-idx].tts-highlight {
+  background: rgba(255, 235, 59, 0.18);
+  border-left: 3px solid #fdd835;
+  padding-left: 12px;
+  margin-left: -15px;
+  transition: background 0.4s ease;
+  border-radius: 0 4px 4px 0;
+}
+/* ── Voice Gender Toggle ── */
+.audio-gender-btn {
+  font-size: 1.05rem; min-width: 30px; text-align: center;
+  padding: 4px 8px !important; line-height: 1;
+  border: 1px solid var(--c-border); border-radius: var(--radius-sm);
+  background: var(--c-surface); cursor: pointer; font-weight: 700;
+}
+.audio-gender-btn.female { color: #e91e63; border-color: #e91e63; background: #fce4ec; }
 @media(max-width:600px) {
   #audioPlayerBar { padding: 8px 10px; }
   .audio-player-inner { gap: 8px; }
@@ -468,10 +485,12 @@ a:hover { text-decoration: underline; }
   background: linear-gradient(90deg, var(--c-primary-light), #e8f5e9);
   border: 1px solid var(--c-primary); border-radius: var(--radius);
   padding: 14px 20px; margin-bottom: 20px;
-  display: flex; align-items: center; gap: 14px;
   font-family: var(--font-ui); font-size: 0.9rem;
 }
 .restructure-banner.done { background: #e8f5e9; border-color: #4caf50; }
+.restructure-banner .rb-header {
+  display: flex; align-items: center; gap: 14px; margin-bottom: 10px;
+}
 .restructure-banner .rb-icon { font-size: 1.3rem; flex-shrink: 0; }
 .restructure-banner .rb-text { flex: 1; }
 .restructure-banner .rb-text strong { color: var(--c-primary); }
@@ -483,6 +502,27 @@ a:hover { text-decoration: underline; }
   height: 100%; background: var(--c-primary); border-radius: 3px;
   transition: width 0.5s;
 }
+/* Per-volume grid */
+.restructure-vol-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px; margin-top: 10px;
+}
+.rv-card {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 10px 8px; border-radius: 8px; text-align: center;
+  font-size: 0.78rem; font-weight: 600; border: 1px solid transparent;
+  transition: all 0.3s; position: relative; min-height: 60px;
+}
+.rv-card .rv-vol { font-size: 1rem; font-weight: 700; }
+.rv-card .rv-info { font-size: 0.65rem; font-weight: 400; opacity: 0.8; margin-top: 2px; }
+.rv-card .rv-chunks { font-size: 0.6rem; font-weight: 400; opacity: 0.7; margin-top: 1px; }
+.rv-card.rv-done { background: #dcfce7; color: #15803d; border-color: #86efac; }
+.rv-card.rv-running { background: #dbeafe; color: #1e40af; border-color: #93c5fd; animation: rvPulse 2s infinite; }
+.rv-card.rv-failed { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+.rv-card.rv-partial { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+.rv-card.rv-pending { background: var(--c-bg2); color: var(--c-text3); border-color: var(--c-border); }
+.rv-card.rv-not-extracted { background: var(--c-bg2); color: var(--c-text3); border-color: var(--c-border); opacity: 0.5; }
+@keyframes rvPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(59,130,246,0.3); } 50% { box-shadow: 0 0 0 6px rgba(59,130,246,0); } }
 .badge-restructured {
   display: inline-block; font-size: 0.65rem; font-family: var(--font-ui);
   background: #4caf50; color: white; padding: 2px 7px;
@@ -965,6 +1005,11 @@ a:hover { text-decoration: underline; }
   /* ── Translation/Tunnel banners compact ── */
   .translation-banner, .tunnel-banner { padding: 10px 12px; gap: 10px; font-size: 0.8rem; }
   .restructure-banner { padding: 10px 12px; gap: 10px; font-size: 0.8rem; }
+  .restructure-vol-grid { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap: 6px; }
+  .rv-card { padding: 7px 5px; min-height: 48px; }
+  .rv-card .rv-vol { font-size: 0.82rem; }
+  .rv-card .rv-info { font-size: 0.58rem; }
+  .rv-card .rv-chunks { font-size: 0.55rem; }
 
   /* ── Audio player ultra-compact ── */
   #audioPlayerBar { padding: 6px 8px; }
@@ -1134,6 +1179,7 @@ a:hover { text-decoration: underline; }
             <select id="audioLangSelect" class="audio-lang-select" onchange="onAudioLangChange()" title="Audio language">
               <option value="en">English (Indian)</option>
             </select>
+            <button id="audioGenderBtn" class="audio-gender-btn" onclick="toggleAudioGender()" title="Switch to female voice">&#x2642;</button>
             <audio id="audioElement" class="audio-element" controls></audio>
             <button class="btn btn-ghost btn-sm" onclick="closeAudioPlayer()" title="Close player">&times;</button>
           </div>
@@ -1418,6 +1464,10 @@ function formatText(raw) {
   html = html.replace(/<p>(<h[123]>)/g, '$1');
   html = html.replace(/(<\/h[123]>)<\/p>/g, '$1');
 
+  // Add data-para-idx for TTS text sync highlighting
+  let paraIdx = 0;
+  html = html.replace(/<(p|h[1-3])(?=>)/g, (m, tag) => `<${tag} data-para-idx="${paraIdx++}"`);
+
   return html;
 }
 
@@ -1456,11 +1506,12 @@ async function loadStats() {
 
     Q('#homeStats').innerHTML = `
       <div class="stat-item"><div class="stat-num">${d.total_volumes}</div><div class="stat-label">Volumes</div></div>
+      <div class="stat-item"><div class="stat-num">${d.restructured_volumes || 0}</div><div class="stat-label">Restructured</div></div>
       <div class="stat-item"><div class="stat-num">${formatNumber(d.total_pages)}</div><div class="stat-label">Pages</div></div>
       <div class="stat-item"><div class="stat-num">${formatNumber(d.total_words)}</div><div class="stat-label">Words</div></div>
       <div class="stat-item"><div class="stat-num">${formatNumber(d.total_paragraphs)}</div><div class="stat-label">Paragraphs</div></div>
-      <div class="stat-item"><div class="stat-num">${d.topics?.length || 0}</div><div class="stat-label">Topics</div></div>
       <div class="stat-item"><div class="stat-num">${d.translations_available}</div><div class="stat-label">Translations</div></div>
+      <div class="stat-item"><div class="stat-num">${d.audio_files || 0}</div><div class="stat-label">Audio Files</div></div>
     `;
   } catch(e) { console.error(e); }
 }
@@ -1482,6 +1533,10 @@ async function loadVolumes() {
     home.innerHTML = '';
 
     volumesData.forEach(v => {
+      const rBadge = v.restructured
+        ? '<span class="badge-restructured" style="font-size:0.65rem;margin-left:6px;">RESTRUCTURED</span>'
+        : '<span class="badge-original" style="font-size:0.65rem;margin-left:6px;">ORIGINAL</span>';
+      const chLabel = v.restructured ? 'articles' : 'chapters';
       const cardHtml = `
         <div class="vol-card" onclick="showPage('library');openVolume(${v.volume_number})">
           <div class="vol-badge-lg">
@@ -1489,11 +1544,11 @@ async function loadVolumes() {
             <span class="vbl-num">${v.volume_number}</span>
           </div>
           <div class="vol-info">
-            <h3>Volume ${v.volume_number}</h3>
+            <h3>Volume ${v.volume_number}${rBadge}</h3>
             <div class="vol-meta-row">
               <span>\u{1F4C4} ${v.total_pages} pages</span>
               <span>\u{270D}\u{FE0F} ${formatNumber(v.total_words)} words</span>
-              <span>\u{1F4D1} ${v.chapter_count} chapters</span>
+              <span>\u{1F4D1} ${v.chapter_count} ${chLabel}</span>
             </div>
           </div>
         </div>`;
@@ -1731,7 +1786,7 @@ async function loadChapterTranslation() {
       return;
     }
     const data = await res.json();
-    const ch = data.chapters?.[currentCh - 1];
+    const ch = data.chapters?.find(c => c.chapter_number === currentCh) || data.chapters?.[currentCh - 1];
     if(ch) {
       const langName = allLanguages[lang]?.name || lang;
       Q('#readerChTitle').textContent = `${langName} Translation \u2014 Chapter ${currentCh}`;
@@ -1757,6 +1812,7 @@ function populateReaderLangs() {
 // ══════════════════════════════════════════════════
 let audioPollTimer = null;
 let audioVoices = [];
+let audioGender = 'M';
 
 async function loadAudioVoices() {
   try {
@@ -1765,7 +1821,11 @@ async function loadAudioVoices() {
     audioVoices = data.voices || [];
     const sel = Q('#audioLangSelect');
     sel.innerHTML = '';
+    // Show unique languages (one entry per lang)
+    const seen = new Set();
     audioVoices.forEach(v => {
+      if (seen.has(v.lang)) return;
+      seen.add(v.lang);
       const opt = document.createElement('option');
       opt.value = v.lang;
       opt.textContent = `${v.native || v.name}`;
@@ -1779,10 +1839,38 @@ function getAudioLang() {
   return Q('#audioLangSelect')?.value || 'en';
 }
 
+function getAudioVoice() {
+  const lang = getAudioLang();
+  const match = audioVoices.find(v => v.lang === lang && v.gender === audioGender);
+  if (match) return match.voice;
+  // Fallback: try any voice for the language
+  const fallback = audioVoices.find(v => v.lang === lang);
+  return fallback ? fallback.voice : '';
+}
+
+function toggleAudioGender() {
+  audioGender = audioGender === 'M' ? 'F' : 'M';
+  const btn = Q('#audioGenderBtn');
+  btn.innerHTML = audioGender === 'M' ? '&#x2642;' : '&#x2640;';
+  btn.title = audioGender === 'M' ? 'Switch to female voice' : 'Switch to male voice';
+  btn.classList.toggle('female', audioGender === 'F');
+  // Re-request audio with new voice
+  if (currentVol && currentCh && Q('#audioPlayerBar').style.display !== 'none') {
+    cleanupTextSync();
+    const audio = Q('#audioElement');
+    audio.pause();
+    audio.src = '';
+    Q('#audioPlayerLabel').textContent = 'Switching voice...';
+    if (audioPollTimer) { clearInterval(audioPollTimer); audioPollTimer = null; }
+    requestChapterAudio(currentVol, currentCh, getAudioLang());
+  }
+}
+
 function onAudioLangChange() {
   if (!currentVol || !currentCh) return;
   if (Q('#audioPlayerBar').style.display === 'none') return;
   // Re-request audio in the new language
+  cleanupTextSync();
   const audio = Q('#audioElement');
   audio.pause();
   audio.src = '';
@@ -1822,6 +1910,7 @@ function toggleAudioPlayer() {
 }
 
 function closeAudioPlayer() {
+  cleanupTextSync();
   const audio = Q('#audioElement');
   audio.pause();
   audio.src = '';
@@ -1832,26 +1921,29 @@ function closeAudioPlayer() {
 
 async function requestChapterAudio(vol, ch, lang) {
   lang = lang || 'en';
+  const voice = getAudioVoice();
   const langInfo = audioVoices.find(v => v.lang === lang);
   const langLabel = langInfo ? (langInfo.native || langInfo.name) : lang;
+  const genderIcon = audioGender === 'F' ? ' \u2640' : '';
+  const voiceParam = voice ? `&voice=${encodeURIComponent(voice)}` : '';
 
   try {
     // First check if audio already exists
-    const checkRes = await fetch(API + `/api/audio/file/${vol}/${ch}?lang=${lang}`);
+    const checkRes = await fetch(API + `/api/audio/file/${vol}/${ch}?lang=${lang}${voiceParam}`);
     if (checkRes.ok) {
-      playAudio(vol, ch, lang, langLabel);
+      playAudio(vol, ch, lang, langLabel + genderIcon, voice);
       return;
     }
   } catch(e) {}
 
   // Request generation
-  Q('#audioPlayerLabel').innerHTML = `<span class="spinner" style="width:14px;height:14px;border-width:2px;"></span> Generating ${langLabel} audio\u2026`;
+  Q('#audioPlayerLabel').innerHTML = `<span class="spinner" style="width:14px;height:14px;border-width:2px;"></span> Generating ${langLabel}${genderIcon} audio\u2026`;
   try {
-    const res = await fetch(API + `/api/audio/generate/chapter?vol=${vol}&ch=${ch}&lang=${lang}`, {method:'POST'});
+    const res = await fetch(API + `/api/audio/generate/chapter?vol=${vol}&ch=${ch}&lang=${lang}${voiceParam}`, {method:'POST'});
     const data = await res.json();
 
     if (data.status === 'ready') {
-      playAudio(vol, ch, lang, langLabel);
+      playAudio(vol, ch, lang, langLabel + genderIcon, voice);
       return;
     }
 
@@ -1864,7 +1956,7 @@ async function requestChapterAudio(vol, ch, lang) {
           if (pollData.status === 'ready') {
             clearInterval(audioPollTimer);
             audioPollTimer = null;
-            playAudio(vol, ch, lang, langLabel);
+            playAudio(vol, ch, lang, langLabel + genderIcon, voice);
           } else if (pollData.status === 'error') {
             clearInterval(audioPollTimer);
             audioPollTimer = null;
@@ -1878,13 +1970,153 @@ async function requestChapterAudio(vol, ch, lang) {
   }
 }
 
-function playAudio(vol, ch, lang, langLabel) {
+function playAudio(vol, ch, lang, langLabel, voice) {
   lang = lang || 'en';
   langLabel = langLabel || lang;
+  voice = voice || getAudioVoice();
+  const voiceParam = voice ? `&voice=${encodeURIComponent(voice)}` : '';
   const audio = Q('#audioElement');
-  audio.src = API + `/api/audio/file/${vol}/${ch}?lang=${lang}`;
+  cleanupTextSync();
+  audio.src = API + `/api/audio/file/${vol}/${ch}?lang=${lang}${voiceParam}`;
   audio.load();
   Q('#audioPlayerLabel').textContent = `Vol ${vol}, Ch ${ch} \u2014 ${langLabel}`;
+  // Load real timing data for text-audio sync
+  setupTextSync(vol, ch, lang, voiceParam);
+}
+
+// ── TTS Text Sync Highlighting ──
+async function setupTextSync(vol, ch, lang, voiceParam) {
+  const audio = Q('#audioElement');
+  const readerBody = Q('#readerBody');
+  if (!readerBody) return;
+
+  // Try to load real timing data from server
+  let serverTiming = null;
+  try {
+    const res = await fetch(API + `/api/audio/timing/${vol}/${ch}?lang=${lang}${voiceParam || ''}`);
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data) && data.length > 0) {
+        serverTiming = data;
+      }
+    }
+  } catch(e) { console.warn('Could not load timing data', e); }
+
+  const initSync = () => {
+    const paras = readerBody.querySelectorAll('[data-para-idx]');
+    if (!paras.length) return;
+
+    window._ttsParaTiming = [];
+    window._ttsCurrentPara = -1;
+
+    if (serverTiming) {
+      // Use real timing from edge-tts SentenceBoundary events
+      const count = Math.min(paras.length, serverTiming.length);
+      for (let i = 0; i < count; i++) {
+        window._ttsParaTiming.push({
+          start: serverTiming[i].start,
+          end: serverTiming[i].end,
+          el: paras[i],
+        });
+      }
+      // If more paragraphs than timing entries, extend last timing
+      if (paras.length > serverTiming.length && serverTiming.length > 0) {
+        const lastEnd = serverTiming[serverTiming.length - 1].end;
+        const duration = audio.duration && isFinite(audio.duration) ? audio.duration : lastEnd + 5;
+        const extraParas = paras.length - serverTiming.length;
+        const extraTime = (duration - lastEnd) / extraParas;
+        for (let i = serverTiming.length; i < paras.length; i++) {
+          const start = lastEnd + (i - serverTiming.length) * extraTime;
+          window._ttsParaTiming.push({ start, end: start + extraTime, el: paras[i] });
+        }
+      }
+    } else {
+      // Fallback: estimate timing proportionally by word count
+      const duration = audio.duration;
+      if (!duration || !isFinite(duration)) return;
+      let totalWords = 0;
+      const paraWords = [];
+      paras.forEach(p => {
+        const words = p.textContent.trim().split(/\s+/).filter(Boolean).length || 1;
+        paraWords.push(words);
+        totalWords += words;
+      });
+      let cumTime = 0;
+      paraWords.forEach((words, i) => {
+        const start = cumTime;
+        cumTime += (words / totalWords) * duration;
+        window._ttsParaTiming.push({ start, end: cumTime, el: paras[i] });
+      });
+    }
+  };
+
+  // Wait for audio metadata if needed for fallback estimation
+  if (serverTiming) {
+    // With real timing, we don't need audio duration — init immediately
+    const waitForParas = () => {
+      const paras = readerBody.querySelectorAll('[data-para-idx]');
+      if (paras.length) { initSync(); } else { setTimeout(waitForParas, 100); }
+    };
+    waitForParas();
+  } else if (audio.duration && isFinite(audio.duration)) {
+    initSync();
+  } else {
+    audio.addEventListener('loadedmetadata', initSync, { once: true });
+  }
+
+  audio.addEventListener('timeupdate', handleTtsSync);
+  audio.addEventListener('ended', function onEnd() {
+    document.querySelectorAll('.tts-highlight').forEach(el => el.classList.remove('tts-highlight'));
+    window._ttsCurrentPara = -1;
+    audio.removeEventListener('ended', onEnd);
+  });
+}
+
+function handleTtsSync() {
+  const timing = window._ttsParaTiming;
+  if (!timing) return;
+  const t = Q('#audioElement').currentTime;
+
+  let idx = -1;
+  for (let i = 0; i < timing.length; i++) {
+    if (t >= timing[i].start && t < timing[i].end) {
+      idx = i;
+      break;
+    }
+  }
+  // Handle final paragraph (when t >= last start)
+  if (idx === -1 && t > 0 && timing.length) idx = timing.length - 1;
+
+  if (idx !== window._ttsCurrentPara) {
+    // Remove old highlight
+    if (window._ttsCurrentPara >= 0 && timing[window._ttsCurrentPara]) {
+      timing[window._ttsCurrentPara].el.classList.remove('tts-highlight');
+    }
+    // Add new highlight and scroll into view
+    if (idx >= 0 && timing[idx]) {
+      timing[idx].el.classList.add('tts-highlight');
+      // Scroll within reader-body (not the whole page)
+      const readerBody = Q('#readerBody');
+      if (readerBody) {
+        const elTop = timing[idx].el.offsetTop;
+        const bodyScroll = readerBody.scrollTop;
+        const bodyHeight = readerBody.clientHeight;
+        // Scroll so highlighted paragraph is roughly centered
+        if (elTop < bodyScroll + 80 || elTop > bodyScroll + bodyHeight - 80) {
+          readerBody.scrollTo({ top: elTop - bodyHeight / 3, behavior: 'smooth' });
+        }
+      }
+    }
+    window._ttsCurrentPara = idx;
+  }
+}
+
+function cleanupTextSync() {
+  const audio = Q('#audioElement');
+  audio.removeEventListener('timeupdate', handleTtsSync);
+  document.querySelectorAll('.tts-highlight').forEach(el => el.classList.remove('tts-highlight'));
+  window._ttsParaTiming = null;
+  window._ttsCurrentPara = -1;
 }
 
 // ══════════════════════════════════════════════════
@@ -2165,41 +2397,83 @@ async function pollRestructureStatus() {
     const banner = Q('#restructureBanner');
     if(!banner) return;
 
-    if(data.status === 'running') {
-      const pct = data.volumes_total > 0 ? Math.round((data.volumes_done / data.volumes_total) * 100) : 0;
+    const s = data.summary || {};
+    const vols = data.volumes || [];
+    const isRunning = data.status === 'running' || data.status === 'retrying';
+    const isDone = data.status === 'completed' || (!isRunning && s.done > 0);
+
+    if(vols.length === 0 && !isDone) { banner.style.display = 'none'; return; }
+
+    banner.style.display = 'block';
+    banner.className = isRunning ? 'restructure-banner' : 'restructure-banner done';
+
+    // Header line
+    const pct = Math.round((s.done / s.total) * 100);
+    let headerHtml = '';
+    if(isRunning) {
       const chunkInfo = data.total_chunks > 0 ? ` (chunk ${data.current_chunk}/${data.total_chunks})` : '';
-      banner.style.display = 'flex';
-      banner.className = 'restructure-banner';
-      banner.innerHTML = `
-        <div class="rb-icon">\u2699\uFE0F</div>
-        <div class="rb-text">
-          <strong>AI Text Restructuring in Progress</strong> \u2014
-          Volume ${data.current_volume || '?'}${chunkInfo} \u2022
-          ${data.volumes_done}/${data.volumes_total} volumes done
-          ${data.errors?.length ? ' \u2022 ' + data.errors.length + ' errors' : ''}
-          <div class="rb-progress"><div class="rb-progress-bar" style="width:${pct}%"></div></div>
-        </div>`;
-    } else if(data.status === 'completed') {
-      banner.style.display = 'flex';
-      banner.className = 'restructure-banner done';
-      banner.innerHTML = `
-        <div class="rb-icon">\u2705</div>
-        <div class="rb-text">
-          <strong>Text Restructuring Complete</strong> \u2014
-          ${data.volumes_done} volumes restructured with proper headings, paragraphs, and structure.
-          ${data.errors?.length ? ' (' + data.errors.length + ' errors)' : ''}
-        </div>`;
-    } else if(data.volumes_done_on_disk?.length > 0) {
-      banner.style.display = 'flex';
-      banner.className = 'restructure-banner done';
-      banner.innerHTML = `
-        <div class="rb-icon">\u2705</div>
-        <div class="rb-text">
-          <strong>${data.volumes_done_on_disk.length} volumes</strong> have AI-restructured text with proper headings and flowing paragraphs.
+      headerHtml = `
+        <div class="rb-header">
+          <div class="rb-icon">\u2699\uFE0F</div>
+          <div class="rb-text">
+            <strong>AI Text Restructuring</strong> \u2014
+            Volume ${data.current_volume || '?'}${chunkInfo} \u2022
+            <strong>${s.done}</strong>/${s.total} done,
+            ${s.failed > 0 ? s.failed + ' failed, ' : ''}${s.pending} pending
+            ${data.errors?.length ? ' \u2022 ' + data.errors.length + ' errors' : ''}
+            <div class="rb-progress"><div class="rb-progress-bar" style="width:${pct}%"></div></div>
+          </div>
         </div>`;
     } else {
-      banner.style.display = 'none';
+      headerHtml = `
+        <div class="rb-header">
+          <div class="rb-icon">${s.done >= 13 ? '\u2705' : '\u{1F4CA}'}</div>
+          <div class="rb-text">
+            <strong>Text Restructuring \u2014 ${s.done}/${s.total} Volumes</strong>
+            ${s.failed > 0 ? ' \u2022 ' + s.failed + ' failed' : ''}
+            ${s.pending > 0 ? ' \u2022 ' + s.pending + ' pending' : ''}
+            <div class="rb-progress"><div class="rb-progress-bar" style="width:${pct}%"></div></div>
+          </div>
+        </div>`;
     }
+
+    // Per-volume grid
+    let gridHtml = '<div class="restructure-vol-grid">';
+    vols.forEach(v => {
+      const statusClass = v.status === 'done' ? 'rv-done'
+        : v.status === 'restructuring' ? 'rv-running'
+        : v.status === 'failed' ? 'rv-failed'
+        : v.status === 'partial' ? 'rv-partial'
+        : v.status === 'not-extracted' ? 'rv-not-extracted'
+        : 'rv-pending';
+      const statusIcon = v.status === 'done' ? '\u2705'
+        : v.status === 'restructuring' ? '\u2699\uFE0F'
+        : v.status === 'failed' ? '\u274C'
+        : v.status === 'partial' ? '\u23F3'
+        : v.status === 'not-extracted' ? '\u2014'
+        : '\u23F3';
+      let info = '';
+      if(v.status === 'done') {
+        info = `${v.restructured_chapters} articles`;
+      } else if(v.status === 'restructuring') {
+        info = `chunk ${v.current_chunk || 0}/${v.total_chunks || '?'}`;
+      } else if(v.status === 'partial') {
+        info = `${v.chunks_cached} chunks cached`;
+      } else if(v.status !== 'not-extracted') {
+        info = `${v.extracted_chapters} chapters`;
+      }
+      const words = v.status === 'done' ? formatNumber(v.restructured_words) + 'w'
+        : v.extracted_words > 0 ? formatNumber(v.extracted_words) + 'w' : '';
+      gridHtml += `
+        <div class="rv-card ${statusClass}" title="Vol ${v.volume}: ${v.status}">
+          <div class="rv-vol">${statusIcon} Vol ${v.volume}</div>
+          <div class="rv-info">${info}</div>
+          ${words ? '<div class="rv-chunks">' + words + '</div>' : ''}
+        </div>`;
+    });
+    gridHtml += '</div>';
+
+    banner.innerHTML = headerHtml + gridHtml;
   } catch(e) { /* ignore poll errors */ }
 }
 
@@ -2216,12 +2490,15 @@ async function pollTranslationStatus() {
     if (!banner) return;
 
     const jobs = data.jobs || {};
+    const onDisk = data.on_disk || {};
     const restructuredVols = data.restructured_volumes || [];
     const isStopped = data.stopped;
     const jobEntries = Object.entries(jobs);
     const runningJobs = jobEntries.filter(([k,j]) => j.status === 'running');
     const completedJobs = jobEntries.filter(([k,j]) => j.status === 'completed');
-    const totalChapters = jobEntries.reduce((s,[k,j]) => s + (j.chapters_done||0), 0);
+    // Use actual on-disk counts (ground truth) for totals
+    const totalChapters = Object.values(onDisk).reduce((s,d) => s + (d.total||0), 0);
+    const totalLangs = Object.keys(onDisk).length;
 
     if (jobEntries.length === 0) {
       banner.style.display = 'none';
@@ -2232,21 +2509,34 @@ async function pollTranslationStatus() {
     banner.className = 'translation-banner';
 
     let chipsHtml = '<div class="trans-lang-chips">';
-    jobEntries.forEach(([key, job]) => {
-      const cls = job.status === 'completed' ? 'done' : job.status === 'stopped' ? 'stopped' : '';
-      const icon = job.status === 'completed' ? '\u2705' : job.status === 'running' ? '\u23F3' : job.status === 'stopped' ? '\u23F8' : '\u2022';
-      chipsHtml += `<span class="trans-lang-chip ${cls}">${icon} ${job.language_name} (${job.chapters_done}ch)</span>`;
+    // Show chips for all languages with on-disk translations OR active jobs
+    const allLangs = new Set([...jobEntries.map(([k,j]) => j.language), ...Object.keys(onDisk)]);
+    allLangs.forEach(langCode => {
+      const job = jobEntries.find(([k,j]) => j.language === langCode)?.[1];
+      const diskInfo = onDisk[langCode];
+      const diskCount = diskInfo ? diskInfo.total : 0;
+      const diskVols = diskInfo ? Object.keys(diskInfo.volumes).length : 0;
+      const isRunning = job && job.status === 'running';
+      const isDone = job && job.status === 'completed';
+      const isSt = job && job.status === 'stopped';
+      const cls = isDone ? 'done' : isSt ? 'stopped' : '';
+      const icon = isRunning ? '\u23F3' : isDone ? '\u2705' : isSt ? '\u23F8' : '\u2022';
+      const langName = job ? job.language_name : langCode;
+      const label = isRunning
+        ? `${langName} (v${job.current_volume} ${job.chapters_done}/${job.chapters_total})`
+        : `${langName} (${diskCount}ch, ${diskVols}v)`;
+      chipsHtml += `<span class="trans-lang-chip ${cls}">${icon} ${label}</span>`;
     });
     chipsHtml += '</div>';
 
     const currentRunning = runningJobs.length > 0 ? runningJobs[0][1] : null;
     const statusText = currentRunning
-      ? `<strong>Translating:</strong> ${currentRunning.language_name} \u2014 Vol ${currentRunning.current_volume || '?'} (${currentRunning.chapters_done} chapters done, ${currentRunning.volumes_done}/${currentRunning.volumes_total} vols)`
-      : completedJobs.length === jobEntries.length
-        ? `<strong>All translations complete</strong> \u2014 ${completedJobs.length} languages, ${totalChapters} chapters`
+      ? `<strong>Translating:</strong> ${currentRunning.language_name} \u2014 Vol ${currentRunning.current_volume || '?'} (ch ${currentRunning.chapters_done}/${currentRunning.chapters_total})`
+      : completedJobs.length === jobEntries.length && jobEntries.length > 0
+        ? `<strong>All translations complete</strong> \u2014 ${totalLangs} languages, ${totalChapters} chapters on disk`
         : isStopped
-          ? `<strong>Translations paused</strong> \u2014 ${completedJobs.length} completed, ${totalChapters} total chapters`
-          : `<strong>Translations:</strong> ${completedJobs.length}/${jobEntries.length} languages done`;
+          ? `<strong>Translations paused</strong> \u2014 ${totalLangs} languages, ${totalChapters} chapters on disk`
+          : `<strong>Translations:</strong> ${totalLangs} languages, ${totalChapters} chapters on disk`;
 
     banner.innerHTML = `
       <div class="rb-icon">\u{1F310}</div>

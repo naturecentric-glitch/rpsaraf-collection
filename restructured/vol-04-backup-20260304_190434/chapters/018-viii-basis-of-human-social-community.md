@@ -1,0 +1,3 @@
+## VIII. Basis Of Human Social Community
+
+(12) Looking at the entire process of Man’s bio-social evolution and development and a close study of social sciences makes it evident that Man has always existed as a part of the Universal process of Nature and has moved and changed due to a two-sided interaction—that between Nature (including the interactions among various natural processes) and Man and that within the human social community among its different social units (including the social unit of the individual). Thus the said concept highlights two broad forces—that of Nature and that of Man—for the existence, movement and change of human social community.

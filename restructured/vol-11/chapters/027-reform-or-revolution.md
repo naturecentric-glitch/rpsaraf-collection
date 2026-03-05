@@ -1,0 +1,31 @@
+## Reform or Revolution
+
+For some months past, a lot of noise on the centre-state relations has featured in the comprador-revisionist news media—with the CPM making the loudest shrill. The noisemakers have put forward the plea that the granting of some additional constitutional powers to the states by the centre will help to improve the current situation and serve the cause of our people. This is nothing, but a complete hoax.
+
+It is a hoax, because, instead of calling upon the people to rise and fight against their principal class enemy, it lulls them into a false belief about the solution of their problems through certain constitutional reforms within the framework of this semicolonial and semifeudal structure.
+
+Again, it is a hoax, because, instead of appealing to the people to prepare for and wage the revolution, it appeals to India’s ruling classes to undertake certain constitutional reforms to bluff the people.
+
+More, it is a hoax, because, instead of raising the people’s class consciousness, it confuses them about the nature of the Indian state and its ruling classes.
+
+Further, it is a hoax, because, instead of putting the revolution on the agenda, it pushes forward the counter-revolutionary line preaching the possibility of reforms today and revolution tomorrow. In brief, it is through and through a reformist slogan which negates the living facts.
+
+It poses the question, as the CPI and CPM leading scabs have, since 1947, constantly posed, that a solution (partial or basic) of people’s problems is, and can be, possible through reforms within the contemporary Indian social system. That is why the CPI and CPM scabs have, always, begged the ruling classes to undertake certain reforms, whether it may be the land question, the worker-peasant problem or some other issue.
+
+But post-1947 India’s social practice has, constantly, slapped them on the face. During the past two decades, the leading reformists of the CPI and CPM have come to power a number of times in Kerala, West Bengal and Tripura. Their total rule in Kerala exceeds a decade (the CPI’s current coalition and CPM’s earlier united front governments), while that in West Bengal stands well over half a decade. What had this “democratic” rule done for the people? Where did its “progressive” reforms have led to?
+
+As everybody knows, the relations of production, both in Kerala and West Bengal have, like all other Congress or Janata ruled states, remained the same. Here the major factories, mines, banks, transport and communications, plantations, etc., have remained in the hands of the imperialists and their agents, the Indian compradors (the US and British monopoly capital is particularly concentrated in West Bengal). Land has remained the monopoly of the feudal lords and harsh feudal exploitation has gone on in the countryside.
+
+The exploiters and oppressors (the imperialists, comprador bureaucratic capitalists and feudals) and their hangers-on—the double-dealers, black-marketeers, smugglers, cheats, corrupt, etc.—have continued to run havoc with the lives of the broad masses of our people, while the broad masses of our people have continued to suffer from hunger, starvation, malnutrition and disease. The growth rate of poverty, subsistence level, inflation, prices, unemployment, taxes, corruption, bribery, cheating etc., have increased to the same degree as in other states. The phenomena of rich becoming richer and poor poorer has occurred with the same speed as in other states. The police and other repressive state organs have repressed the revolutionary struggles (Naxalbari) and mass movements in the same manner and with the same ruthlessness as in other states. Not an iota of change has taken place in people’s life.
+
+Thus, facts clearly prove that there is, and there has been, no fundamental difference between the Congress-Janata comprador rule and the CPI-CPM revisionist rule. Obviously, the revisionist theory of “giving relief to the people” or “peaceful transition” through “democratic” reforms is a 100% counter-revolutionary fraud.
+
+In the present-day India, no reform can be carried out in the interests of our people. Whatever the reform, it will go into the favour of India’s ruling classes. This is so, because India’s entire state apparatus is in the hands of imperialism, comprador bureaucratic capitalism and feudalism and every state government is only part of this apparatus. Whoever may come to power, is bound to carry out the same policy as is laid down by the Indian constitution or by India’s ruling classes. Without smashing the entire reactionary state machine, no reform in the people’s interest can be carried out. It is merely a pipe dream to try to “give relief to the people” through reforms, done either by a so-called left government, Congress or Janata regime.
+
+Lenin once said that “as long as the bourgeois, bureaucratic state apparatus remains intact”...“under all sort of ‘coalition’ cabinets that include ‘socialists’…these ‘socialists’...in reality turn out to be either a useless ornament of or a screen for the bourgeois government, a sort of lightening conductor to divert the people’s indignation from the government, a tool for the government to deceive the people.” Is it not true that the so-called left governments in Kerala and West Bengal are, and have been, just tools in the hands of India’s ruling classes to deceive the Indian people and that their trumpeted reforms are, and have been, mere lightening conductors to divert the people’s indignation from the government?
+
+The sole solution of our people’s problems is the people’s democratic revolution under the leadership of the proletariat. The first task of this revolution is to smash the semicolonial and semifeudal Indian state and its ruling classes. Whoever denies this or forgets it in deeds is not a revolutionary at all. Only after smashing the reactionary state machine, can the proletariat and people change the semicolonial and semifeudal relations and end all sorts of exploitation.
+
+To fulfil our first task, it is imperative to carry out a two-sided struggle—the struggle against the principal class enemy and the struggle against all sorts of opportunism.
+
+July 1978

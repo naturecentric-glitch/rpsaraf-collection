@@ -1,0 +1,60 @@
+nohup: ignoring input
+======================================================================
+PROCESSING VOLUME 12: THE INDIAN SOCIETY
+======================================================================
+
+[Phase 1] Extracting text from PDF (8. R.P. Saraf Collected Works_Vol. 12_Corrected.pdf)...
+  Total pages: 536
+  Detected page offset: 0 (Foreword at PDF index 2, logical page 3)
+
+[Phase 2] Extracting all pages...
+  Extracted 536 pages, 206,473 words total
+  Saved full-text.md and pages.json to extracted/vol-12/
+
+[Phase 3] Splitting into 21 chapters/sections...
+  Backed up existing to vol-12-backup-20260305_085525
+  Ch  1: [ 5,924 words] Foreword
+  Ch  2: [ 9,719 words] Postscript 1: An Attempt to Understand Change and Development in Human
+  Ch  3: [ 1,315 words] Postscript 2: Question of Distinguishing Right from Wrong
+  Ch  4: [ 7,455 words] Preface: What It Says and How It Says
+  Ch  5: [ 7,605 words] Chapter 1: The Historical Perspective
+  Ch  6: [ 4,824 words] Chapter 2: The Origin and Development of the Process of Life
+  Ch  7: [ 7,255 words] Chapter 3: The Geo-Political Moulding of Our Homeland
+  Ch  8: [ 2,612 words] Chapter 4: The Different Stages of the Development of Indian Society
+  Ch  9: [11,525 words] Chapter 5: The Primitive Communist Society in India: 400000 to 3000 B.
+  Ch 10: [16,077 words] Chapter 6: The Slave-owning Society in India: 3000 to 542 B.C.
+  Ch 11: [24,025 words] Chapter 7: The Feudal Society in India: 542 B.C. to 1757 A.D.
+  Ch 12: [41,331 words] Chapter 8: The Colonial and Semifeudal Society in India: 1757 to 1947
+  Ch 13: [ 9,699 words] Chapter 9: The History of Indian Polity (the Statecraft)
+  Ch 14: [ 2,710 words] Chapter 10: The Process of Two Fundamentally Different Class Cultures 
+  Ch 15: [30,185 words] Chapter 11: The True Face of the Exploiting Class Culture in Various A
+  Ch 16: [ 4,710 words] Chapter 12: The History of Philosophy in India
+  Ch 17: [ 7,988 words] Chapter 13: An Explanatory Note on Certain Questions Arising out of Ou
+  Ch 18: [ 3,060 words] Chapter 14: What Lessons does the Indian History Teach Us?
+  Ch 19: [ 1,401 words] Appendix 1: The Communist Party of India's Memorandum to the Cabinet M
+  Ch 20: [   849 words] Appendix 2: The Prime Minister's Letter of Instructions to Lord Mountb
+  Ch 21: [ 1,547 words] Appendix 3: Various Viewpoints
+
+[Phase 4] Saving metadata...
+  Saved metadata: 21 chapters, 201,816 words
+
+[Phase 5] Classifying Vol-12 articles via LLM...
+  Batch 1: 5 classified ✓
+  Batch 2: 5 classified ✓
+  Batch 3: 5 classified ✓
+  Batch 4: 5 classified ✓
+  Batch 5: 1 classified ✓
+  LLM classified: 21/21 articles
+
+[Phase 6] Updating article indexes...
+  Updated CSV: 866 total rows (21 new for vol-12)
+  Updated JSON: 866 total articles
+
+======================================================================
+VOLUME 12 PROCESSING COMPLETE
+  PDF: 8. R.P. Saraf Collected Works_Vol. 12_Corrected.pdf (536 pages)
+  Extracted: /home/pawan/Documents/rpsaraf-collection/extracted/vol-12
+  Restructured: /home/pawan/Documents/rpsaraf-collection/restructured/vol-12
+  Chapters: 21
+  Total words: 201,816
+======================================================================

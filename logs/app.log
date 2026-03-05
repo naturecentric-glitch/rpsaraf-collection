@@ -1,0 +1,1220 @@
+nohup: ignoring input
+INFO:     Started server process [1765631]
+INFO:     Waiting for application startup.
+[startup] All volumes already restructured (or no volumes found)
+[startup] Auto-translation started for restructured volumes only (12 languages)
+INFO:     Application startup complete.
+[auto-translate] Restructured volumes: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13]
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[auto-translate] Hindi vol-11: 30/61 chapters done — needs more
+[auto-translate] Hindi vol-11: 30/61 chapters done — needs more
+[auto-translate] Hindi vol-12: 1/21 chapters done — needs more
+[auto-translate] Hindi vol-12: 1/21 chapters done — needs more
+[auto-translate] Hindi vol-13: 0/39 chapters done — needs more
+[auto-translate] Hindi vol-13: 0/39 chapters done — needs more
+[auto-translate] Starting Hindi (hi) for vols: [11, 11, 12, 12, 13, 13]
+[translate] Hindi vol-11: 61 chapters to process
+INFO:     127.0.0.1:59648 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49926 - "GET /api/volumes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59648 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49940 - "GET /api/volumes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59648 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59648 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49950 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59648 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55802 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55818 - "GET /api/volumes/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55834 - "GET /api/volumes/12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59648 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55844 - "GET / HTTP/1.1" 200 OK
+    [translate] Hindi ch 31/61 (031-some-features-of-the-worsening-world...) ✓ 2372w → 13007chars in 28s
+INFO:     127.0.0.1:45024 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45046 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45024 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45024 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45046 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42602 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 32/61 (032-cambodia-vietnam-border-clashes-and-...) ✓ 486w → 3095chars in 16s
+INFO:     127.0.0.1:45032 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45032 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44524 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44530 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44530 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44530 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54514 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54528 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54528 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54514 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54514 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54514 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 33/61 (033-the-fraud-of-non-alignment.md...) ✓ 472w → 3116chars in 34s
+INFO:     127.0.0.1:54514 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54514 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48528 - "GET /api/volumes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54514 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48544 - "GET /api/topics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48548 - "GET /api/languages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48554 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48564 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34208 - "GET /api/volumes/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34208 - "GET /api/volumes/2/chapters/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34208 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34208 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34208 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34224 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34232 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34232 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34232 - "GET /api/volumes/12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34232 - "GET /api/volumes/12/chapters/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34232 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34224 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34224 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34224 - "GET /api/volumes/12/chapters/18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34224 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 34/61 (034-fall-of-the-world-capitalist-system-...) ✓ 1112w → 6080chars in 21s
+INFO:     127.0.0.1:34224 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40280 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40284 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40284 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40284 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35414 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35428 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35428 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35414 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35414 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35414 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32850 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32850 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32864 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32864 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32864 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49120 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49126 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49130 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49138 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49138 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49138 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49138 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49130 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44616 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44622 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39140 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39140 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39152 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39140 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35890 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35890 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35890 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35890 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39450 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35890 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [gemini] API error attempt 1/6 (gemini-3-flash-preview): The read operation timed out
+    [gemini] Retrying in 5s...
+INFO:     127.0.0.1:35890 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37436 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37442 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37456 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37436 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39590 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39600 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39600 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39604 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39610 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39610 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39610 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39604 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39604 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39604 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39604 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37518 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37530 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37530 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37530 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46944 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46958 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46958 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46944 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46944 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46944 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36168 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36168 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36182 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36182 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36182 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40246 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40246 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40258 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40266 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40266 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40266 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40266 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40258 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40258 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40266 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60498 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60498 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60514 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60514 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37948 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37948 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37948 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37948 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35928 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35928 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35928 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [gemini] API error attempt 1/6 (gemini-3-flash-preview): The read operation timed out
+    [gemini] Retrying in 5s...
+INFO:     127.0.0.1:42552 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42562 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42566 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42552 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58710 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58710 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58710 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58726 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58726 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58726 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 35/61 (035-some-salient-features-of-russian-soc...) ✓ 5703w → 30550chars in 2479s
+INFO:     127.0.0.1:35526 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35536 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33814 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33824 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33824 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33814 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 36/61 (036-concrete-investigation-and-study-our...) ✓ 541w → 3243chars in 17s
+INFO:     127.0.0.1:33814 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33814 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33792 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33792 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33808 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33808 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 37/61 (037-chinese-revisionism-on-the-treachero...) ✓ 772w → 4816chars in 15s
+INFO:     127.0.0.1:33808 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40804 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40804 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40812 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40816 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40816 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40816 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40816 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40812 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40812 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40816 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43924 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43924 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43938 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43938 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38494 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 38/61 (038-our-comments-on-the-three-worlds-the...) ✓ 2400w → 15404chars in 33s
+INFO:     127.0.0.1:38494 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38494 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38494 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46914 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 39/61 (039-our-comments-on-cpcs-message-to-rene...) ✓ 39w → 249chars in 7s
+INFO:     127.0.0.1:46914 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46914 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56514 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56514 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56528 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 40/61 (040-albanian-left-deviationism-on-a-reck...) ✓ 433w → 2470chars in 15s
+INFO:     127.0.0.1:52438 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52438 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52438 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52440 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52454 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52454 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52454 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52440 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52440 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 41/61 (041-our-comments-on-the-theory-and-pract...) ✓ 920w → 5672chars in 16s
+INFO:     127.0.0.1:52440 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52440 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44046 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44054 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44054 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44054 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45922 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45922 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45906 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58416 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58416 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58418 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58418 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58418 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56640 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56640 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56640 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56656 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56656 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56656 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56656 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56640 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56640 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56656 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39470 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39470 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39474 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39474 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 42/61 (042-our-comments-on-the-revolution-a-que...) ✓ 586w → 2573chars in 75s
+INFO:     127.0.0.1:40584 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40584 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 43/61 (043-our-comments-on-the-broadening-and-d...) ✓ 39w → 235chars in 6s
+INFO:     127.0.0.1:40584 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40584 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37646 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37646 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37646 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51188 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51192 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51196 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51188 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48894 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48894 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48894 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48906 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48906 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48906 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48902 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42840 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42846 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37932 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37938 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37938 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37932 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37932 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37932 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45580 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45580 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45590 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45590 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 44/61 (044-our-comments-on-alps-letter-to-the-c...) ✓ 1068w → 2445chars in 78s
+INFO:     127.0.0.1:45590 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35278 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 45/61 (045-our-comments-on-enver-hoxhas-letter-...) ✓ 74w → 442chars in 10s
+INFO:     127.0.0.1:35278 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35290 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35294 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35294 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35294 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35294 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35290 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35290 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35294 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 46/61 (046-our-comments-on-the-pro-cm-bhojpur-g...) ✓ 596w → 3591chars in 15s
+INFO:     127.0.0.1:44190 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44190 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44206 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44206 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46586 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46586 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46586 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46586 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56416 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46586 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46586 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 47/61 (047-the-question-of-life-and-death-strug...) ✓ 2099w → 13722chars in 26s
+INFO:     127.0.0.1:41682 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41686 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41696 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41682 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60464 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60464 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60464 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60470 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60482 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60482 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60482 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60470 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60470 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60470 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 48/61 (048-the-question-of-the-international-or...) ✓ 1658w → 10615chars in 25s
+INFO:     127.0.0.1:60470 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55444 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55452 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50890 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50906 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50906 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50890 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50890 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50890 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46720 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46720 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46732 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46732 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46732 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46080 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46080 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46086 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46088 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46088 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46088 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46088 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46086 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46086 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46088 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 49/61 (049-the-question-of-indias-principal-cla...) ✓ 5278w → 29277chars in 58s
+INFO:     127.0.0.1:34540 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34540 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34552 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34552 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37018 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37018 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37018 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37018 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60230 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60242 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60242 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56650 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56654 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56650 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56668 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 50/61 (050-the-question-of-counter-revolutionar...) ✓ 3472w → 19201chars in 46s
+INFO:     127.0.0.1:42154 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42154 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42154 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42160 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42164 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42164 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42164 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42160 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42160 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42160 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42160 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57616 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57626 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57626 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57626 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 51/61 (051-annexure-1-cpc-on-indias-principal-c...) ✓ 2589w → 12859chars in 24s
+INFO:     127.0.0.1:46562 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46562 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46562 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46562 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46562 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46562 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34364 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34364 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34366 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34366 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34366 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41536 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41536 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41552 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41556 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41556 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41556 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41556 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41552 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41552 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41556 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 52/61 (052-annexure-2-new-situation-and-our-tas...) ✓ 4909w → 28092chars in 52s
+INFO:     127.0.0.1:44184 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44184 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44186 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44186 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52626 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52626 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52626 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52626 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33986 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33986 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33986 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35700 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35714 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35700 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35728 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56754 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56754 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56754 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56782 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56782 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56782 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 53/61 (053-annexure-3-the-present-situation-and...) ✓ 5475w → 27741chars in 55s
+INFO:     127.0.0.1:56768 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53704 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53714 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53714 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53714 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50540 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50556 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50556 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50540 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 54/61 (054-annexure-4-summary-of-the-three-worl...) ✓ 2479w → 14342chars in 25s
+INFO:     127.0.0.1:50540 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50540 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53794 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53794 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 55/61 (055-annexure-5-hua-kuo-fengs-message-to-...) ✓ 421w → 2788chars in 14s
+INFO:     127.0.0.1:53802 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43802 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43802 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43808 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43812 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43812 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43812 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43812 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43808 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43808 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43812 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33112 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33112 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33120 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33120 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38510 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38510 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38510 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46668 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46670 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46674 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46668 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39178 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39178 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39178 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39190 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39204 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39204 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39204 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39190 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39190 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39190 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39190 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46550 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46560 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46560 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46560 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59134 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59142 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59142 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59134 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59134 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59134 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 56/61 (056-annexure-6-the-theory-and-practice-o...) ✓ 9222w → 51830chars in 120s
+INFO:     127.0.0.1:58252 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54742 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54742 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54754 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54766 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54766 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54766 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54766 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54754 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54754 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54766 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44092 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44092 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44100 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44100 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41368 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41368 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41368 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41368 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48132 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41368 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41368 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35484 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35494 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35506 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35484 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55900 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55900 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55900 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55916 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55916 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55916 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37540 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37552 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37552 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37552 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57460 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57460 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42498 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42498 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42504 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42504 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42504 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42314 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42314 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42326 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42336 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42336 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42336 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42336 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42326 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42326 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42336 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57372 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57372 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49836 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49836 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49836 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49836 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59700 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59700 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59700 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 57/61 (057-annexure-7-the-revolution-a-question...) ✓ 10774w → 60784chars in 169s
+INFO:     127.0.0.1:59360 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59362 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59378 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59360 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 58/61 (058-annexure-8-broadening-and-deepening-...) ✓ 419w → 2418chars in 11s
+INFO:     127.0.0.1:51116 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51116 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51116 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51146 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51146 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51146 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51132 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57778 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57788 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57788 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57788 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49502 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49502 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59636 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59636 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59638 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59638 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59638 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59552 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59562 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59562 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59562 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59572 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46714 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46714 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46720 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46720 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 59/61 (059-annexure-9-alps-serious-allegations-...) ✓ 6925w → 35931chars in 85s
+INFO:     127.0.0.1:51516 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51516 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51516 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51516 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34598 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 60/61 (060-annexure-10-enver-hoxhas-letter-to-m...) ✓ 888w → 5096chars in 17s
+INFO:     127.0.0.1:34598 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34598 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48762 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48764 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48780 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48762 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /api/restructure/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 61/61 (061-annexure-11-three-worlds-theory-of-c...) ✓ 933w → 5861chars in 21s
+INFO:     127.0.0.1:58304 - "GET /api/translations/status HTTP/1.1" 200 OK
+[translate] Hindi vol-11: DONE (30 skipped, 31 translated)
+[translate] Hindi vol-11: 61 chapters to process
+[translate] Hindi vol-11: DONE (61 skipped, 0 translated)
+[translate] Hindi vol-12: 21 chapters to process
+INFO:     127.0.0.1:58304 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58320 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58326 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58326 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58326 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58320 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58320 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58320 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58320 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39092 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39102 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39102 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39102 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53362 - "GET /api/restructure/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53374 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53378 - "GET /api/tunnel/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53378 - "GET /api/translations/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53378 - "GET /api/translations/status HTTP/1.1" 200 OK
+    [translate] Hindi ch 1/21 (001-foreword.md...) ✓ 6352w → 39642chars in 80s
+    [translate] Hindi ch 2/21 (002-postscript-1-an-attempt-to-understan...) ✓ 9732w → 45337chars in 185s
+    [translate] Hindi ch 3/21 (003-postscript-2-question-of-distinguish...) ✓ 1324w → 7997chars in 17s
+    [translate] Hindi ch 4/21 (004-preface-what-it-says-and-how-it-says...) ✓ 7464w → 44528chars in 115s
+    [translate] Hindi ch 5/21 (005-chapter-1-the-historical-perspective...) ✓ 7611w → 44567chars in 95s
+    [translate] Hindi ch 6/21 (006-chapter-2-the-origin-and-development...) ✓ 4836w → 29932chars in 69s
+    [translate] Hindi ch 7/21 (007-chapter-3-the-geo-political-moulding...) ✓ 7264w → 34776chars in 145s
+    [translate] Hindi ch 8/21 (008-chapter-4-the-different-stages-of-th...) ✓ 2624w → 15447chars in 27s
+    [translate] Hindi ch 9/21 (009-chapter-5-the-primitive-communist-so...) ✓ 11538w → 65703chars in 154s
+    [translate] Hindi ch 10/21 (010-chapter-6-the-slave-owning-society-i...) ✓ 16089w → 75609chars in 284s
+    [translate] Hindi ch 11/21 (011-chapter-7-the-feudal-society-in-indi...) ✓ 24038w → 139585chars in 339s
+    [translate] Hindi ch 12/21 (012-chapter-8-the-colonial-and-semifeuda...) ✓ 41344w → 218208chars in 534s
+    [translate] Hindi ch 13/21 (013-chapter-9-the-history-of-indian-poli...) ✓ 9709w → 55744chars in 152s
+    [translate] Hindi ch 14/21 (014-chapter-10-the-process-of-two-fundam...) ✓ 2723w → 17202chars in 31s
+    [translate] Hindi ch 15/21 (015-chapter-11-the-true-face-of-the-expl...) ✓ 30202w → 174646chars in 393s
+    [translate] Hindi ch 16/21 (016-chapter-12-the-history-of-philosophy...) ✓ 4719w → 27366chars in 55s
+    [translate] Hindi ch 17/21 (017-chapter-13-an-explanatory-note-on-ce...) ✓ 8002w → 45967chars in 85s
+    [translate] Hindi ch 18/21 (018-chapter-14-what-lessons-does-the-ind...) ✓ 3071w → 17744chars in 25s
+    [translate] Hindi ch 19/21 (019-appendix-1-the-communist-party-of-in...) ✓ 1414w → 8050chars in 19s
+    [translate] Hindi ch 20/21 (020-appendix-2-the-prime-ministers-lette...) ✓ 861w → 5557chars in 18s
+    [translate] Hindi ch 21/21 (021-appendix-3-various-viewpoints.md...) ✓ 1552w → 13459chars in 43s
+[translate] Hindi vol-12: DONE (0 skipped, 21 translated)
+[translate] Hindi vol-12: 21 chapters to process
+[translate] Hindi vol-12: DONE (21 skipped, 0 translated)
+[translate] Hindi vol-13: 39 chapters to process
+    [translate] Hindi ch 1/39 (001-foreword.md...) ✓ 1425w → 9321chars in 21s
+    [translate] Hindi ch 2/39 (002-book-i-scientific-dialectics-preface...) ✓ 3110w → 16077chars in 28s
+    [translate] Hindi ch 3/39 (003-book-i-chapter-1-the-first-and-forem...) ✓ 4751w → 26196chars in 49s
+    [translate] Hindi ch 4/39 (004-book-i-chapter-2-the-basic-question-...) ✓ 3274w → 19877chars in 43s
+    [translate] Hindi ch 5/39 (005-book-i-chapter-3-the-question-of-phi...) ✓ 2885w → 15255chars in 29s
+    [translate] Hindi ch 6/39 (006-book-i-chapter-4-metaphysics-and-dia...) ✓ 1067w → 6248chars in 25s
+    [translate] Hindi ch 7/39 (007-book-i-chapter-5-contradiction-the-f...) ✓ 5197w → 30816chars in 55s
+    [translate] Hindi ch 8/39 (008-book-i-chapter-6-nature-a-never-endi...) ✓ 4319w → 25996chars in 63s
+    [translate] Hindi ch 9/39 (009-book-i-chapter-7-society-a-continuou...) ✓ 8592w → 47899chars in 100s
+    [translate] Hindi ch 10/39 (010-book-i-chapter-8-thought-a-never-end...) ✓ 753w → 4381chars in 18s
+    [translate] Hindi ch 11/39 (011-book-i-chapter-9-truth-in-nature-soc...) ✓ 2222w → 13422chars in 25s
+    [translate] Hindi ch 12/39 (012-book-i-chapter-10-the-general-concep...) ✓ 2831w → 15871chars in 29s
+    [translate] Hindi ch 13/39 (013-book-i-chapter-11-concrete-investiga...) ✓ 1695w → 9873chars in 22s
+    [translate] Hindi ch 14/39 (014-book-i-chapter-12-the-historic-respo...) ✓ 3964w → 21135chars in 45s
+    [translate] Hindi ch 15/39 (015-book-i-chapter-13-the-verdict-of-his...) ✓ 1115w → 6470chars in 15s
+    [translate] Hindi ch 16/39 (016-book-ii-chapter-1-the-fundamental-qu...) ✓ 729w → 4348chars in 16s
+    [translate] Hindi ch 17/39 (017-book-ii-chapter-2-the-enemies-of-our...) ✓ 1662w → 9442chars in 23s
+    [translate] Hindi ch 18/39 (018-book-ii-chapter-3-the-social-imperia...) ✓ 11366w → 61475chars in 130s
+    [translate] Hindi ch 19/39 (019-book-ii-chapter-4-the-crisis-ridden-...) ✓ 8070w → 40412chars in 110s
+    [translate] Hindi ch 20/39 (020-book-ii-chapter-5-the-miserable-livi...) ✓ 3318w → 15809chars in 30s
+    [translate] Hindi ch 21/39 (021-book-ii-chapter-6-the-degenerated-ru...) ✓ 3575w → 21334chars in 58s
+    [translate] Hindi ch 22/39 (022-book-ii-chapter-7-the-alignment-in-e...) ✓ 2736w → 13674chars in 27s
+    [translate] Hindi ch 23/39 (023-book-ii-chapter-8-the-exploiting-cla...) ✓ 1315w → 7836chars in 21s
+    [translate] Hindi ch 24/39 (024-book-ii-chapter-9-the-indian-people-...) ✓ 1418w → 8425chars in 27s
+    [translate] Hindi ch 25/39 (025-book-ii-chapter-10-the-character-of-...) ✓ 762w → 4532chars in 18s
+    [translate] Hindi ch 26/39 (026-book-ii-chapter-11-the-path-of-our-s...) ✓ 2968w → 15190chars in 27s
+    [translate] Hindi ch 27/39 (027-book-iii-why-is-it-that-indian-revol...) ✓ 7422w → 42441chars in 85s
+    [translate] Hindi ch 28/39 (028-book-iv-chapter-1-situation-of-india...) ✓ 6574w → 40085chars in 86s
+    [translate] Hindi ch 29/39 (029-book-iv-chapter-2-historical-situati...) ✓ 1328w → 7996chars in 19s
+    [translate] Hindi ch 30/39 (030-book-iv-chapter-3-objective-situatio...) ✓ 4928w → 26948chars in 55s
+    [translate] Hindi ch 31/39 (031-book-iv-chapter-4-subjective-situati...) ✓ 21515w → 117171chars in 258s
+    [translate] Hindi ch 32/39 (032-book-iv-chapter-5-situation-of-gener...) ✓ 13042w → 75059chars in 128s
+    [translate] Hindi ch 33/39 (033-book-iv-chapter-6-situation-regardin...) ✓ 2756w → 16914chars in 32s
+    [translate] Hindi ch 34/39 (034-book-v-the-nature-of-the-present-ind...) ✓ 6437w → 34717chars in 77s
+    [translate] Hindi ch 35/39 (035-book-vi.md...) ✓ 1507w → 8544chars in 33s
+    [translate] Hindi ch 36/39 (036-book-vi-1.md...) ✓ 1874w → 10891chars in 31s
+    [translate] Hindi ch 37/39 (037-book-vi-2.md...) ✓ 6858w → 33783chars in 109s
+    [translate] Hindi ch 38/39 (038-book-vi-3.md...) ✓ 1915w → 10986chars in 50s
+    [translate] Hindi ch 39/39 (039-book-vi-4.md...) ✓ 2780w → 14086chars in 28s
+[translate] Hindi vol-13: DONE (0 skipped, 39 translated)
+[translate] Hindi vol-13: 39 chapters to process
+[translate] Hindi vol-13: DONE (39 skipped, 0 translated)
+[translate] Hindi: ALL COMPLETE
+[auto-translate] Nepali vol-09: 73/106 chapters done — needs more
+[auto-translate] Nepali vol-09: 73/106 chapters done — needs more
+[auto-translate] Nepali vol-10: 0/115 chapters done — needs more
+[auto-translate] Nepali vol-10: 0/115 chapters done — needs more
+[auto-translate] Nepali vol-11: 0/61 chapters done — needs more
+[auto-translate] Nepali vol-11: 0/61 chapters done — needs more
+[auto-translate] Nepali vol-12: 1/21 chapters done — needs more
+[auto-translate] Nepali vol-12: 1/21 chapters done — needs more
+[auto-translate] Nepali vol-13: 0/39 chapters done — needs more
+[auto-translate] Nepali vol-13: 0/39 chapters done — needs more
+[auto-translate] Starting Nepali (ne) for vols: [9, 9, 10, 10, 11, 11, 12, 12, 13, 13]
+[translate] Nepali vol-09: 106 chapters to process
+    [translate] Nepali ch 74/106 (074-historical-character-of-imperialism-...) ✓ 10702w → 60071chars in 143s
+    [translate] Nepali ch 75/106 (075-our-urgent-tasks-and-practical-activ...) ✓ 1449w → 8779chars in 31s
+    [translate] Nepali ch 76/106 (076-statement-by-the-provisional-central...) ✓ 349w → 2115chars in 15s
+    [translate] Nepali ch 77/106 (077-draft-programme-of-the-proletari-par...) ✓ 6622w → 37164chars in 111s
+    [translate] Nepali ch 78/106 (078-draft-rules-of-the-proletari-party.m...) ✓ 3882w → 22537chars in 56s
+    [translate] Nepali ch 79/106 (079-concerning-partys-name.md...) ✓ 601w → 3747chars in 16s
+    [translate] Nepali ch 80/106 (080-concerning-inclusion-of-partial-dema...) ✓ 285w → 1782chars in 14s
+    [translate] Nepali ch 81/106 (081-a-brief-note-on-the-draft-programme....) ✓ 1976w → 11218chars in 34s
+    [translate] Nepali ch 82/106 (082-a-comrades-draft-programme-with-our-...) ✓ 5958w → 34411chars in 90s
+    [translate] Nepali ch 83/106 (083-historical-process-of-the-developmen...) ✓ 10875w → 58820chars in 172s
+    [translate] Nepali ch 84/106 (084-relationship-between-illegal-and-leg...) ✓ 2385w → 14124chars in 32s
+    [translate] Nepali ch 85/106 (085-our-conception-strategy-task-and-met...) ✓ 2475w → 14250chars in 40s
+    [translate] Nepali ch 86/106 (086-a-comment-on-apls-8th-congress-repor...) ✓ 4166w → 22167chars in 51s
+    [translate] Nepali ch 87/106 (087-a-comment-on-cpms-11th-congress-reso...) ✓ 3068w → 17888chars in 63s
+    [translate] Nepali ch 88/106 (088-a-comment-on-cpis-12th-congress-reso...) ✓ 543w → 3310chars in 22s
+    [translate] Nepali ch 89/106 (089-a-comment-on-documents-of-the-revolu...) ✓ 4838w → 26451chars in 62s
+    [translate] Nepali ch 90/106 (090-on-two-documents-of-the-two-cpi-ml-g...) ✓ 6420w → 33810chars in 144s
+    [translate] Nepali ch 91/106 (091-contemporary-society-classes-and-rev...) ✓ 9251w → 51304chars in 146s
+    [translate] Nepali ch 92/106 (092-criticism-of-pccs-draft-programme-an...) ✓ 910w → 5426chars in 22s
+    [translate] Nepali ch 93/106 (093-consistently-acquire-and-spread-comm...) ✓ 1814w → 10764chars in 25s
+    [translate] Nepali ch 94/106 (094-a-comment-on-the-programme-of-bolshe...) ✓ 4018w → 23910chars in 88s
+    [translate] Nepali ch 95/106 (095-a-comment-on-the-programme-of-commun...) ✓ 2680w → 15093chars in 34s
+    [translate] Nepali ch 96/106 (096-a-comment-on-the-voice-of-naxalbari....) ✓ 1483w → 8168chars in 32s
+    [translate] Nepali ch 97/106 (097-super-revolutionary-ravings-of-peopl...) ✓ 6729w → 35200chars in 97s
+    [translate] Nepali ch 98/106 (098-on-the-document-titled-doctrine-of-s...) ✓ 9040w → 49475chars in 157s
+    [translate] Nepali ch 99/106 (099-the-epoch-of-imperialism-and-proleta...) ✓ 7094w → 41210chars in 157s
+    [translate] Nepali ch 100/106 (100-question-of-enhancing-proletarian-co...) ✓ 1206w → 7620chars in 20s
+    [translate] Nepali ch 101/106 (101-super-revolutionary-ravings-of-peopl...) ✓ 2672w → 14990chars in 34s
+    [translate] Nepali ch 102/106 (102-on-the-two-documents-of-the-mass-lin...) ✓ 3860w → 19570chars in 61s
+    [translate] Nepali ch 103/106 (103-revolutionary-logic-of-revolutionary...) ✓ 13069w → 68716chars in 168s
+    [translate] Nepali ch 104/106 (104-annexure-1-communique-to-the-marxist...) ✓ 5452w → 32100chars in 72s
+    [translate] Nepali ch 105/106 (105-annexure-2-unite-to-oppose-the-autoc...) ✓ 512w → 2971chars in 22s
+    [translate] Nepali ch 106/106 (106-annexure-3-facts-speak-for-themselve...) ✓ 2173w → 12218chars in 33s
+[translate] Nepali vol-09: DONE (73 skipped, 33 translated)
+[translate] Nepali vol-09: 106 chapters to process
+[translate] Nepali vol-09: DONE (106 skipped, 0 translated)
+[translate] Nepali vol-10: 115 chapters to process
+    [translate] Nepali ch 1/115 (001-foreword.md...) ✓ 769w → 4679chars in 23s
+    [translate] Nepali ch 2/115 (002-the-need-to-transform-our-proletaria...) ✓ 576w → 3605chars in 18s
+    [translate] Nepali ch 3/115 (003-on-the-character-of-our-party.md...) ✓ 1060w → 6224chars in 31s
+    [translate] Nepali ch 4/115 (004-on-the-guiding-thought-of-our-party....) ✓ 409w → 2800chars in 21s
+    [translate] Nepali ch 5/115 (005-on-the-ideological-political-uplift-...) ✓ 593w → 3481chars in 16s
+    [translate] Nepali ch 6/115 (006-the-immediate-and-ultimate-objective...) ✓ 782w → 4541chars in 17s
+    [translate] Nepali ch 7/115 (007-proletarian-internationalism-the-fun...) ✓ 956w → 6068chars in 21s
+    [translate] Nepali ch 8/115 (008-democratic-centralism-the-basic-prin...) ✓ 624w → 3602chars in 15s
+    [translate] Nepali ch 9/115 (009-the-linking-of-theory-and-practice-t...) ✓ 685w → 4081chars in 18s
+    [translate] Nepali ch 10/115 (010-violent-revolution-the-natural-culmi...) ✓ 929w → 5614chars in 24s
+    [translate] Nepali ch 11/115 (011-stalins-work-will-live-through-the-a...) ✓ 536w → 3378chars in 31s
+    [translate] Nepali ch 12/115 (012-chinese-social-imperialism-and-vietn...) ✓ 902w → 5279chars in 21s
+    [translate] Nepali ch 13/115 (013-russian-social-imperialisms-savage-l...) ✓ 2182w → 10092chars in 26s
+    [translate] Nepali ch 14/115 (014-the-most-intricate-question-facing-u...) ✓ 6100w → 35576chars in 82s
+    [translate] Nepali ch 15/115 (015-a-brief-comment-on-apls-thesis-mao-t...) ✓ 5630w → 33176chars in 111s
+    [translate] Nepali ch 16/115 (016-india-in-the-grip-of-an-all-sided-cr...) ✓ 4539w → 24728chars in 59s
+    [translate] Nepali ch 17/115 (017-prepare-the-subjective-situation-by-...) ✓ 538w → 3202chars in 17s
+    [translate] Nepali ch 18/115 (018-russian-social-imperialism-a-savage-...) ✓ 774w → 4647chars in 15s
+    [translate] Nepali ch 19/115 (019-russian-economy-sinks-deeper-into-cr...) ✓ 405w → 2192chars in 14s
+    [translate] Nepali ch 20/115 (020-kgb-funds-like-cia-money-manipulate-...) ✓ 670w → 4035chars in 16s
+    [translate] Nepali ch 21/115 (021-us-imperialism-another-brutal-enemy-...) ✓ 877w → 5358chars in 21s
+    [translate] Nepali ch 22/115 (022-salt-ii-treaty-an-imperialist-peace-...) ✓ 471w → 3003chars in 13s
+    [translate] Nepali ch 23/115 (023-egypt-israel-peace-treaty-in-fact-a-...) ✓ 664w → 3861chars in 16s
+    [translate] Nepali ch 24/115 (024-russian-social-imperialism-supplies-...) ✓ 204w → 1502chars in 11s
+    [translate] Nepali ch 25/115 (025-non-aligned-signboard-a-cover-up-of-...) ✓ 463w → 2809chars in 14s
+    [translate] Nepali ch 26/115 (026-teng-hua-revisionist-clique-taking-l...) ✓ 1799w → 11240chars in 27s
+    [translate] Nepali ch 27/115 (027-albanian-deviationism-takes-right-tu...) ✓ 1013w → 2342chars in 76s
+    [translate] Nepali ch 28/115 (028-a-historical-fact-needs-no-comment.m...) ✓ 210w → 1276chars in 10s
+    [translate] Nepali ch 29/115 (029-sns-cliques-exposure-going-deeper-an...) ✓ 1089w → 6294chars in 18s
+    [translate] Nepali ch 30/115 (030-a-comment-on-the-politics-of-pro-cm-...) ✓ 364w → 2331chars in 15s
+    [translate] Nepali ch 31/115 (031-a-comment-on-the-politics-of-coc.md...) ✓ 1795w → 10738chars in 33s
+    [translate] Nepali ch 32/115 (032-a-comment-on-the-politics-of-uccri-d...) ✓ 1730w → 10624chars in 27s
+    [translate] Nepali ch 33/115 (033-a-comment-on-the-politics-of-uccri-a...) ✓ 1135w → 6073chars in 24s
+    [translate] Nepali ch 34/115 (034-the-pot-calling-the-kettle-black-cpi...) ✓ 1634w → 9343chars in 31s
+    [translate] Nepali ch 35/115 (035-it-is-the-reactionary-indian-state-w...) ✓ 1045w → 6267chars in 26s
+    [translate] Nepali ch 36/115 (036-policemens-agitation-one-more-expres...) ✓ 796w → 4589chars in 24s
+    [translate] Nepali ch 37/115 (037-hail-the-glorious-struggle-of-the-cr...) ✓ 472w → 2702chars in 14s
+    [translate] Nepali ch 38/115 (038-building-of-the-political-party-of-t...) ✓ 9782w → 56688chars in 129s
+    [translate] Nepali ch 39/115 (039-we-appeal-to-our-countrymen-boycott-...) ✓ 3315w → 16794chars in 53s
+    [translate] Nepali ch 40/115 (040-indias-governmental-crisis-solution-...) ✓ 2836w → 14487chars in 34s
+    [translate] Nepali ch 41/115 (041-our-revolutionary-task-in-the-coming...) ✓ 5299w → 28778chars in 64s
+    [translate] Nepali ch 42/115 (042-parliamentary-democracy-biggest-frau...) ✓ 3123w → 15275chars in 35s
+    [translate] Nepali ch 43/115 (043-the-issue-facing-the-indian-people-w...) ✓ 9586w → 52111chars in 139s
+    [translate] Nepali ch 44/115 (044-imperialism-goes-on-sucking-the-bloo...) ✓ 541w → 3101chars in 20s
+    [translate] Nepali ch 45/115 (045-compradorism-continues-to-extract-th...) ✓ 483w → 2730chars in 15s
+    [translate] Nepali ch 46/115 (046-feudalism-persists-in-drinking-the-b...) ✓ 726w → 4088chars in 16s
+    [translate] Nepali ch 47/115 (047-the-possibility-of-world-imperialist...) ✓ 2159w → 12659chars in 31s
+    [translate] Nepali ch 48/115 (048-parliamentary-election-farce-is-over...) ✓ 2571w → 14172chars in 37s
+    [translate] Nepali ch 49/115 (049-a-comment-on-the-joint-statement-of-...) ✓ 6232w → 33696chars in 89s
+    [translate] Nepali ch 50/115 (050-a-comment-on-the-line-of-uccri-dv-gr...) ✓ 559w → 3240chars in 17s
+    [translate] Nepali ch 51/115 (051-a-reply-to-our-revolutionary-critic-...) ✓ 3229w → 16342chars in 49s
+    [translate] Nepali ch 52/115 (052-a-comment-on-the-line-of-the-peoples...) ✓ 3325w → 16605chars in 49s
+    [translate] Nepali ch 53/115 (053-a-question-of-fundamental-orientatio...) ✓ 3808w → 19858chars in 53s
+    [translate] Nepali ch 54/115 (054-our-immediate-revolutionary-task-in-...) ✓ 5190w → 27932chars in 83s
+    [translate] Nepali ch 55/115 (055-organise-the-proletariat-and-labouri...) ✓ 1801w → 10003chars in 25s
+    [translate] Nepali ch 56/115 (056-hundred-days-balance-sheet-of-indira...) ✓ 725w → 4236chars in 23s
+    [translate] Nepali ch 57/115 (057-mass-upsurge-in-assam.md...) ✓ 741w → 4255chars in 20s
+    [translate] Nepali ch 58/115 (058-a-comment-on-the-joint-communique-by...) ✓ 1293w → 7707chars in 28s
+    [translate] Nepali ch 59/115 (059-a-comment-on-the-political-resolutio...) ✓ 1691w → 9885chars in 24s
+    [translate] Nepali ch 60/115 (060-a-comment-on-arch-revisionist-m-basa...) ✓ 1737w → 7487chars in 24s
+    [translate] Nepali ch 61/115 (061-sns-pulla-reddy-clique-blasts-into-t...) ✓ 2126w → 11940chars in 44s
+    [translate] Nepali ch 62/115 (062-a-comment-on-the-tactical-line-draft...) ✓ 4197w → 21271chars in 80s
+    [translate] Nepali ch 63/115 (063-a-comment-on-the-central-team-ct.md...) ✓ 795w → 4666chars in 18s
+    [translate] Nepali ch 64/115 (064-imperialism-and-the-doctrine-of-soci...) ✓ 4002w → 23623chars in 61s
+    [translate] Nepali ch 65/115 (065-august-15-a-black-day-symbolising-im...) ✓ 2752w → 16710chars in 36s
+    [translate] Nepali ch 66/115 (066-rising-crimes-against-harijans-and-m...) ✓ 881w → 5370chars in 15s
+    [translate] Nepali ch 67/115 (067-north-eastern-peoples-rebellion-agai...) ✓ 1375w → 8407chars in 20s
+    [translate] Nepali ch 68/115 (068-cpm-leading-cliques-progressive-rule...) ✓ 942w → 5387chars in 21s
+    [translate] Nepali ch 69/115 (069-cpms-much-trumpeted-pension-scheme-f...) ✓ 310w → 1675chars in 13s
+    [translate] Nepali ch 70/115 (070-may-1980-assembly-poll-shows-growing...) ✓ 356w → 2187chars in 13s
+    [translate] Nepali ch 71/115 (071-the-pro-russian-indira-comprador-cli...) ✓ 696w → 3786chars in 17s
+    [translate] Nepali ch 72/115 (072-indira-comprador-cliques-bonus-ordin...) ✓ 313w → 1723chars in 20s
+    [translate] Nepali ch 73/115 (073-indira-clique-plans-to-disrupt-the-w...) ✓ 481w → 2794chars in 13s
+    [translate] Nepali ch 74/115 (074-characteristic-features-of-the-three...) ✓ 378w → 2251chars in 14s
+    [translate] Nepali ch 75/115 (075-russian-social-imperialism-aligns-an...) ✓ 565w → 3505chars in 17s
+    [translate] Nepali ch 76/115 (076-setback-to-teng-hua-revisionist-cliq...) ✓ 911w → 5453chars in 20s
+    [translate] Nepali ch 77/115 (077-us-imperialism-twists-the-arm-of-ind...) ✓ 400w → 2422chars in 17s
+    [translate] Nepali ch 78/115 (078-arch-revisionist-teng-gains-full-con...) ✓ 349w → 2031chars in 13s
+    [translate] Nepali ch 79/115 (079-workers-in-poland-revolt-against-rus...) ✓ 728w → 4325chars in 21s
+    [translate] Nepali ch 80/115 (080-a-comment-on-the-central-team-ct.md...) ✓ 1446w → 8527chars in 22s
+    [translate] Nepali ch 81/115 (081-a-comment-on-the-political-resolutio...) ✓ 3188w → 18389chars in 62s
+    [translate] Nepali ch 82/115 (082-imperialism-and-the-proletarian-revo...) ✓ 9184w → 48843chars in 115s
+    [translate] Nepali ch 83/115 (083-our-mistakes-and-shortcomings-statem...) ✓ 1402w → 8405chars in 24s
+    [translate] Nepali ch 84/115 (084-conscientiously-study-and-organise-t...) ✓ 2457w → 11628chars in 28s
+    [translate] Nepali ch 85/115 (085-condemn-police-killings-of-revolutio...) ✓ 690w → 3983chars in 20s
+    [translate] Nepali ch 86/115 (086-expose-and-oppose-the-national-secur...) ✓ 717w → 4310chars in 22s
+    [translate] Nepali ch 87/115 (087-oppose-the-us-imperialist-instigated...) ✓ 1138w → 6966chars in 22s
+    [translate] Nepali ch 88/115 (088-zimbabwe-confirms-whosoever-compromi...) ✓ 526w → 3273chars in 14s
+    [translate] Nepali ch 89/115 (089-chinese-revisionist-congress-ratifie...) ✓ 258w → 1574chars in 15s
+    [translate] Nepali ch 90/115 (090-teng-revisionist-cliques-court-room-...) ✓ 244w → 1541chars in 11s
+    [translate] Nepali ch 91/115 (091-crisis-in-poland-a-crisis-of-interna...) ✓ 583w → 3341chars in 19s
+    [translate] Nepali ch 92/115 (092-severe-shocks-shake-the-kremlin-soci...) ✓ 861w → 4858chars in 21s
+    [translate] Nepali ch 93/115 (093-brezhnev-comes-to-recruit-indira-cli...) ✓ 385w → 2373chars in 14s
+    [translate] Nepali ch 94/115 (094-in-commemoration-of-the-great-octobe...) ✓ 322w → 1997chars in 15s
+    [translate] Nepali ch 95/115 (095-us-imperialism-tries-to-organise-its...) ✓ 523w → 2943chars in 15s
+    [translate] Nepali ch 96/115 (096-sino-vietnam-and-sino-russian-armed-...) ✓ 366w → 2113chars in 15s
+    [translate] Nepali ch 97/115 (097-under-cpms-progressive-rule-singing-...) ✓ 762w → 4530chars in 19s
+    [translate] Nepali ch 98/115 (098-a-comment-on-the-political-resolutio...) ✓ 1840w → 10870chars in 27s
+    [translate] Nepali ch 99/115 (099-a-comment-on-the-resolution-of-peopl...) ✓ 1235w → 7129chars in 26s
+    [translate] Nepali ch 100/115 (100-a-comment-on-the-unity-statement-of-...) ✓ 1163w → 6674chars in 27s
+    [translate] Nepali ch 101/115 (101-renegade-pulla-reddy-cliques-new-blu...) ✓ 639w → 3604chars in 24s
+    [translate] Nepali ch 102/115 (102-a-comment-on-the-draft-programme-of-...) ✓ 1613w → 7000chars in 21s
+    [translate] Nepali ch 103/115 (103-wages-surplus-value-in-colonies-and-...) ✓ 1014w → 5643chars in 21s
+    [translate] Nepali ch 104/115 (104-the-marxist-leninist-theory-of-imper...) ✓ 8524w → 45447chars in 104s
+    [translate] Nepali ch 105/115 (105-annexure-1-on-the-organisation-and-s...) ✓ 14467w → 71942chars in 192s
+    [translate] Nepali ch 106/115 (106-annexure-2-mao-tse-tung-thought-an-a...) ✓ 17139w → 88118chars in 236s
+    [translate] Nepali ch 107/115 (107-annexure-3-facts-speak-for-themselve...) ✓ 1236w → 7062chars in 24s
+    [translate] Nepali ch 108/115 (108-annexure-4-a-few-more-facts-about-ru...) ✓ 465w → 2607chars in 15s
+    [translate] Nepali ch 109/115 (109-annexure-5-opportunism-of-comprador-...) ✓ 2594w → 12633chars in 35s
+    [translate] Nepali ch 110/115 (110-annexure-6-joint-statement.md...) ✓ 2590w → 15287chars in 33s
+    [translate] Nepali ch 111/115 (111-annexure-7-facts-speak-for-themselve...) ✓ 666w → 3893chars in 16s
+    [translate] Nepali ch 112/115 (112-annexure-8-extract-from-the-review-o...) ✓ 199w → 1231chars in 11s
+    [translate] Nepali ch 113/115 (113-annexure-9-joint-statement.md...) ✓ 126w → 762chars in 10s
+    [translate] Nepali ch 114/115 (114-annexure-10-the-political-situation-...) ✓ 1776w → 10542chars in 27s
+    [translate] Nepali ch 115/115 (115-annexure-11-unite-we-shall.md...) ✓ 1400w → 5380chars in 18s
+[translate] Nepali vol-10: DONE (0 skipped, 115 translated)
+[translate] Nepali vol-10: 115 chapters to process
+[translate] Nepali vol-10: DONE (115 skipped, 0 translated)
+[translate] Nepali vol-11: 61 chapters to process
+    [translate] Nepali ch 1/61 (001-foreword.md...) ✓ 1334w → 8062chars in 22s
+    [translate] Nepali ch 2/61 (002-why-a-revolutionary-viewpoint.md...) ✓ 9616w → 50745chars in 157s
+    [translate] Nepali ch 3/61 (003-the-present-situation-and-our-tasks....) ✓ 12344w → 64569chars in 156s
+    [translate] Nepali ch 4/61 (004-the-general-line-of-the-indian-revol...) ✓ 1176w → 6986chars in 20s
+    [translate] Nepali ch 5/61 (005-the-general-programme-of-the-indian-...) ✓ 835w → 4720chars in 18s
+    [translate] Nepali ch 6/61 (006-why-is-it-that-despite-a-favourable-...) ✓ 15784w → 67259chars in 230s
+    [translate] Nepali ch 7/61 (007-one-year-of-janata-party-rule-feudal...) ✓ 6653w → 36601chars in 100s
+    [translate] Nepali ch 8/61 (008-party-constitution-draft.md...) ✓ 4294w → 21826chars in 77s
+    [translate] Nepali ch 9/61 (009-it-is-high-time-to-challenge-the-tid...) ✓ 23142w → 129333chars in 326s
+    [translate] Nepali ch 10/61 (010-defence-of-marxism-leninism-mao-tse-...) ✓ 2628w → 16697chars in 36s
+    [translate] Nepali ch 11/61 (011-the-question-of-proletarian-hegemony...) ✓ 1593w → 9419chars in 25s
+    [translate] Nepali ch 12/61 (012-oppose-imperialist-war-preparation-p...) ✓ 2468w → 14222chars in 30s
+    [translate] Nepali ch 13/61 (013-proletariat-on-the-barricades-of-cla...) ✓ 471w → 2775chars in 16s
+    [translate] Nepali ch 14/61 (014-mounting-resistance-struggles-of-the...) ✓ 549w → 2069chars in 75s
+    [translate] Nepali ch 15/61 (015-chinese-revisionism-on-the-treachero...) ✓ 378w → 2484chars in 13s
+    [translate] Nepali ch 16/61 (016-our-views-on-the-two-worlds-theory.m...) ✓ 585w → 3663chars in 16s
+    [translate] Nepali ch 17/61 (017-reference-material-for-study.md...) ✓ 334w → 2189chars in 14s
+    [translate] Nepali ch 18/61 (018-our-comments-on-sn-cliques-line.md...) ✓ 1383w → 7554chars in 29s
+    [translate] Nepali ch 19/61 (019-our-comments-on-uccri-line.md...) ✓ 1286w → 7363chars in 24s
+    [translate] Nepali ch 20/61 (020-india-in-the-valley-of-turmoil.md...) ✓ 3753w → 21722chars in 89s
+    [translate] Nepali ch 21/61 (021-imperialism-runs-rampant-by-squeezin...) ✓ 939w → 5397chars in 18s
+    [translate] Nepali ch 22/61 (022-compradorism-gets-richer-by-extracti...) ✓ 776w → 4226chars in 16s
+    [translate] Nepali ch 23/61 (023-feudalism-fattens-by-drinking-our-pe...) ✓ 1860w → 10471chars in 29s
+    [translate] Nepali ch 24/61 (024-down-with-state-organised-barbarous-...) ✓ 1499w → 8656chars in 27s
+    [translate] Nepali ch 25/61 (025-all-round-degeneration-and-corruptio...) ✓ 579w → 3314chars in 23s
+    [translate] Nepali ch 26/61 (026-when-the-thieves-fall-out.md...) ✓ 229w → 1330chars in 15s
+    [translate] Nepali ch 27/61 (027-reform-or-revolution.md...) ✓ 985w → 5380chars in 23s
+    [translate] Nepali ch 28/61 (028-cpms-progressive-rule.md...) ✓ 1092w → 6331chars in 26s
+    [translate] Nepali ch 29/61 (029-left-and-democratic-front-of-the-cpi...) ✓ 867w → 4940chars in 18s
+    [translate] Nepali ch 30/61 (030-the-cpi-and-cpms-11th-and-10th-congr...) ✓ 765w → 4555chars in 18s
+    [translate] Nepali ch 31/61 (031-some-features-of-the-worsening-world...) ✓ 2372w → 12393chars in 26s
+    [translate] Nepali ch 32/61 (032-cambodia-vietnam-border-clashes-and-...) ✓ 486w → 2814chars in 29s
+    [translate] Nepali ch 33/61 (033-the-fraud-of-non-alignment.md...) ✓ 472w → 3012chars in 32s
+    [translate] Nepali ch 34/61 (034-fall-of-the-world-capitalist-system-...) ✓ 1112w → 6036chars in 23s
+    [translate] Nepali ch 35/61 (035-some-salient-features-of-russian-soc...) ✓ 5703w → 28276chars in 68s
+    [translate] Nepali ch 36/61 (036-concrete-investigation-and-study-our...) ✓ 541w → 3109chars in 15s
+    [translate] Nepali ch 37/61 (037-chinese-revisionism-on-the-treachero...) ✓ 772w → 4684chars in 17s
+    [translate] Nepali ch 38/61 (038-our-comments-on-the-three-worlds-the...) ✓ 2400w → 14756chars in 31s
+    [translate] Nepali ch 39/61 (039-our-comments-on-cpcs-message-to-rene...) ✓ 39w → 268chars in 6s
+    [translate] Nepali ch 40/61 (040-albanian-left-deviationism-on-a-reck...) ✓ 433w → 2592chars in 21s
+    [translate] Nepali ch 41/61 (041-our-comments-on-the-theory-and-pract...) ✓ 920w → 5387chars in 22s
+    [translate] Nepali ch 42/61 (042-our-comments-on-the-revolution-a-que...) ✓ 586w → 3319chars in 20s
+    [translate] Nepali ch 43/61 (043-our-comments-on-the-broadening-and-d...) ✓ 39w → 236chars in 5s
+    [translate] Nepali ch 44/61 (044-our-comments-on-alps-letter-to-the-c...) ✓ 1068w → 6419chars in 24s
+    [translate] Nepali ch 45/61 (045-our-comments-on-enver-hoxhas-letter-...) ✓ 74w → 398chars in 6s
+    [translate] Nepali ch 46/61 (046-our-comments-on-the-pro-cm-bhojpur-g...) ✓ 596w → 3528chars in 15s
+    [translate] Nepali ch 47/61 (047-the-question-of-life-and-death-strug...) ✓ 2099w → 12805chars in 31s
+    [translate] Nepali ch 48/61 (048-the-question-of-the-international-or...) ✓ 1658w → 9832chars in 22s
+    [translate] Nepali ch 49/61 (049-the-question-of-indias-principal-cla...) ✓ 5278w → 28196chars in 78s
+    [translate] Nepali ch 50/61 (050-the-question-of-counter-revolutionar...) ✓ 3472w → 17798chars in 50s
+    [translate] Nepali ch 51/61 (051-annexure-1-cpc-on-indias-principal-c...) ✓ 2589w → 12927chars in 28s
+    [translate] Nepali ch 52/61 (052-annexure-2-new-situation-and-our-tas...) ✓ 4909w → 26965chars in 62s
+    [translate] Nepali ch 53/61 (053-annexure-3-the-present-situation-and...) ✓ 5475w → 26369chars in 60s
+    [translate] Nepali ch 54/61 (054-annexure-4-summary-of-the-three-worl...) ✓ 2479w → 13819chars in 28s
+    [translate] Nepali ch 55/61 (055-annexure-5-hua-kuo-fengs-message-to-...) ✓ 421w → 2486chars in 11s
+    [translate] Nepali ch 56/61 (056-annexure-6-the-theory-and-practice-o...) ✓ 9222w → 34874chars in 185s
+    [translate] Nepali ch 57/61 (057-annexure-7-the-revolution-a-question...) ✓ 10774w → 58809chars in 131s
+    [translate] Nepali ch 58/61 (058-annexure-8-broadening-and-deepening-...) ✓ 419w → 2356chars in 14s
+    [translate] Nepali ch 59/61 (059-annexure-9-alps-serious-allegations-...) ✓ 6925w → 37348chars in 117s
+    [translate] Nepali ch 60/61 (060-annexure-10-enver-hoxhas-letter-to-m...) ✓ 888w → 4935chars in 21s
+    [translate] Nepali ch 61/61 (061-annexure-11-three-worlds-theory-of-c...) ✓ 933w → 5764chars in 29s
+[translate] Nepali vol-11: DONE (0 skipped, 61 translated)
+[translate] Nepali vol-11: 61 chapters to process
+[translate] Nepali vol-11: DONE (61 skipped, 0 translated)
+[translate] Nepali vol-12: 21 chapters to process
+    [translate] Nepali ch 1/21 (001-foreword.md...) ✓ 6352w → 37837chars in 82s
+    [translate] Nepali ch 2/21 (002-postscript-1-an-attempt-to-understan...) ✓ 11094w → 67506chars in 150s
+    [translate] Nepali ch 3/21 (003-postscript-2-question-of-distinguish...) ✓ 1324w → 7907chars in 20s
+    [translate] Nepali ch 4/21 (004-preface-what-it-says-and-how-it-says...) ✓ 7513w → 37906chars in 95s
+    [translate] Nepali ch 5/21 (005-chapter-1-the-historical-perspective...) ✓ 8712w → 46986chars in 102s
+    [translate] Nepali ch 6/21 (006-chapter-2-the-origin-and-development...) ✓ 4325w → 25202chars in 62s
+    [translate] Nepali ch 7/21 (007-chapter-3-the-geo-political-moulding...) ✓ 6458w → 35948chars in 90s
+    [translate] Nepali ch 8/21 (008-chapter-4-the-different-stages-of-th...) ✓ 2178w → 12186chars in 28s
+    [translate] Nepali ch 9/21 (009-chapter-5-the-primitive-communist-so...) ✓ 13862w → 67384chars in 178s
+    [translate] Nepali ch 10/21 (010-chapter-6-the-slave-owning-society-i...) ✓ 13828w → 70379chars in 200s
+    [translate] Nepali ch 11/21 (011-chapter-7-the-feudal-society-in-indi...) ✓ 24038w → 135468chars in 359s
+    [translate] Nepali ch 12/21 (012-chapter-8-the-colonial-and-semifeuda...) ✓ 41344w → 224747chars in 656s
+    [translate] Nepali ch 13/21 (013-chapter-9-the-history-of-indian-poli...) ✓ 9709w → 53279chars in 141s
+    [translate] Nepali ch 14/21 (014-chapter-10-the-process-of-two-fundam...) ✓ 2723w → 16511chars in 34s
+    [translate] Nepali ch 15/21 (015-chapter-11-the-true-face-of-the-expl...) ✓ 30202w → 169819chars in 466s
+    [translate] Nepali ch 16/21 (016-chapter-12-the-history-of-philosophy...) ✓ 4719w → 25929chars in 72s
+    [translate] Nepali ch 17/21 (017-chapter-13-an-explanatory-note-on-ce...) ✓ 8002w → 44704chars in 100s
+    [translate] Nepali ch 18/21 (018-chapter-14-what-lessons-does-the-ind...) ✓ 3071w → 16862chars in 37s
+    [translate] Nepali ch 19/21 (019-appendix-1-the-communist-party-of-in...) ✓ 1414w → 7853chars in 34s
+    [translate] Nepali ch 20/21 (020-appendix-2-the-prime-ministers-lette...) ✓ 861w → 4552chars in 19s
+    [translate] Nepali ch 21/21 (021-appendix-3-various-viewpoints.md...) ✓ 1552w → 11083chars in 51s
+[translate] Nepali vol-12: DONE (0 skipped, 21 translated)
+[translate] Nepali vol-12: 21 chapters to process
+[translate] Nepali vol-12: DONE (21 skipped, 0 translated)
+[translate] Nepali vol-13: 39 chapters to process
+    [translate] Nepali ch 1/39 (001-foreword.md...) ✓ 1425w → 8541chars in 35s
+    [translate] Nepali ch 2/39 (002-book-i-scientific-dialectics-preface...) ✓ 3110w → 15403chars in 35s
+    [translate] Nepali ch 3/39 (003-book-i-chapter-1-the-first-and-forem...) ✓ 4751w → 24718chars in 60s
+    [translate] Nepali ch 4/39 (004-book-i-chapter-2-the-basic-question-...) ✓ 3274w → 16268chars in 42s
+    [translate] Nepali ch 5/39 (005-book-i-chapter-3-the-question-of-phi...) ✓ 2885w → 13850chars in 34s
+    [translate] Nepali ch 6/39 (006-book-i-chapter-4-metaphysics-and-dia...) ✓ 1067w → 6028chars in 20s
+    [translate] Nepali ch 7/39 (007-book-i-chapter-5-contradiction-the-f...) ✓ 5197w → 30161chars in 65s
+    [translate] Nepali ch 8/39 (008-book-i-chapter-6-nature-a-never-endi...) ✓ 4319w → 25330chars in 75s
+    [translate] Nepali ch 9/39 (009-book-i-chapter-7-society-a-continuou...) ✓ 8592w → 45756chars in 98s
+    [translate] Nepali ch 10/39 (010-book-i-chapter-8-thought-a-never-end...) ✓ 753w → 4022chars in 22s
+    [translate] Nepali ch 11/39 (011-book-i-chapter-9-truth-in-nature-soc...) ✓ 2222w → 13003chars in 33s
+    [translate] Nepali ch 12/39 (012-book-i-chapter-10-the-general-concep...) ✓ 2831w → 14984chars in 33s
+    [translate] Nepali ch 13/39 (013-book-i-chapter-11-concrete-investiga...) ✓ 1695w → 9619chars in 34s
+    [translate] Nepali ch 14/39 (014-book-i-chapter-12-the-historic-respo...) ✓ 3964w → 22570chars in 65s
+    [translate] Nepali ch 15/39 (015-book-i-chapter-13-the-verdict-of-his...) ✓ 1115w → 6270chars in 25s
+    [translate] Nepali ch 16/39 (016-book-ii-chapter-1-the-fundamental-qu...) ✓ 729w → 4327chars in 20s
+    [translate] Nepali ch 17/39 (017-book-ii-chapter-2-the-enemies-of-our...) ✓ 1662w → 9068chars in 36s
+    [translate] Nepali ch 18/39 (018-book-ii-chapter-3-the-social-imperia...) ✓ 11366w → 59417chars in 138s
+    [translate] Nepali ch 19/39 (019-book-ii-chapter-4-the-crisis-ridden-...) ✓ 8070w → 38488chars in 105s
+    [translate] Nepali ch 20/39 (020-book-ii-chapter-5-the-miserable-livi...) ✓ 3318w → 15127chars in 35s
+    [translate] Nepali ch 21/39 (021-book-ii-chapter-6-the-degenerated-ru...) ✓ 3575w → 18159chars in 58s
+    [translate] Nepali ch 22/39 (022-book-ii-chapter-7-the-alignment-in-e...) ✓ 2736w → 13252chars in 34s
+    [translate] Nepali ch 23/39 (023-book-ii-chapter-8-the-exploiting-cla...) ✓ 1315w → 7596chars in 23s
+    [translate] Nepali ch 24/39 (024-book-ii-chapter-9-the-indian-people-...) ✓ 1418w → 5865chars in 18s
+    [translate] Nepali ch 25/39 (025-book-ii-chapter-10-the-character-of-...) ✓ 762w → 4708chars in 20s
+    [translate] Nepali ch 26/39 (026-book-ii-chapter-11-the-path-of-our-s...) ✓ 2968w → 14502chars in 31s
+    [translate] Nepali ch 27/39 (027-book-iii-why-is-it-that-indian-revol...) ✓ 7422w → 39969chars in 142s
+    [translate] Nepali ch 28/39 (028-book-iv-chapter-1-situation-of-india...) ✓ 6574w → 38756chars in 94s
+    [translate] Nepali ch 29/39 (029-book-iv-chapter-2-historical-situati...) ✓ 1328w → 7864chars in 21s
+    [translate] Nepali ch 30/39 (030-book-iv-chapter-3-objective-situatio...) ✓ 4928w → 28031chars in 86s
+    [translate] Nepali ch 31/39 (031-book-iv-chapter-4-subjective-situati...) ✓ 21515w → 115916chars in 316s
+    [translate] Nepali ch 32/39 (032-book-iv-chapter-5-situation-of-gener...) ✓ 13042w → 72917chars in 185s
+    [translate] Nepali ch 33/39 (033-book-iv-chapter-6-situation-regardin...) ✓ 2756w → 16187chars in 36s
+    [translate] Nepali ch 34/39 (034-book-v-the-nature-of-the-present-ind...) ✓ 6437w → 35380chars in 95s
+    [translate] Nepali ch 35/39 (035-book-vi.md...) ✓ 1507w → 8492chars in 21s
+    [translate] Nepali ch 36/39 (036-book-vi-1.md...) ✓ 1874w → 10589chars in 26s
+    [translate] Nepali ch 37/39 (037-book-vi-2.md...) ✓ 6858w → 33183chars in 100s
+    [translate] Nepali ch 38/39 (038-book-vi-3.md...) ✓ 1915w → 10843chars in 24s
+    [translate] Nepali ch 39/39 (039-book-vi-4.md...) ✓ 2780w → 13927chars in 31s
+[translate] Nepali vol-13: DONE (0 skipped, 39 translated)
+[translate] Nepali vol-13: 39 chapters to process
+[translate] Nepali vol-13: DONE (39 skipped, 0 translated)
+[translate] Nepali: ALL COMPLETE
+[auto-translate] Urdu vol-02: 0/45 chapters done — needs more
+[auto-translate] Urdu vol-02: 0/45 chapters done — needs more
+[auto-translate] Urdu vol-03: 0/81 chapters done — needs more
+[auto-translate] Urdu vol-03: 0/81 chapters done — needs more
+[auto-translate] Urdu vol-04: 0/80 chapters done — needs more
+[auto-translate] Urdu vol-04: 0/80 chapters done — needs more
+[auto-translate] Urdu vol-05: 0/45 chapters done — needs more
+[auto-translate] Urdu vol-05: 0/45 chapters done — needs more
+[auto-translate] Urdu vol-06: 0/67 chapters done — needs more
+[auto-translate] Urdu vol-06: 0/67 chapters done — needs more
+[auto-translate] Urdu vol-07: 0/84 chapters done — needs more
+[auto-translate] Urdu vol-07: 0/84 chapters done — needs more
+[auto-translate] Urdu vol-08: 0/58 chapters done — needs more
+[auto-translate] Urdu vol-08: 0/58 chapters done — needs more
+[auto-translate] Urdu vol-09: 0/106 chapters done — needs more
+[auto-translate] Urdu vol-09: 0/106 chapters done — needs more
+[auto-translate] Urdu vol-10: 0/115 chapters done — needs more
+[auto-translate] Urdu vol-10: 0/115 chapters done — needs more
+[auto-translate] Urdu vol-11: 0/61 chapters done — needs more
+[auto-translate] Urdu vol-11: 0/61 chapters done — needs more
+[auto-translate] Urdu vol-12: 1/21 chapters done — needs more
+[auto-translate] Urdu vol-12: 1/21 chapters done — needs more
+[auto-translate] Urdu vol-13: 0/39 chapters done — needs more
+[auto-translate] Urdu vol-13: 0/39 chapters done — needs more
+[auto-translate] Starting Urdu (ur) for vols: [2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13]
+[translate] Urdu vol-02: 45 chapters to process
+    [translate] Urdu ch 1/45 (001-foreword.md...) ✓ 1251w → 7583chars in 21s
+    [translate] Urdu ch 2/45 (002-marxisma-theory-of-economic-fundamen...) ✓ 5432w → 27763chars in 76s
+    [translate] Urdu ch 3/45 (003-gandhisma-theory-of-reformed-hindu-h...) ✓ 7860w → 43356chars in 110s
+    [translate] Urdu ch 4/45 (004-rss-hindutvaa-theory-of-hindu-fundam...) ✓ 12152w → 64662chars in 154s
+    [translate] Urdu ch 5/45 (005-mandalisma-caste-based-theory-of-fak...) ✓ 2591w → 13367chars in 40s
+    [translate] Urdu ch 6/45 (006-caste-hierarchyan-outgoing-unjust-an...) ✓ 4223w → 24731chars in 58s
+    [translate] Urdu ch 7/45 (007-indo-pak-summit-the-issue-is-clearei...) ✓ 4788w → 28331chars in 68s
+    [translate] Urdu ch 8/45 (008-indian-budget-1999-2000-on-the-fisca...) ✓ 6085w → 32723chars in 76s
+    [translate] Urdu ch 9/45 (009-indias-1999-general-elections-change...) ✓ 3499w → 19165chars in 59s
+    [translate] Urdu ch 10/45 (010-kargil-conflict-and-festering-jammu-...) ✓ 2452w → 13943chars in 32s
+    [translate] Urdu ch 11/45 (011-quality-of-human-rights-reflects-the...) ✓ 3497w → 18243chars in 50s
+    [translate] Urdu ch 12/45 (012-challenges-facing-india-at-the-thres...) ✓ 9552w → 48387chars in 140s
+    [translate] Urdu ch 13/45 (013-humanity-entering-a-new-millennium.m...) ✓ 7035w → 40404chars in 99s
+    [translate] Urdu ch 14/45 (014-n-weaponsa-threat-to-all-living-orga...) ✓ 3345w → 19825chars in 61s
+    [translate] Urdu ch 15/45 (015-1999-peoples-message-no-single-party...) ✓ 2258w → 13158chars in 49s
+    [translate] Urdu ch 16/45 (016-jammu-kashmir-problem-hawkish-line-w...) ✓ 3928w → 23079chars in 80s
+    [translate] Urdu ch 17/45 (017-presidential-address-vajpayee-govern...) ✓ 5100w → 25460chars in 61s
+    [translate] Urdu ch 18/45 (018-more-on-trade-unionism-today-main-is...) ✓ 8895w → 48591chars in 107s
+    [translate] Urdu ch 19/45 (019-rationality-and-relevance-of-autonom...) ✓ 4438w → 24553chars in 61s
+    [translate] Urdu ch 20/45 (020-problem-of-child-labourthe-worst-soc...) ✓ 3815w → 20114chars in 58s
+    [translate] Urdu ch 21/45 (021-jammu-kashmir-problem-the-choice-is-...) ✓ 6742w → 34459chars in 104s
+    [translate] Urdu ch 22/45 (022-a-note-to-aphc-executive.md...) ✓ 3046w → 15656chars in 33s
+    [translate] Urdu ch 23/45 (023-our-partys-chronic-problem-a-rolling...) ✓ 3428w → 16968chars in 46s
+    [translate] Urdu ch 24/45 (024-national-formulas-are-not-answers-to...) ✓ 3167w → 15989chars in 48s
+    [translate] Urdu ch 25/45 (025-a-pro-nature-and-pro-human-agricultu...) ✓ 806w → 5105chars in 17s
+    [translate] Urdu ch 26/45 (026-programme-and-constitution-of-the-kh...) ✓ 6796w → 37562chars in 95s
+    [translate] Urdu ch 27/45 (027-situation-of-electric-power-sector-w...) ✓ 1814w → 10395chars in 37s
+    [translate] Urdu ch 28/45 (028-state-of-the-telecom-sector-in-india...) ✓ 2286w → 10768chars in 28s
+    [translate] Urdu ch 29/45 (029-basic-declaration-of-the-front-for-t...) ✓ 1874w → 10575chars in 27s
+    [translate] Urdu ch 30/45 (030-tripartite-dialoguea-realistic-way-t...) ✓ 3079w → 17760chars in 39s
+    [translate] Urdu ch 31/45 (031-worlds-general-trend-points-out-a-co...) ✓ 2954w → 15456chars in 54s
+    [translate] Urdu ch 32/45 (032-front-for-the-trilateral-resolution-...) ✓ 424w → 2435chars in 15s
+    [translate] Urdu ch 33/45 (033-an-appeal-to-the-indo-pak-summit-by-...) ✓ 2454w → 12052chars in 29s
+    [translate] Urdu ch 34/45 (034-agra-summit-and-thereafter.md...) ✓ 1402w → 8127chars in 21s
+    [translate] Urdu ch 35/45 (035-declaration-of-jammu-division-as-a-d...) ✓ 439w → 2504chars in 22s
+    [translate] Urdu ch 36/45 (036-defining-moment-for-the-world-both-s...) ✓ 6487w → 32975chars in 88s
+    [translate] Urdu ch 37/45 (037-nation-state-main-factor-of-creating...) ✓ 5111w → 30647chars in 65s
+    [translate] Urdu ch 38/45 (038-peace-and-reconciliation-is-the-dema...) ✓ 2146w → 10209chars in 37s
+    [translate] Urdu ch 39/45 (039-rising-tension-between-india-and-pak...) ✓ 3342w → 17063chars in 56s
+    [translate] Urdu ch 40/45 (040-a-letter-from-front-for-the-trilater...) ✓ 953w → 5607chars in 25s
+    [translate] Urdu ch 41/45 (041-way-out-of-workers-spiraling-depress...) ✓ 6957w → 38738chars in 88s
+    [translate] Urdu ch 42/45 (042-an-attempt-to-understand-change-and-...) ✓ 12007w → 74468chars in 186s
+    [translate] Urdu ch 43/45 (043-2002-themes-of-world-economic-forum-...) ✓ 7457w → 38810chars in 95s
+    [translate] Urdu ch 44/45 (044-an-appeal-to-2002-un-world-summit-on...) ✓ 8020w → 43969chars in 102s
+    [translate] Urdu ch 45/45 (045-2002-johannesburg-un-earth-summit-pu...) ✓ 8432w → 44053chars in 99s
+[translate] Urdu vol-02: DONE (0 skipped, 45 translated)
+[translate] Urdu vol-02: 45 chapters to process
+[translate] Urdu vol-02: DONE (45 skipped, 0 translated)
+[translate] Urdu vol-03: 81 chapters to process
+    [translate] Urdu ch 1/81 (001-foreword.md...) ✓ 1322w → 7850chars in 21s
+    [translate] Urdu ch 2/81 (002-future-of-india-and-pakistan-lies-in...) ✓ 3986w → 20222chars in 56s
+    [translate] Urdu ch 3/81 (003-problem-of-minorities-in-india-pakis...) ✓ 5027w → 27449chars in 63s
+    [translate] Urdu ch 4/81 (004-copenhagen-social-summit.md...) ✓ 937w → 5899chars in 16s
+    [translate] Urdu ch 5/81 (005-more-on-question-of-human-rights-wit...) ✓ 3695w → 19508chars in 54s
+    [translate] Urdu ch 6/81 (006-what-type-of-future-awaits-our-natio...) ✓ 1290w → 7890chars in 19s
+    [translate] Urdu ch 7/81 (007-eighth-saarc-summit.md...) ✓ 1520w → 6605chars in 27s
+    [translate] Urdu ch 8/81 (008-an-uncertain-future.md...) ✓ 2070w → 12266chars in 30s
+    [translate] Urdu ch 9/81 (009-cherar-e-sharief-tragedy-reiterates-...) ✓ 3541w → 18154chars in 51s
+    [translate] Urdu ch 10/81 (010-nptan-unjust-pact-needs-un-assembly-...) ✓ 1519w → 7698chars in 26s
+    [translate] Urdu ch 11/81 (011-supreme-court-directive-on-common-ci...) ✓ 1633w → 9333chars in 25s
+    [translate] Urdu ch 12/81 (012-an-undeclared-indo-pak-war-in-kashmi...) ✓ 4198w → 21538chars in 62s
+    [translate] Urdu ch 13/81 (013-forging-cooperation-in-south-asiapro...) ✓ 2888w → 14714chars in 32s
+    [translate] Urdu ch 14/81 (014-an-unprecedented-national-crisis-and...) ✓ 8173w → 43630chars in 105s
+    [translate] Urdu ch 15/81 (015-major-parties-credibility-crisis-and...) ✓ 2714w → 13783chars in 33s
+    [translate] Urdu ch 16/81 (016-still-an-inequalitarian-and-irration...) ✓ 3716w → 19683chars in 51s
+    [translate] Urdu ch 17/81 (017-jammu-kashmir-problemexploring-it-fr...) ✓ 3207w → 16599chars in 49s
+    [translate] Urdu ch 18/81 (018-gender-equalitya-top-item-of-world-a...) ✓ 4369w → 22943chars in 58s
+    [translate] Urdu ch 19/81 (019-punjab-todaystanding-between-chaos-a...) ✓ 3674w → 18516chars in 57s
+    [translate] Urdu ch 20/81 (020-indias-moment-of-satyamev-jayate.md...) ✓ 10893w → 60102chars in 176s
+    [translate] Urdu ch 21/81 (021-hindutva-politics-vs-false-secular-p...) ✓ 3975w → 21217chars in 78s
+    [translate] Urdu ch 22/81 (022-1996-poll-verdict-initiates-a-new-fe...) ✓ 4218w → 22684chars in 52s
+    [translate] Urdu ch 23/81 (023-lok-sabha-elections-in-jammu-kashmir...) ✓ 1984w → 9191chars in 23s
+    [translate] Urdu ch 24/81 (024-a-note-from-the-idp-to-the-aphc.md...) ✓ 1494w → 8427chars in 22s
+    [translate] Urdu ch 25/81 (025-idps-second-note-to-aphc-for-discuss...) ✓ 1957w → 11088chars in 25s
+    [translate] Urdu ch 26/81 (026-idps-third-note-to-aphc-for-discussi...) ✓ 736w → 4152chars in 15s
+    [translate] Urdu ch 27/81 (027-jammu-kashmir-assembly-elections-fac...) ✓ 1953w → 11057chars in 27s
+    [translate] Urdu ch 28/81 (028-jammu-kashmir-assembly-elections-no-...) ✓ 1854w → 8816chars in 22s
+    [translate] Urdu ch 29/81 (029-jammu-kashmir-assembly-elections-old...) ✓ 1714w → 9586chars in 25s
+    [translate] Urdu ch 30/81 (030-jammu-kashmir-assembly-elections-nei...) ✓ 2954w → 15218chars in 35s
+    [translate] Urdu ch 31/81 (031-jammu-kashmir-assembly-elections-bal...) ✓ 2410w → 11381chars in 28s
+    [translate] Urdu ch 32/81 (032-jammu-kashmir-problem-social-reality...) ✓ 3441w → 19670chars in 51s
+    [translate] Urdu ch 33/81 (033-how-is-human-society-behaving-today....) ✓ 3255w → 18818chars in 56s
+    [translate] Urdu ch 34/81 (034-indias-hour-of-crisis.md...) ✓ 3766w → 21508chars in 69s
+    [translate] Urdu ch 35/81 (035-idps-eleventh-congress.md...) ✓ 1902w → 10972chars in 27s
+    [translate] Urdu ch 36/81 (036-post-election-jammu-kashmir-scenario...) ✓ 2789w → 13817chars in 31s
+    [translate] Urdu ch 37/81 (037-indias-national-process-heading-towa...) ✓ 3831w → 20099chars in 60s
+    [translate] Urdu ch 38/81 (038-on-punjab-assembly-elections-idps-st...) ✓ 1414w → 8398chars in 28s
+    [translate] Urdu ch 39/81 (039-why-should-the-people-of-barnala-vot...) ✓ 1630w → 9379chars in 37s
+    [translate] Urdu ch 40/81 (040-idps-agenda-for-indias-democratisati...) ✓ 494w → 2972chars in 16s
+    [translate] Urdu ch 41/81 (041-idps-approach-on-woman-man-relations...) ✓ 646w → 3921chars in 15s
+    [translate] Urdu ch 42/81 (042-idps-programme-concerning-poor-house...) ✓ 465w → 2216chars in 74s
+    [translate] Urdu ch 43/81 (043-idps-approach-concerning-agriculture...) ✓ 1152w → 6798chars in 28s
+    [translate] Urdu ch 44/81 (044-idps-programme-for-urban-infrastruct...) ✓ 897w → 5653chars in 18s
+    [translate] Urdu ch 45/81 (045-idps-programme-for-urban-and-rural-w...) ✓ 1248w → 7134chars in 27s
+    [translate] Urdu ch 46/81 (046-indo-pak-peace-process-and-jammu-kas...) ✓ 3707w → 21195chars in 56s
+    [translate] Urdu ch 47/81 (047-post-election-punjab-situation-and-i...) ✓ 1866w → 10722chars in 26s
+    [translate] Urdu ch 48/81 (048-an-attempt-to-understand-historic-re...) ✓ 11705w → 69599chars in 154s
+    [translate] Urdu ch 49/81 (049-peace-and-harmony-in-south-asia.md...) ✓ 1445w → 8165chars in 25s
+    [translate] Urdu ch 50/81 (050-peace-and-harmony-in-jammu-kashmir.m...) ✓ 1458w → 8695chars in 21s
+    [translate] Urdu ch 51/81 (051-1997-budget-not-grounded-in-economic...) ✓ 2795w → 13631chars in 51s
+    [translate] Urdu ch 52/81 (052-deve-gowda-replaced-by-gujaral-india...) ✓ 3965w → 20358chars in 60s
+    [translate] Urdu ch 53/81 (053-regional-autonomyan-agenda-of-peacef...) ✓ 2611w → 13215chars in 32s
+    [translate] Urdu ch 54/81 (054-jammu-kashmir-problem-new-social-rea...) ✓ 3375w → 16691chars in 50s
+    [translate] Urdu ch 55/81 (055-fifty-years-of-indian-independence-i...) ✓ 2281w → 13347chars in 47s
+    [translate] Urdu ch 56/81 (056-what-should-be-done-and-how-it-is-to...) ✓ 2650w → 15159chars in 35s
+    [translate] Urdu ch 57/81 (057-a-review-of-idps-theoretical-and-pra...) ✓ 4593w → 24480chars in 56s
+    [translate] Urdu ch 58/81 (058-pre-1947-and-post-1947-indian-nation...) ✓ 12048w → 63529chars in 141s
+    [translate] Urdu ch 59/81 (059-science-technology-and-engineering-f...) ✓ 6596w → 38159chars in 104s
+    [translate] Urdu ch 60/81 (060-an-unsuitable-system-and-unscrupulou...) ✓ 6401w → 35002chars in 113s
+    [translate] Urdu ch 61/81 (061-indias-instability-reflects-voters-t...) ✓ 10683w → 54764chars in 135s
+    [translate] Urdu ch 62/81 (062-future-of-india-and-pakistan-lies-to...) ✓ 2700w → 15123chars in 34s
+    [translate] Urdu ch 63/81 (063-threat-comes-from-inside-not-outside...) ✓ 1248w → 7650chars in 22s
+    [translate] Urdu ch 64/81 (064-right-and-wrong-of-n-weaponry.md...) ✓ 2430w → 11728chars in 30s
+    [translate] Urdu ch 65/81 (065-for-building-a-prosperous-south-asia...) ✓ 1260w → 7471chars in 21s
+    [translate] Urdu ch 66/81 (066-demand-un-assembly-control-over-n-we...) ✓ 1341w → 7833chars in 22s
+    [translate] Urdu ch 67/81 (067-evolution-of-agriculture-in-history....) ✓ 1864w → 11242chars in 27s
+    [translate] Urdu ch 68/81 (068-state-of-indian-agriculture-today.md...) ✓ 3523w → 20682chars in 64s
+    [translate] Urdu ch 69/81 (069-what-has-gone-wrong-with-indian-agri...) ✓ 1532w → 8924chars in 36s
+    [translate] Urdu ch 70/81 (070-what-indian-agriculture-demands-toda...) ✓ 2823w → 15327chars in 33s
+    [translate] Urdu ch 71/81 (071-indias-green-revolution-agriculture-...) ✓ 5359w → 27843chars in 69s
+    [translate] Urdu ch 72/81 (072-challenges-of-indias-dryland-farming...) ✓ 1060w → 6689chars in 20s
+    [translate] Urdu ch 73/81 (073-indian-forests-demand-a-joint-manage...) ✓ 2637w → 14811chars in 35s
+    [translate] Urdu ch 74/81 (074-asia-in-a-multi-polar-world.md...) ✓ 2019w → 12001chars in 29s
+    [translate] Urdu ch 75/81 (075-new-economic-political-situation-in-...) ✓ 2040w → 9711chars in 27s
+    [translate] Urdu ch 76/81 (076-role-of-ngos-in-strengthening-mutual...) ✓ 2444w → 14605chars in 50s
+    [translate] Urdu ch 77/81 (077-present-state-of-human-interdependen...) ✓ 2444w → 12386chars in 32s
+    [translate] Urdu ch 78/81 (078-state-of-affairs-in-south-asia-and-i...) ✓ 1658w → 9666chars in 26s
+    [translate] Urdu ch 79/81 (079-present-indian-realities-and-their-d...) ✓ 4007w → 22228chars in 57s
+    [translate] Urdu ch 80/81 (080-signals-from-november-1998-assembly-...) ✓ 610w → 3662chars in 18s
+    [translate] Urdu ch 81/81 (081-on-jammu-kashmir.md...) ✓ 328w → 2076chars in 12s
+[translate] Urdu vol-03: DONE (0 skipped, 81 translated)
+[translate] Urdu vol-03: 81 chapters to process
+[translate] Urdu vol-03: DONE (81 skipped, 0 translated)
+[translate] Urdu vol-04: 80 chapters to process
+    [translate] Urdu ch 1/80 (001-foreword.md...) ✓ 1435w → 8481chars in 32s
+    [translate] Urdu ch 2/80 (002-1991-92-central-budget-national-gain...) ✓ 10004w → 54021chars in 171s
+    [translate] Urdu ch 3/80 (003-new-context-demands-a-new-approach-o...) ✓ 5607w → 30187chars in 100s
+    [translate] Urdu ch 4/80 (004-on-punjab-elections.md...) ✓ 2075w → 11494chars in 39s

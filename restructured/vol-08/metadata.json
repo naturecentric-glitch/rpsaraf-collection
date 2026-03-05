@@ -1,0 +1,416 @@
+{
+  "volume_number": 8,
+  "total_pages": 422,
+  "total_words": 163459,
+  "total_articles": 58,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 1265
+    },
+    {
+      "chapter_number": 2,
+      "title": "From A Revolutionary Viewpoint to Proletarian Viewpoint",
+      "filename": "002-from-a-revolutionary-viewpoint-to-proletarian-viewpoint.md",
+      "word_count": 7696,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 3,
+      "title": "The First Congress of the Proletariat Party",
+      "filename": "003-the-first-congress-of-the-proletariat-party.md",
+      "word_count": 23686,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 4,
+      "title": "Programme of the Proletariat Party",
+      "filename": "004-programme-of-the-proletariat-party.md",
+      "word_count": 6456,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 5,
+      "title": "General Tactics of the Proletariat Party",
+      "filename": "005-general-tactics-of-the-proletariat-party.md",
+      "word_count": 690,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 6,
+      "title": "Manifesto of the Proletariat Party in India",
+      "filename": "006-manifesto-of-the-proletariat-party-in-india.md",
+      "word_count": 2728,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 7,
+      "title": "The Present Situation and Policy of the Proletariat Party in India",
+      "filename": "007-the-present-situation-and-policy-of-the-proletariat-party-in-india.md",
+      "word_count": 1342,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 8,
+      "title": "Rules of the Proletariat Party in India",
+      "filename": "008-rules-of-the-proletariat-party-in-india.md",
+      "word_count": 3947,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 9,
+      "title": "A Brief Review of the Communist Movement in India",
+      "filename": "009-a-brief-review-of-the-communist-movement-in-india.md",
+      "word_count": 1857,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 10,
+      "title": "Historical Background of the Proletariat Party in India",
+      "filename": "010-historical-background-of-the-proletariat-party-in-india.md",
+      "word_count": 621,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 11,
+      "title": "On the Practice and Theory of Stalinism and Mao Tse-tung Thought—Approach of the Proletariat Party",
+      "filename": "011-on-the-practice-and-theory-of-stalinism-and-mao-tse-tung-thought-approach-of.md",
+      "word_count": 11309,
+      "date": "March 1983"
+    },
+    {
+      "chapter_number": 12,
+      "title": "Three Interrelated Strategic Tasks—Party Building, Winning Over Proletarian Majority and Forming Broadest Possible United Front",
+      "filename": "012-three-interrelated-strategic-tasks-party-building-winning-over-proletarian.md",
+      "word_count": 748,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 13,
+      "title": "Role of Inefficiency in Russia’s Economy",
+      "filename": "013-role-of-inefficiency-in-russias-economy.md",
+      "word_count": 1231,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 14,
+      "title": "Russian Ruling Party’s Words and Deeds",
+      "filename": "014-russian-ruling-partys-words-and-deeds.md",
+      "word_count": 708,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 15,
+      "title": "Challenge to US Hegemony in Central America",
+      "filename": "015-challenge-to-us-hegemony-in-central-america.md",
+      "word_count": 1180,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 16,
+      "title": "China’s Ailing Economy",
+      "filename": "016-chinas-ailing-economy.md",
+      "word_count": 394,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 17,
+      "title": "Williamsburg Summit of Seven Big Imperialist Powers",
+      "filename": "017-williamsburg-summit-of-seven-big-imperialist-powers.md",
+      "word_count": 627,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 18,
+      "title": "Sixth UN Conference on Trade and Development",
+      "filename": "018-sixth-un-conference-on-trade-and-development.md",
+      "word_count": 1245,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 19,
+      "title": "Imperialist Control of the “Third World” Trade",
+      "filename": "019-imperialist-control-of-the-third-world-trade.md",
+      "word_count": 480,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 20,
+      "title": "Imperialist Control of the “Third World” Finance",
+      "filename": "020-imperialist-control-of-the-third-world-finance.md",
+      "word_count": 664,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 21,
+      "title": "The New International Economic Order",
+      "filename": "021-the-new-international-economic-order.md",
+      "word_count": 846,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 22,
+      "title": "US and Russia are Endangering Mankind’s Existence",
+      "filename": "022-us-and-russia-are-endangering-mankinds-existence.md",
+      "word_count": 632,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 23,
+      "title": "Militarisation Damaging US Economy",
+      "filename": "023-militarisation-damaging-us-economy.md",
+      "word_count": 363,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 24,
+      "title": "Kurd National Movement",
+      "filename": "024-kurd-national-movement.md",
+      "word_count": 532,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 25,
+      "title": "Fretilin’s Heroic Struggle",
+      "filename": "025-fretilins-heroic-struggle.md",
+      "word_count": 449,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 26,
+      "title": "Rift in the Palestine Liberation Organisation",
+      "filename": "026-rift-in-the-palestine-liberation-organisation.md",
+      "word_count": 1078,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 27,
+      "title": "New Reflections from Iran",
+      "filename": "027-new-reflections-from-iran.md",
+      "word_count": 656,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 28,
+      "title": "Capitalist Takeover Upheaval in India",
+      "filename": "028-capitalist-takeover-upheaval-in-india.md",
+      "word_count": 1230,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 29,
+      "title": "Vijayawada Meeting of “Opposition” Leaders",
+      "filename": "029-vijayawada-meeting-of-opposition-leaders.md",
+      "word_count": 690,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 30,
+      "title": "Morarji Desai’s “Moral Integrity” Challenged",
+      "filename": "030-morarji-desais-moral-integrity-challenged.md",
+      "word_count": 873,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 31,
+      "title": "CPC-CPM Accord—an Unprincipled Act",
+      "filename": "031-cpc-cpm-accord-an-unprincipled-act.md",
+      "word_count": 570,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 32,
+      "title": "Current Imperialist Crisis—A Fundamental Political-Economic Crisis",
+      "filename": "032-current-imperialist-crisis-a-fundamental-political-economic-crisis.md",
+      "word_count": 6021,
+      "date": "June 1983"
+    },
+    {
+      "chapter_number": 33,
+      "title": "Introduction to PCC’s Five Latest Resolutions",
+      "filename": "033-introduction-to-pccs-five-latest-resolutions.md",
+      "word_count": 574,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 34,
+      "title": "The Problem of Revolutionary Unity (or United Front)",
+      "filename": "034-the-problem-of-revolutionary-unity-or-united-front.md",
+      "word_count": 3002,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 35,
+      "title": "The Present Method of Work among the Proletariat and its Class Allies",
+      "filename": "035-the-present-method-of-work-among-the-proletariat-and-its-class-allies.md",
+      "word_count": 1229,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 36,
+      "title": "The Issue of World Imperialist War Today",
+      "filename": "036-the-issue-of-world-imperialist-war-today.md",
+      "word_count": 2615,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 37,
+      "title": "The Question of Election",
+      "filename": "037-the-question-of-election.md",
+      "word_count": 1160,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 38,
+      "title": "Some Facts for the Consideration of the Conference of ‘AILRC’",
+      "filename": "038-some-facts-for-the-consideration-of-the-conference-of-ailrc.md",
+      "word_count": 4607,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 39,
+      "title": "A Comment on the Draft Manifesto of the ‘AILRC’",
+      "filename": "039-a-comment-on-the-draft-manifesto-of-the-ailrc.md",
+      "word_count": 1653,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 40,
+      "title": "KAL’s Tragedy—a Crime Equally Shared by Russia and US",
+      "filename": "040-kals-tragedy-a-crime-equally-shared-by-russia-and-us.md",
+      "word_count": 908,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 41,
+      "title": "Longevity Crisis in Russia and Its Controlled Bloc",
+      "filename": "041-longevity-crisis-in-russia-and-its-controlled-bloc.md",
+      "word_count": 790,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 42,
+      "title": "Reality about Russia’s Cheap ‘Socialist’ Credit",
+      "filename": "042-reality-about-russias-cheap-socialist-credit.md",
+      "word_count": 564,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 43,
+      "title": "Polish Ruling Group Changes Its Dress",
+      "filename": "043-polish-ruling-group-changes-its-dress.md",
+      "word_count": 848,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 44,
+      "title": "Mass Upheaval against pro-US Pinochet Group",
+      "filename": "044-mass-upheaval-against-pro-us-pinochet-group.md",
+      "word_count": 752,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 45,
+      "title": "Three Years of Iran-Iraq War",
+      "filename": "045-three-years-of-iran-iraq-war.md",
+      "word_count": 729,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 46,
+      "title": "The pro-Imperialist War in Chad",
+      "filename": "046-the-pro-imperialist-war-in-chad.md",
+      "word_count": 709,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 47,
+      "title": "Hundreds of Fretilin Fighters Tortured and Executed by the pro-US Suharto Group",
+      "filename": "047-hundreds-of-fretilin-fighters-tortured-and-executed-by-the-pro-us-suharto-group.md",
+      "word_count": 330,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 48,
+      "title": "A Distressing Situation in Punjab",
+      "filename": "048-a-distressing-situation-in-punjab.md",
+      "word_count": 6120,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 49,
+      "title": "Sad anti-Tamil Riots in Sri Lanka",
+      "filename": "049-sad-anti-tamil-riots-in-sri-lanka.md",
+      "word_count": 1495,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 50,
+      "title": "A Comment on the Draft Programme of RCP, India",
+      "filename": "050-a-comment-on-the-draft-programme-of-rcp-india.md",
+      "word_count": 4678,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 51,
+      "title": "Three Marxist-Leninist Contemporary Historical Theories: Capitalism/Imperialism, Proletarian Revolution and Communism – I",
+      "filename": "051-three-marxist-leninist-contemporary-historical-theories-capitalism-imperialism.md",
+      "word_count": 10348,
+      "date": "November 1982"
+    },
+    {
+      "chapter_number": 52,
+      "title": "Three Marxist-Leninist Contemporary Historical Theories: Capitalism/Imperialism, Proletarian Revolution and Communism – II",
+      "filename": "052-three-marxist-leninist-contemporary-historical-theories-capitalism-imperialism.md",
+      "word_count": 6971,
+      "date": "October 1983"
+    },
+    {
+      "chapter_number": 53,
+      "title": "Concentrate on Mass Awakening and Mass Organising against Imperialist War",
+      "filename": "053-concentrate-on-mass-awakening-and-mass-organising-against-imperialist-war.md",
+      "word_count": 1894,
+      "date": "December 1983"
+    },
+    {
+      "chapter_number": 54,
+      "title": "Structural Nature of Imperialism",
+      "filename": "054-structural-nature-of-imperialism.md",
+      "word_count": 5939,
+      "date": "December 1983"
+    },
+    {
+      "chapter_number": 55,
+      "title": "US Invasion of Grenada—another Bandit-like Imperialist Act",
+      "filename": "055-us-invasion-of-grenada-another-bandit-like-imperialist-act.md",
+      "word_count": 1416,
+      "date": "December 1983"
+    },
+    {
+      "chapter_number": 56,
+      "title": "US and Russia Step-up Conditions for Nuclear War",
+      "filename": "056-us-and-russia-step-up-conditions-for-nuclear-war.md",
+      "word_count": 4463,
+      "date": "December 1983"
+    },
+    {
+      "chapter_number": 57,
+      "title": "The Question of Enhancing the Dialectical Consciousness of Our Party (or On Party Education)",
+      "filename": "057-the-question-of-enhancing-the-dialectical-consciousness-of-our-party-or-on.md",
+      "word_count": 2801,
+      "date": "December 1983"
+    },
+    {
+      "chapter_number": 58,
+      "title": "On the Historical Interpretation of Russia’s Existing Model",
+      "filename": "058-on-the-historical-interpretation-of-russias-existing-model.md",
+      "word_count": 14050,
+      "date": "December 1983"
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T20:17:20.801058",
+  "reorganization_note": "Restructured to match PDF Table of Contents (57 articles + Foreword = 58 entries). Duplicates removed, split sections merged."
+}

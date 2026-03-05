@@ -1,0 +1,21 @@
+## Russian Ruling Party’s Words and Deeds
+
+(1) The said question relates to the just concluded (June 1983) election of Andropov as president of Russia. With this election, he now combines in himself three key offices—chief of the party, head of state and chairman of the defence council. It took thirteen years to Brezhnev and eight years to Khrushchev for attaining the said three key posts (Khrushchev became Prime Minister instead of President), but Andropov has succeeded in getting them within seven months. Obviously, the combination of these top posts in one person makes him the undisputed supremo in the given setup and violates the principle of collective leadership which is being daily preached by Russia’s ruling party and which forms a basic principle of its party rules.
+
+To recall the genesis of its principle of collective leadership, Khrushchev in his report to the 20th CPSU congress had emphasised that the reason why Stalin committed grave mistakes, lies in his concentration of too much power within his own self and consequently in his violation of the principle of collective leadership. Since then the slogan of collective leadership has become a watchword for the Russian ruling party. However, the facts show that all the post-Stalin top leaders in Russia have violated this basic principle enunciated at their 20th and 21st party congresses.
+
+(2) But, is the said self-proclaimed principle of theirs the only one which has been violated by them?
+
+Just glance over their practice of their party programme—a document adopted in 1961 at the 22nd CPSU congress. This programme declared that, by 1970, Russia would overtake the USA in production, including agriculture, per head of population. There would be “material sufficiency” for everyone. All farms would be highly productive and profitable. Heavy physical labour would disappear and the working day would be the shortest in the world. All this was to have been achieved thirteen years ago.
+
+It further announced that, by 1980, Russian labour productivity would be twice that of the USA; agricultural production would grow three and half times; there would be a 35-hour working week. Everyone would be provided with free transport, free electricity and free housing; the material technical basis for communism would be built with an abundance of material and cultural goods for all the population. Russian society would be close to achieving the communist principle of “from each according to his capacity, to each according to his needs”.
+
+But, in 1983, the actual position is that Russia (which was to overtake USA by 1970) is far behind the US both with regard to total production as well as per head of population. Instead of material sufficiency, there is all-round shortage of consumer goods in Russia. Most of the farms in Russia give average yield and many run at a loss. Heavy physical labour remains as usual and the working day has not become shorter even than Western Europe, what to say of the world. Russian labour productivity (which was to become double that of the USA) stands at half of the USA and is far less than Western Europe and Japan.
+
+Agricultural production (which was to grow three and half times) has increased only by 50% and has suffered 20 to 25% of losses during the past four years. The average working week (which was to be 35-hours) is at present about 40 hours. Transport, electricity and housing cost a little more than 1961. The communist principle of from each according to his capacity, to each according to his needs still remains a far-off dream.
+
+(3) Why is there so much gap between Russian ruling party’s words and deeds? This is because it is a party of the state monopoly bourgeoisie. Like all bourgeois parties, it says one thing and does another. Its programme and party rules are, like all bourgeois parties’ programmes and constitutions, mere showpieces and have nothing to do with its theory and practice.
+
+Just think: Can a proletarian party, and that too a ruling one, knowingly uphold a false programme for 22 years and deliberately violate a basic principle of its party rules for the same period? Intentional violation of one’s programme and rules is in our times a bourgeois characteristic and not a proletarian one.
+
+June 1983

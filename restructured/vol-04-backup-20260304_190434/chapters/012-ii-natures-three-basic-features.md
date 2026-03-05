@@ -1,0 +1,3 @@
+## II. Nature’s Three Basic Features
+
+(3) The first fact worth studying about Nature (denoting the entire reality, consisting of diverse processes, including that of Man) is that Nature is characterised by three basic features. These are: (a) existence (i.e., what actually is or what fact is), (b) movement and (c) change. All natural processes from a Quark to a Galaxy are marked by the said features. Apart from these basic features, Man does not possess any additional distinction.

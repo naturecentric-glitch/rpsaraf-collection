@@ -1,0 +1,28 @@
+## Introduction to PCC’s Resolution on Party Methodology
+June 1984
+
+(1) The said resolution has been adopted by the PCC in the first week of June 1984. It must be fully discussed, grasped and acted upon at all levels by our party units and comrades (i.e., party members, activists and sympathisers).
+
+(2) This resolution firstly explains the need of raising its topic and then analyses that topic in all its essentials.
+
+(3) Explaining the need of raising its topic, it pinpoints the lag between our party’s insufficient ideological, political and organisational initiatives and the requirements of the developing situation. While studying this aspect of the resolution, all our party units and comrades should have a look over their own practice since the first party congress and find out as to what specific initiatives have been taken by them collectively as a unit and individually, as a member, activist or sympathiser as required by the party methodology or on their own and as to where and why have they lacked in taking the initiative as required by the party methodology or needed by any local situation. Such an analysis would enhance our theoretical as well as practical knowledge of our party methodology.
+
+(4) Analysing the party methodology in all its essentials, this resolution stresses seven points.
+
+(A) The first point pertains to the definition of party methodology. It distinguishes party methodology as that part of our party line which concerns with party structure and party functioning. Party methodology is determined in accordance with party’s social analysis which itself stems from party experience gained through party’s previous methodology. In brief, both the party’s social analysis and methodology constitute what we call the party line. This definition should be understood.
+
+(B) The second point pertains to the total methodology worked out so far by our party. It compiles at one place various pieces of our party methodology—the general methodology contained in the party programme and the document on party’s general tactics, the semi-general methodology as stated in party manifesto concerning India and the specific methodology as given in the party rules, party policy and various PCC resolutions. This compilation should be seriously gone through.
+
+(C) The third point pertains to our lacking in following the said methodology. It ascribes two reasons to this lacking—the objective and subjective. The objective reason is the difference between our party’s small strength in contrast to the immensity of its ideo-political task. But, this difference could have been decreased, had we adopted proper methods of work. Subjectively, our functioning has been characterised by five main shortcomings, i.e., (i) the inadequate grasp of party documents, (ii) the negligence to act according to party rules, (iii) the insufficient integration between three practical revolutionary activities—the ideological, political and organisational, (iv) the want of concrete investigation of the given areas of our work, and (v) the carelessness to chalk out a concrete plan of action on various issues projected by the PCC at different occasions. These shortcomings should be grasped.
+
+(D) The fourth point pertains to the root of our said lacking. It locates this root in our old one-sided general approach which does not consider the gap between theory and practice as a social mistake. The question of general approach too needs grasping.
+
+(E) The fifth point pertains to the removal of said lacking. It puts forth two solutions—the immediate and stable. While the immediate solution lies in removing the said five shortcomings, the stable solution consists in firmly adhering to the fundamental principle of conforming our theory to practice and vice-versa and thus replacing our one-sided general approach by a dialectical general approach. Both these solutions must be acted upon.
+
+(F) The sixth point pertains to a sum-up of party’s present methodology. It highlights the two-sided purpose of our present methodology—that of party building and that of organising the proletariat and its class allies through class and mass fronts. It details five norms of party building and eight norms of building seven main class and mass fronts for organising the proletariat and its class allies. This sum-up should be thoroughly assimilated.
+
+(G) The seventh point pertains to the parliamentary front. It specifically states that this front is a mass front just like any other class or mass front and does not occupy any exceptional position in our methodology, as it does in the reformist methodology. Our comrades working on this front have to adopt a typical course. On the one hand, they have not to contest any parliamentary or legislative seat anywhere, and, on the other, they have to take an active part in the entire election process with a view to expose the semi-imperialist (neo-colonial) system in India and consequently to raise the ideo-political consciousness of the proletariat and other labouring masses. This conception concerning the parliamentary front should also be given due attention.
+
+(5) While concluding, the PCC resolution asks the party units and comrades to study and act upon this resolution with utmost seriousness in the light of a newly developing situation in India where (a) the prevalent economic model, (b) the pro-imperialist reformist as well as leftist parties, and (c) the imperialist political-economic theories (both of the US type free market economy as well as of the Russian style centrally controlled economy) have lost their credibility.
+
+June 1984

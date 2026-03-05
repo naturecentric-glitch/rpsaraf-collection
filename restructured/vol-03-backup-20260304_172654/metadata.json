@@ -1,0 +1,568 @@
+{
+  "volume_number": 3,
+  "total_pages": 657,
+  "total_words": 246369,
+  "total_articles": 93,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Untitled Section",
+      "filename": "001-untitled-section.md",
+      "word_count": 110
+    },
+    {
+      "chapter_number": 2,
+      "title": "FOREWORD",
+      "filename": "002-foreword.md",
+      "word_count": 1322
+    },
+    {
+      "chapter_number": 3,
+      "title": "CONTENTS",
+      "filename": "003-contents.md",
+      "word_count": 1080
+    },
+    {
+      "chapter_number": 4,
+      "title": "Future Of India And Pakistan Lies In Cooperation",
+      "filename": "004-future-of-india-and-pakistan-lies-in-cooperation.md",
+      "word_count": 3986
+    },
+    {
+      "chapter_number": 5,
+      "title": "Problem Of Minorities In India, Pakistan And Bangladesh",
+      "filename": "005-problem-of-minorities-in-india-pakistan-and-bangladesh.md",
+      "word_count": 5027
+    },
+    {
+      "chapter_number": 6,
+      "title": "Copenhagen Social Summit",
+      "filename": "006-copenhagen-social-summit.md",
+      "word_count": 937
+    },
+    {
+      "chapter_number": 7,
+      "title": "More On Question Of Human Rights With Special Reference To Punjab & Kashmir",
+      "filename": "007-more-on-question-of-human-rights-with-special-reference-to-punjab-kashmir.md",
+      "word_count": 3695
+    },
+    {
+      "chapter_number": 8,
+      "title": "What Type Of Future Awaits Our Nation?",
+      "filename": "008-what-type-of-future-awaits-our-nation.md",
+      "word_count": 1290
+    },
+    {
+      "chapter_number": 9,
+      "title": "Eighth SAARC Summit",
+      "filename": "009-eighth-saarc-summit.md",
+      "word_count": 1520
+    },
+    {
+      "chapter_number": 10,
+      "title": "An Uncertain Future",
+      "filename": "010-an-uncertain-future.md",
+      "word_count": 2070
+    },
+    {
+      "chapter_number": 11,
+      "title": "Cherar-e-Sharief Tragedy Reiterates Need For Trilateral Talks And Not Elections",
+      "filename": "011-cherar-e-sharief-tragedy-reiterates-need-for-trilateral-talks-and-not-elections.md",
+      "word_count": 3541
+    },
+    {
+      "chapter_number": 12,
+      "title": "NPT—An Unjust Pact, Needs UN Assembly Control",
+      "filename": "012-nptan-unjust-pact-needs-un-assembly-control.md",
+      "word_count": 1519
+    },
+    {
+      "chapter_number": 13,
+      "title": "Supreme Court Directive On Common Civil Code",
+      "filename": "013-supreme-court-directive-on-common-civil-code.md",
+      "word_count": 1633
+    },
+    {
+      "chapter_number": 14,
+      "title": "“An Undeclared Indo-Pak War In Kashmir”; Jammu-Kashmir People Can Be The Best Mediators",
+      "filename": "014-an-undeclared-indo-pak-war-in-kashmir-jammu-kashmir-people-can-be-the-best-media.md",
+      "word_count": 4198
+    },
+    {
+      "chapter_number": 15,
+      "title": "Forging Cooperation In South Asia —Problems And Prospects",
+      "filename": "015-forging-cooperation-in-south-asia-problems-and-prospects.md",
+      "word_count": 2888
+    },
+    {
+      "chapter_number": 16,
+      "title": "An Unprecedented National Crisis And Our Option",
+      "filename": "016-an-unprecedented-national-crisis-and-our-option.md",
+      "word_count": 8173
+    },
+    {
+      "chapter_number": 17,
+      "title": "Major Parties’ Credibility Crisis And Our Option",
+      "filename": "017-major-parties-credibility-crisis-and-our-option.md",
+      "word_count": 2714
+    },
+    {
+      "chapter_number": 18,
+      "title": "Still An Inequalitarian And Irrational World",
+      "filename": "018-still-an-inequalitarian-and-irrational-world.md",
+      "word_count": 3716
+    },
+    {
+      "chapter_number": 19,
+      "title": "Jammu-Kashmir Problem— Exploring It From A New Angle",
+      "filename": "019-jammu-kashmir-problem-exploring-it-from-a-new-angle.md",
+      "word_count": 3207
+    },
+    {
+      "chapter_number": 20,
+      "title": "Gender Equality—A Top Item Of World Agenda",
+      "filename": "020-gender-equalitya-top-item-of-world-agenda.md",
+      "word_count": 4369
+    },
+    {
+      "chapter_number": 21,
+      "title": "Punjab Today—Standing Between Chaos And Order",
+      "filename": "021-punjab-todaystanding-between-chaos-and-order.md",
+      "word_count": 3674
+    },
+    {
+      "chapter_number": 22,
+      "title": "India’s Moment Of Satyamev Jayate",
+      "filename": "022-indias-moment-of-satyamev-jayate.md",
+      "word_count": 5419
+    },
+    {
+      "chapter_number": 23,
+      "title": "II. Reasons Behind Wrong Going Of Things",
+      "filename": "023-ii-reasons-behind-wrong-going-of-things.md",
+      "word_count": 2305
+    },
+    {
+      "chapter_number": 24,
+      "title": "III. Agenda Of Setting Things Right",
+      "filename": "024-iii-agenda-of-setting-things-right.md",
+      "word_count": 3167
+    },
+    {
+      "chapter_number": 25,
+      "title": "Hindutva Politics Vs False Secular Politics",
+      "filename": "025-hindutva-politics-vs-false-secular-politics.md",
+      "word_count": 3975
+    },
+    {
+      "chapter_number": 26,
+      "title": "1996 Poll Verdict Initiates A New Federal/Confederal Process",
+      "filename": "026-1996-poll-verdict-initiates-a-new-federalconfederal-process.md",
+      "word_count": 4218
+    },
+    {
+      "chapter_number": 27,
+      "title": "Lok Sabha Elections in Jammu-Kashmir— Neither Free Nor Fair",
+      "filename": "027-lok-sabha-elections-in-jammu-kashmir-neither-free-nor-fair.md",
+      "word_count": 1984
+    },
+    {
+      "chapter_number": 28,
+      "title": "A Note From The IDP To The APHC",
+      "filename": "028-a-note-from-the-idp-to-the-aphc.md",
+      "word_count": 1494
+    },
+    {
+      "chapter_number": 29,
+      "title": "IDP’s Second Note To APHC For Discussion",
+      "filename": "029-idps-second-note-to-aphc-for-discussion.md",
+      "word_count": 1957
+    },
+    {
+      "chapter_number": 30,
+      "title": "IDP’s Third Note To APHC For Discussion",
+      "filename": "030-idps-third-note-to-aphc-for-discussion.md",
+      "word_count": 736
+    },
+    {
+      "chapter_number": 31,
+      "title": "Jammu-Kashmir Assembly Elections Facts Speak For Themselves",
+      "filename": "031-jammu-kashmir-assembly-elections-facts-speak-for-themselves.md",
+      "word_count": 1953
+    },
+    {
+      "chapter_number": 32,
+      "title": "Jammu-Kashmir Assembly Elections No Genuine Democratic Process Possible Unless Preceded By Trilateral Talks",
+      "filename": "032-jammu-kashmir-assembly-elections-no-genuine-democratic-process-possible-unless-p.md",
+      "word_count": 1854
+    },
+    {
+      "chapter_number": 33,
+      "title": "Jammu-Kashmir Assembly Elections Old Wine In New Bottles",
+      "filename": "033-jammu-kashmir-assembly-elections-old-wine-in-new-bottles.md",
+      "word_count": 1714
+    },
+    {
+      "chapter_number": 34,
+      "title": "Jammu-Kashmir Assembly Elections Neither Gun Nor Fake Elections Can Be A Route To JK Solution",
+      "filename": "034-jammu-kashmir-assembly-elections-neither-gun-nor-fake-elections-can-be-a-route-t.md",
+      "word_count": 2954
+    },
+    {
+      "chapter_number": 35,
+      "title": "Jammu-Kashmir Assembly Elections: Ballot And Bullet Going Together",
+      "filename": "035-jammu-kashmir-assembly-elections-ballot-and-bullet-going-together.md",
+      "word_count": 2410
+    },
+    {
+      "chapter_number": 36,
+      "title": "Jammu-Kashmir Problem: Social Reality Demands A Politics Of Peace",
+      "filename": "036-jammu-kashmir-problem-social-reality-demands-a-politics-of-peace.md",
+      "word_count": 3441
+    },
+    {
+      "chapter_number": 37,
+      "title": "How Is Human Society Behaving Today",
+      "filename": "037-how-is-human-society-behaving-today.md",
+      "word_count": 3255
+    },
+    {
+      "chapter_number": 38,
+      "title": "India’s Hour of Crisis",
+      "filename": "038-indias-hour-of-crisis.md",
+      "word_count": 3766
+    },
+    {
+      "chapter_number": 39,
+      "title": "IDP’s Eleventh Congress",
+      "filename": "039-idps-eleventh-congress.md",
+      "word_count": 1902
+    },
+    {
+      "chapter_number": 40,
+      "title": "Post-Election Jammu-Kashmir Scenario And Its Demands",
+      "filename": "040-post-election-jammu-kashmir-scenario-and-its-demands.md",
+      "word_count": 2789
+    },
+    {
+      "chapter_number": 41,
+      "title": "India’s National Process Heading Towards An Uncertain Future",
+      "filename": "041-indias-national-process-heading-towards-an-uncertain-future.md",
+      "word_count": 3831
+    },
+    {
+      "chapter_number": 42,
+      "title": "On Punjab Assembly Elections",
+      "filename": "042-on-punjab-assembly-elections.md",
+      "word_count": 1414
+    },
+    {
+      "chapter_number": 43,
+      "title": "Why Should The People of Barnala Vote For The Internationalist Democratic Party And Its Candidate",
+      "filename": "043-why-should-the-people-of-barnala-vote-for-the-internationalist-democratic-party.md",
+      "word_count": 1630
+    },
+    {
+      "chapter_number": 44,
+      "title": "IDP’s Agenda For India’s Democratisation",
+      "filename": "044-idps-agenda-for-indias-democratisation.md",
+      "word_count": 494
+    },
+    {
+      "chapter_number": 45,
+      "title": "IDP’s Approach On Woman-Man Relations",
+      "filename": "045-idps-approach-on-woman-man-relations.md",
+      "word_count": 646
+    },
+    {
+      "chapter_number": 46,
+      "title": "IDP’s Programme Concerning Poor, Houseless, Disabled, Refugees, SCs & STs, Religious And Cultural Minorities, Health-Care And Population Control",
+      "filename": "046-idps-programme-concerning-poor-houseless-disabled-refugees-scs-sts-religious-and.md",
+      "word_count": 465
+    },
+    {
+      "chapter_number": 47,
+      "title": "IDP’s Approach Concerning Agriculture And Small, Middle And Rich Farmers And Rural Development in Punjab",
+      "filename": "047-idps-approach-concerning-agriculture-and-small-middle-and-rich-farmers-and-rural.md",
+      "word_count": 1152
+    },
+    {
+      "chapter_number": 48,
+      "title": "IDP’s Programme For Urban Infrastructure, Unemployed, Students, Youth, Administrative Services, Armed Forces, Ex-Soldiers And Trade And Industry",
+      "filename": "048-idps-programme-for-urban-infrastructure-unemployed-students-youth-administrative.md",
+      "word_count": 897
+    },
+    {
+      "chapter_number": 49,
+      "title": "IDP’s Programme For Urban And Rural Workers",
+      "filename": "049-idps-programme-for-urban-and-rural-workers.md",
+      "word_count": 1248
+    },
+    {
+      "chapter_number": 50,
+      "title": "Indo-Pak Peace Process And Jammu-Kashmir Problem",
+      "filename": "050-indo-pak-peace-process-and-jammu-kashmir-problem.md",
+      "word_count": 3707
+    },
+    {
+      "chapter_number": 51,
+      "title": "Post-Election Punjab Situation And Its Demands",
+      "filename": "051-post-election-punjab-situation-and-its-demands.md",
+      "word_count": 1866
+    },
+    {
+      "chapter_number": 52,
+      "title": "An Attempt To Understand Historical Reality",
+      "filename": "052-an-attempt-to-understand-historical-reality.md",
+      "word_count": 4382
+    },
+    {
+      "chapter_number": 53,
+      "title": "V. Interaction Between Nature & Society And Within Society",
+      "filename": "053-v-interaction-between-nature-society-and-within-society.md",
+      "word_count": 7322
+    },
+    {
+      "chapter_number": 54,
+      "title": "Peace And Harmony In South Asia",
+      "filename": "054-peace-and-harmony-in-south-asia.md",
+      "word_count": 1445
+    },
+    {
+      "chapter_number": 55,
+      "title": "Peace And Harmony In Jammu-Kashmir",
+      "filename": "055-peace-and-harmony-in-jammu-kashmir.md",
+      "word_count": 1458
+    },
+    {
+      "chapter_number": 56,
+      "title": "1997 Budget Not Grounded In Economic Realities",
+      "filename": "056-1997-budget-not-grounded-in-economic-realities.md",
+      "word_count": 2795
+    },
+    {
+      "chapter_number": 57,
+      "title": "Deve Gowda Replaced By Gujaral",
+      "filename": "057-deve-gowda-replaced-by-gujaral.md",
+      "word_count": 6
+    },
+    {
+      "chapter_number": 58,
+      "title": "India’s Fumbling Political Process",
+      "filename": "058-indias-fumbling-political-process.md",
+      "word_count": 3965
+    },
+    {
+      "chapter_number": 59,
+      "title": "Regional Autonomy—An Agenda Of Peaceful, Not Confrontationist Situation",
+      "filename": "059-regional-autonomyan-agenda-of-peaceful-not-confrontationist-situation.md",
+      "word_count": 2611
+    },
+    {
+      "chapter_number": 60,
+      "title": "Jammu-Kashmir Problem: New Social Realities And Past Lessons Demand New Initiatives",
+      "filename": "060-jammu-kashmir-problem-new-social-realities-and-past-lessons-demand-new-initiativ.md",
+      "word_count": 3375
+    },
+    {
+      "chapter_number": 61,
+      "title": "Fifty Years Of Indian Independence: Indian Minorities, Punjab Problem And Human Rights",
+      "filename": "061-fifty-years-of-indian-independence-indian-minorities-punjab-problem-and-human-ri.md",
+      "word_count": 2281
+    },
+    {
+      "chapter_number": 62,
+      "title": "What Should Be Done And How It Is To Be Done",
+      "filename": "062-what-should-be-done-and-how-it-is-to-be-done.md",
+      "word_count": 298
+    },
+    {
+      "chapter_number": 63,
+      "title": "What Should Be Done And How It Is To Be Done",
+      "filename": "063-what-should-be-done-and-how-it-is-to-be-done.md",
+      "word_count": 2650
+    },
+    {
+      "chapter_number": 64,
+      "title": "A Review Of IDP’s Theoretical And Practical Line",
+      "filename": "064-a-review-of-idps-theoretical-and-practical-line.md",
+      "word_count": 4593
+    },
+    {
+      "chapter_number": 65,
+      "title": "Pre-1947 And Post-1947 Indian Nationalism",
+      "filename": "065-pre-1947-and-post-1947-indian-nationalism.md",
+      "word_count": 270
+    },
+    {
+      "chapter_number": 66,
+      "title": "Pre-1947 And Post-1947 Indian Nationalism",
+      "filename": "066-pre-1947-and-post-1947-indian-nationalism.md",
+      "word_count": 7322
+    },
+    {
+      "chapter_number": 67,
+      "title": "IV. Post-1947 Indian Nationalism",
+      "filename": "067-iv-post-1947-indian-nationalism.md",
+      "word_count": 370
+    },
+    {
+      "chapter_number": 68,
+      "title": "IV. Post-1947 Indian Nationalism",
+      "filename": "068-iv-post-1947-indian-nationalism.md",
+      "word_count": 4354
+    },
+    {
+      "chapter_number": 69,
+      "title": "Science-Technology And Engineering For Achieving Sustainable And Equitable Development",
+      "filename": "069-science-technology-and-engineering-for-achieving-sustainable-and-equitable-devel.md",
+      "word_count": 6596
+    },
+    {
+      "chapter_number": 70,
+      "title": "An Unsuitable System And Unscrupulous Style Pushing India Towards Disaster India Needs A Restructuring Agenda",
+      "filename": "070-an-unsuitable-system-and-unscrupulous-style-pushing-india-towards-disaster-india.md",
+      "word_count": 6401
+    },
+    {
+      "chapter_number": 71,
+      "title": "India’s Instability Reflects Voters Troubled Mindset, Federalism Alone Provides Answer",
+      "filename": "071-indias-instability-reflects-voters-troubled-mindset-federalism-alone-provides-an.md",
+      "word_count": 5675
+    },
+    {
+      "chapter_number": 72,
+      "title": "VII. Basis Of India’s Unity With Its Diversity",
+      "filename": "072-vii-basis-of-indias-unity-with-its-diversity.md",
+      "word_count": 5007
+    },
+    {
+      "chapter_number": 73,
+      "title": "Future Of India And Pakistan Lies Together But Jammu-Kashmir Is A Sine Qua Non For Both; Solution Lies In Joint Indo-Pak Control Over Jammu-Kashmir",
+      "filename": "073-future-of-india-and-pakistan-lies-together-but-jammu-kashmir-is-a-sine-qua-non-f.md",
+      "word_count": 2700
+    },
+    {
+      "chapter_number": 74,
+      "title": "Threat Comes From Inside, Not Outside",
+      "filename": "074-threat-comes-from-inside-not-outside.md",
+      "word_count": 1248
+    },
+    {
+      "chapter_number": 75,
+      "title": "Right And Wrong Of N-Weaponry",
+      "filename": "075-right-and-wrong-of-n-weaponry.md",
+      "word_count": 2430
+    },
+    {
+      "chapter_number": 76,
+      "title": "For Building A Prosperous South Asia Make It A Conflict And Nuclear-Free Zone",
+      "filename": "076-for-building-a-prosperous-south-asia-make-it-a-conflict-and-nuclear-free-zone.md",
+      "word_count": 1260
+    },
+    {
+      "chapter_number": 77,
+      "title": "Demand UN Assembly Control Over N-Weapons",
+      "filename": "077-demand-un-assembly-control-over-n-weapons.md",
+      "word_count": 1341
+    },
+    {
+      "chapter_number": 78,
+      "title": "Evolution Of Agriculture In History",
+      "filename": "078-evolution-of-agriculture-in-history.md",
+      "word_count": 271
+    },
+    {
+      "chapter_number": 79,
+      "title": "Evolution Of Agriculture In History",
+      "filename": "079-evolution-of-agriculture-in-history.md",
+      "word_count": 5387
+    },
+    {
+      "chapter_number": 80,
+      "title": "What Has Gone Wrong With Indian Agriculture",
+      "filename": "080-what-has-gone-wrong-with-indian-agriculture.md",
+      "word_count": 1532
+    },
+    {
+      "chapter_number": 81,
+      "title": "What Indian Agriculture Demands Today",
+      "filename": "081-what-indian-agriculture-demands-today.md",
+      "word_count": 2823
+    },
+    {
+      "chapter_number": 82,
+      "title": "India’s ‘Green Revolution’ Agriculture In A Bind; Punjab Faces A Serious Agricultural Crisis",
+      "filename": "082-indias-green-revolution-agriculture-in-a-bind-punjab-faces-a-serious-agricultura.md",
+      "word_count": 5359
+    },
+    {
+      "chapter_number": 83,
+      "title": "Challenges of India’s Dryland Farming",
+      "filename": "083-challenges-of-indias-dryland-farming.md",
+      "word_count": 1060
+    },
+    {
+      "chapter_number": 84,
+      "title": "Indian Forests Demand A Joint Management Of Forest Dwellers And Officials",
+      "filename": "084-indian-forests-demand-a-joint-management-of-forest-dwellers-and-officials.md",
+      "word_count": 2637
+    },
+    {
+      "chapter_number": 85,
+      "title": "Asia In A Multi-Polar World",
+      "filename": "085-asia-in-a-multi-polar-world.md",
+      "word_count": 2019
+    },
+    {
+      "chapter_number": 86,
+      "title": "New Economic & Political Situation In Asia—Its Tendencies And Prospects Of Development Concerning Bilateral And Multi-Sected Cooperation",
+      "filename": "086-new-economic-political-situation-in-asiaits-tendencies-and-prospects-of-developm.md",
+      "word_count": 2040
+    },
+    {
+      "chapter_number": 87,
+      "title": "Role Of NGOs In Strengthening Mutual Understanding, Security And Cooperation In Asia",
+      "filename": "087-role-of-ngos-in-strengthening-mutual-understanding-security-and-cooperation-in-a.md",
+      "word_count": 2444
+    },
+    {
+      "chapter_number": 88,
+      "title": "Present State of Human Interdependence And Its Priorities",
+      "filename": "088-present-state-of-human-interdependence-and-its-priorities.md",
+      "word_count": 2444
+    },
+    {
+      "chapter_number": 89,
+      "title": "State Of Affairs In South Asia And Its Needs",
+      "filename": "089-state-of-affairs-in-south-asia-and-its-needs.md",
+      "word_count": 1658
+    },
+    {
+      "chapter_number": 90,
+      "title": "Present Indian Realities And Their Demands",
+      "filename": "090-present-indian-realities-and-their-demands.md",
+      "word_count": 283
+    },
+    {
+      "chapter_number": 91,
+      "title": "Present Indian Realities And Their Demands",
+      "filename": "091-present-indian-realities-and-their-demands.md",
+      "word_count": 4007
+    },
+    {
+      "chapter_number": 92,
+      "title": "Signals From November 1998 Assembly Elections",
+      "filename": "092-signals-from-november-1998-assembly-elections.md",
+      "word_count": 610
+    },
+    {
+      "chapter_number": 93,
+      "title": "On Jammu-Kashmir",
+      "filename": "093-on-jammu-kashmir.md",
+      "word_count": 328
+    }
+  ],
+  "source": "restructured-by-gemini",
+  "extraction_status": "restructured"
+}

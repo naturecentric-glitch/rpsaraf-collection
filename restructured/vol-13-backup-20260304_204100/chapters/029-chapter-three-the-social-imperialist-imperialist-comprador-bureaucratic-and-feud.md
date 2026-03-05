@@ -1,0 +1,57 @@
+## CHAPTER THREE: THE SOCIAL IMPERIALIST, IMPERIALIST, COMPRADOR BUREAUCRATIC AND FEUDAL STRANGLEHOLD OVER INDIA
+
+### Where do, exactly, Social Imperialism, the Imperialism, Comprador Bureaucratic Capitalism and Feudalism Stand in Our Country?
+
+Briefly, they dominate and control our entire social structure. They constitute an insignificant minority, but they lord over our land. There is nothing that does not fall within their purview.
+
+They are the biggest exploiters and oppressors of our nation and are riding roughshod over our people.
+
+They are just like a robbers’ gang which has a common aim, that is, the plunder of the Indian people, and which has within itself an intricate web of links and connections. In this collusion, either social imperialism or imperialism acts, according to the given situation, as the master, while the other two are its agents.
+
+The social imperialism and imperialism is a world system of enslavement and colonial oppression of the vast majority of the world’s people by a handful of the monopolist exploiters of the social imperialist and imperialist countries.
+
+The social imperialism means imperialism flying the banner of “socialism”, the growth of opportunism into imperialism. It is a new gangster who denotes the present Soviet ruling bourgeois class; who is socialist in words, but imperialist in deeds; and who is more cunning and dangerous than all the hitherto existing exploiters.
+
+Imperialism is an old robber who denotes the ruling monopoly capitalist class of the capitalist countries.
+
+Before 1947, British imperialism plundered our country for about 200 years. After that, though direct imperialist rule has come to an end, yet the imperialist loot, in varying forms, goes on as usual.
+
+The basic aim of every type of imperialism is to exploit our people’s labour and country’s production, and thus to keep India as an imperialist appendage, either as a colony, neocolony or a semicolonial and semifeudal country.
+
+The Indian comprador bureaucratic capitalism denotes that capitalist stratum who is totally dependent upon social imperialism and imperialism for its growth and survival (that is, for capital, knowhow and international market), and always stands for imperialist interests—thus acting as an agent to imperialism. Originally, it came from the landlords and moneylenders, was brought into being and fostered by British imperialism in its days, and since then it has been in the service of imperialism, be it British, American or Soviet. On the one hand, it is dependent on social imperialism and imperialism, and, on the other, closely linked with feudalism through countless ties. Thus, its class interests are interlinked with those of social imperialism and feudalism.
+
+At present the different sections of the compradors owe allegiance to different imperialist powers, such as, the Soviet social imperialism, US imperialism, etc. The Soviet lackeys function in the form of a number of Soviet “sole agencies1”, “export and import firms”, and “service organisations”, which exclusively depend on it for their income and existence. The compradors, tied to other imperialist powers, function in the form of mixed companies in which they are represented as junior partners, or are placed nominally on the board of directors, as a disguise for foreign monopoly capital’s loot. Besides these, a substantial number of big bureaucrats in the government, have been purchased by both the Soviet social imperialism and imperialism.
+
+Thus, all those capitalists dependent upon Soviet social imperialism and imperialism and all those bureaucrats allied with them constitute what we call comprador bureaucratic capitalism (excluding all other capitalist sections which have no link either with social imperialism or imperialism, but instead suffer at their hands in a number of ways). It does not play any positive role whatsoever in the economic, social and political life of our nation.
+
+1. For instance; Messrs Karam Chand Thapar, the third biggest comprador next to the Tatas and Birlas, and Mahindra and Mahindra are agents for importing Soviet lathes, machinery and other goods.
+
+The Indian feudalism denotes the landlord class (including the princes) who exploit and oppress the peasantry, forming the overwhelming masses of the Indian people. Its class interests lie in the continuation of the semifeudal structure which is possible only due to the social imperialist or imperialist domination in India. It has, since the establishment of imperialist control over our country, served as the running dog of every variety of imperialism, and thus acted as the chief force of internal reaction. It is closely linked with the comprador bureaucratic capitalism through those princes and landlords who are top bureaucrats in the government, directors of government undertakings and shareholders in the comprador concerns. It obstructs the political, economic and cultural development of India and hence plays the most reactionary role.
+
+Thus, all these historically aligned gangsters play the most negative role in Indian society. By plundering the Indian nation, by increasing India’s dependence on social imperialism and imperialism and by keeping alive her feudal structure they jointly strive to maintain our country backward and underdeveloped.
+
+True, the Soviet social imperialists or imperialists do not formally maintain any governor-general in India, and apparently there does not seem any colonial apparatus, but, in actual fact, the Soviet social imperialist and imperialist hold on and plunder of India during the past 25 years has been on a scale comparable to that of the British, which has a history of colonialism in India of two hundred years. The thousands of so-called “experts” and “advisers”, who have wormed their way into the economic, political, cultural and military spheres have stepped up their control and enslavement of the country.
+
+True, the comprador bureaucratic capitalists do not hang the imperialist signboards, but, during the past 25 years, their dependence on social imperialism and imperialism has grown to unprecedented dimensions. Besides hundreds of Soviet agencies, the total number of mixed companies, joint ventures or collaboration deals, which were hardly countable on fingers before 1947, stood in September, 1972, at 3,620, of which the UK accounted for 929, USA 663, Federal Republic of Germany 569, Japan 337, Switzerland 177, France 150, Italy 100, and German Democratic Republic 80. Ten other countries made up the balance. As many as 588 deals are outside the list of 20 industrial classifications and include consumer articles. This demonstrates that the foreign monopoly capital has the power to penetrate anywhere and everywhere. The essence of these mixed companies, irrespective of the terms of individual deals, is the supreme position and control of the foreign monopoly capital and the subsidiary role of the comprador bureaucratic capital.
+
+True, the feudal princes do not directly administer the states in the old way, but their hold on the Indian state as a whole, both at the centre and in the provinces, is more than what it was before 1947. Some of them are in the central cabinet; a substantial number is in the parliament; and the rest occupy seats in the state ministries and legislatures. The diplomatic corps, the army and bureaucracy are stuffed with them—their sons, nephews and retainers. They hold vast amounts of land and practically run the state governments to suit their advantage. The remaining feudals own the rest of land, control the village panchayats, cooperatives and bureaucracy and thus dominate the entire peasant India.
+
+Thus, India today is a living specimen of the overlordship of the Soviet social imperialism and imperialism, along with their comprador and feudal lackeys, and the Indian people are a victim of the imperialist, comprador and feudal plunder and exploitation.
+
+The ruling classes and their revisionist and reactionary henchmen pretend as if no such thing exists in India. They try to conceal this fact by various crafty devices, such as, either by distorting the facts2, or by withholding the information, or by raising chauvinistic slogans, and so on. They claim that India is an independent and sovereign country. The social imperialism and imperialism pronounce India to be “the citadel of democracy in Asia”. The entire revisionist and reactionary forces (CPM, CPI, Congress, Socialist, Jan Sangh, Swatantra, etc.), in varying degrees, agree to this characterisation, and often issue ringing calls for the defence of democracy, constitution and republic.
+
+But manoeuvres, jugglery and tricks cannot hide the reality. Incontestable facts reflect the truth like a mirror. Let us now study the facts in detail.
+
+2. The official data about social imperialism, the imperialism, comprador bureaucratic capitalism and feudalism is entirely questionable. It is one-sided, superficial and outmoded. All data mentioned in this book is derived from authentic official documents. In case of non-official figures, the source has been mentioned.
+
+anywhere and everywhere. The essence of these mixed companies, irrespective of the terms of individual deals, is the supreme position and control of the foreign monopoly capital and the subsidiary role of the comprador bureaucratic capital.
+
+True, the feudal princes do not directly administer the states in the old way, but their hold on the Indian state as a whole, both at the centre and in the provinces, is more than what it was before 1947. Some of them are in the central cabinet; a substantial number is in the parliament; and the rest occupy seats in the state ministries and legislatures. The diplomatic corps, the army and bureaucracy are stuffed with them—their sons, nephews and retainers. They hold vast amounts of land and practically run the state governments to suit their advantage. The remaining feudals own the rest of land, control the village panchayats, cooperatives and bureaucracy and thus dominate the entire peasant India.
+
+Thus, India today is a living specimen of the overlordship of the Soviet social imperialism and imperialism, along with their comprador and feudal lackeys, and the Indian people are a victim of the imperialist, comprador and feudal plunder and exploitation.
+
+The ruling classes and their revisionist and reactionary henchmen pretend as if no such thing exists in India. They try to conceal this fact by various crafty devices, such as, either by distorting the facts2, or by withholding the information, or by raising chauvinistic slogans, and so on. They claim that India is an independent and sovereign country. The social imperialism and imperialism pronounce India to be “the citadel of democracy in Asia”. The entire revisionist and reactionary forces (CPM, CPI, Congress, Socialist, Jan Sangh, Swatantra, etc.), in varying degrees, agree to this characterisation, and often issue ringing calls for the defence of democracy, constitution and republic.
+
+But manoeuvres, jugglery and tricks cannot hide the reality. Incontestable facts reflect the truth like a mirror. Let us now study the facts in detail.
+
+2. The official data about social imperialism, the imperialism, comprador bureaucratic capitalism and feudalism is entirely questionable. It is one-sided, superficial and outmoded. All data mentioned in this book is derived from authentic official documents. In case of non-official figures, the source has been mentioned.

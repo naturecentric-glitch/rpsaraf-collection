@@ -1,0 +1,4 @@
+## Foreign Aid to India
+Rajya Sabha, 20.03.1985
+
+India has been an aid recipient since the 1950s on a sizable scale from the West as well as the East, and lately from the OPEC countries too, on bilateral and multilateral basis. Foreign aid to India has been in various forms, such as loans repayable in hard currency, loans repayable in soft currency, short-term loans, medium-term loans, long-term loans, suppliers’ credits, grants, technical aid and commodity aid. Till March 1983, authorised aid to India from all sources was Rs 34,391.3 crore, of which Rs 26,834.4 crore had been utilised till that date, i.e., 78% of the sanctioned amount. It may be mentioned that about 90% of the total aid utilised by India till the end of 1982-83 has been contributed by Aid-India Consortium.

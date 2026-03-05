@@ -1,0 +1,15 @@
+## The “Farmers” Agitation
+
+The recent “farmers” agitation in about eight states of India—particularly the cane-and-onion-producing region of Maharashtra, the paddy-surplus region of Madras and the oilseed-growing region of Gujarat—is a new development. It is new in the sense that the big landlords—who are partners in the ruling class alliance (an alliance of imperialism, comprador bureaucratic capitalism and feudalism)—have raised a protest against their own government.
+
+Earlier sometimes, they have, like their brother comprador bureaucratic capitalists, pressed their demands but through milder ways. This time, however, they have resorted to demonstrations and agitations and rallied a good chunk of rich and middle peasants behind them. They have also forced some sections of the poor peasants and the landless to join their agitation.
+
+The agitation has been built around two concrete demands: higher prices for agricultural products and lower costs for industrial goods required by agriculture, such as fertilisers, seeds, pesticides, electricity, water, etc. This means a conflict between agricultural and industrial interests. In other words, the issue of contention is that, out of the surplus value squeezed from the landless, poor and middle peasants, the landlord wants to retain more and give less to the imperialists and the comprador bureaucratic capitalists (the landlord wants more favourable terms of trade). As the issue affects the surplus producing rich and middle peasants, many of them too have joined the movement.
+
+Since the agitation raises an issue of contention among the ruling classes, it has caused a stir inside every comprador-revisionist party. In all these parties, including the Congress-I, the landlord factions are supporting the agitation. It has already succeeded in securing many concessions from the government, such as increase in the procurement prices of foodgrains, cane, etc. (apart from indiscriminate subsidies amounting to crores of rupees which they have been getting through the reduced rates of fertilisers, seeds, electricity, water, agricultural support prices, etc.).
+
+The agitation is not going to produce any major effect on India’s scene, but it may, to some extent, result in a new alignment within the comprador-revisionist forces. Already the ruling clique and the ‘opposition’ cliques are contending to prove their respective rural strength by announcing to organise long marches in the capital. The revisionists of the CPM are adopting different tactics in different areas. While in West Bengal, where they hold power, they are opposing the “farmers” agitation, at other places, they are coming out as its greatest champions.
+
+The “farmers” agitation has two aspects. It is positive because it is anti-government and deepens the political-economic crisis of the ruling classes. And it is negative because it rallies the poor peasants and landless behind the landlord class and disorganises and disrupts their anti-imperialist and anti-feudal struggle.
+
+February 1981

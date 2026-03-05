@@ -1,0 +1,245 @@
+{
+  "volume_number": 13,
+  "total_pages": 418,
+  "total_words": 164055,
+  "total_articles": 39,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Foreword",
+      "filename": "001-foreword.md",
+      "word_count": 1425
+    },
+    {
+      "chapter_number": 2,
+      "title": "Book I: Scientific Dialectics – Preface",
+      "filename": "002-book-i-scientific-dialectics-preface.md",
+      "word_count": 3110
+    },
+    {
+      "chapter_number": 3,
+      "title": "Book I, Chapter 1: The First and Foremost Question of Motive Force",
+      "filename": "003-book-i-chapter-1-the-first-and-foremost-question-of-motive-force.md",
+      "word_count": 4751
+    },
+    {
+      "chapter_number": 4,
+      "title": "Book I, Chapter 2: The Basic Question of Human Knowledge",
+      "filename": "004-book-i-chapter-2-the-basic-question-of-human-knowledge.md",
+      "word_count": 3274
+    },
+    {
+      "chapter_number": 5,
+      "title": "Book I, Chapter 3: The Question of Philosophy",
+      "filename": "005-book-i-chapter-3-the-question-of-philosophy.md",
+      "word_count": 2885
+    },
+    {
+      "chapter_number": 6,
+      "title": "Book I, Chapter 4: Metaphysics and Dialectics—the Two Opposing World Outlooks",
+      "filename": "006-book-i-chapter-4-metaphysics-and-dialectics-the-two-opposing-world-outlooks.md",
+      "word_count": 1067
+    },
+    {
+      "chapter_number": 7,
+      "title": "Book I, Chapter 5: Contradiction: The Fundamental Law of the Universe",
+      "filename": "007-book-i-chapter-5-contradiction-the-fundamental-law-of-the-universe.md",
+      "word_count": 5197
+    },
+    {
+      "chapter_number": 8,
+      "title": "Book I, Chapter 6: Nature: A Never-Ending Process of Struggle of the New Superseding the Old",
+      "filename": "008-book-i-chapter-6-nature-a-never-ending-process-of-struggle-of-the-new.md",
+      "word_count": 4319
+    },
+    {
+      "chapter_number": 9,
+      "title": "Book I, Chapter 7: Society: A Continuous Process of Class Struggle of the New Classes Substituting the Old",
+      "filename": "009-book-i-chapter-7-society-a-continuous-process-of-class-struggle-of-the-new.md",
+      "word_count": 8592
+    },
+    {
+      "chapter_number": 10,
+      "title": "Book I, Chapter 8: Thought: A Never-Ending Process of Struggle of the New Ideas Displacing the Old",
+      "filename": "010-book-i-chapter-8-thought-a-never-ending-process-of-struggle-of-the-new-ideas.md",
+      "word_count": 753
+    },
+    {
+      "chapter_number": 11,
+      "title": "Book I, Chapter 9: Truth in Nature, Society and Thought: An Expression of the New Superseding the Old",
+      "filename": "011-book-i-chapter-9-truth-in-nature-society-and-thought-an-expression-of-the-new.md",
+      "word_count": 2222
+    },
+    {
+      "chapter_number": 12,
+      "title": "Book I, Chapter 10: The General Concepts of Logic: A Reflection of the Universal Law",
+      "filename": "012-book-i-chapter-10-the-general-concepts-of-logic-a-reflection-of-the-universal.md",
+      "word_count": 2831
+    },
+    {
+      "chapter_number": 13,
+      "title": "Book I, Chapter 11: Concrete Investigation and Study—the Only Way to Get Near the Truth",
+      "filename": "013-book-i-chapter-11-concrete-investigation-and-study-the-only-way-to-get-near-the.md",
+      "word_count": 1695
+    },
+    {
+      "chapter_number": 14,
+      "title": "Book I, Chapter 12: The Historic Responsibility of the Proletariat and Marxist-Leninists",
+      "filename": "014-book-i-chapter-12-the-historic-responsibility-of-the-proletariat-and-marxist.md",
+      "word_count": 3964
+    },
+    {
+      "chapter_number": 15,
+      "title": "Book I, Chapter 13: The Verdict of History",
+      "filename": "015-book-i-chapter-13-the-verdict-of-history.md",
+      "word_count": 1115
+    },
+    {
+      "chapter_number": 16,
+      "title": "Book II, Chapter 1: The Fundamental Question of Our Study",
+      "filename": "016-book-ii-chapter-1-the-fundamental-question-of-our-study.md",
+      "word_count": 729
+    },
+    {
+      "chapter_number": 17,
+      "title": "Book II, Chapter 2: The Enemies of Our Social Progress",
+      "filename": "017-book-ii-chapter-2-the-enemies-of-our-social-progress.md",
+      "word_count": 1662
+    },
+    {
+      "chapter_number": 18,
+      "title": "Book II, Chapter 3: The Social Imperialist, Imperialist, Comprador Bureaucratic and Feudal Stranglehold",
+      "filename": "018-book-ii-chapter-3-the-social-imperialist-imperialist-comprador-bureaucratic-and.md",
+      "word_count": 11366
+    },
+    {
+      "chapter_number": 19,
+      "title": "Book II, Chapter 4: The Crisis-Ridden Economy",
+      "filename": "019-book-ii-chapter-4-the-crisis-ridden-economy.md",
+      "word_count": 8070
+    },
+    {
+      "chapter_number": 20,
+      "title": "Book II, Chapter 5: The Miserable Living Conditions",
+      "filename": "020-book-ii-chapter-5-the-miserable-living-conditions.md",
+      "word_count": 3318
+    },
+    {
+      "chapter_number": 21,
+      "title": "Book II, Chapter 6: The Degenerated Ruling Culture",
+      "filename": "021-book-ii-chapter-6-the-degenerated-ruling-culture.md",
+      "word_count": 3575
+    },
+    {
+      "chapter_number": 22,
+      "title": "Book II, Chapter 7: The Alignment in External Affairs",
+      "filename": "022-book-ii-chapter-7-the-alignment-in-external-affairs.md",
+      "word_count": 2736
+    },
+    {
+      "chapter_number": 23,
+      "title": "Book II, Chapter 8: The Exploiting Classes’ State",
+      "filename": "023-book-ii-chapter-8-the-exploiting-classes-state.md",
+      "word_count": 1315
+    },
+    {
+      "chapter_number": 24,
+      "title": "Book II, Chapter 9: The Indian People on the March",
+      "filename": "024-book-ii-chapter-9-the-indian-people-on-the-march.md",
+      "word_count": 1418
+    },
+    {
+      "chapter_number": 25,
+      "title": "Book II, Chapter 10: The Character of the Present Indian Society",
+      "filename": "025-book-ii-chapter-10-the-character-of-the-present-indian-society.md",
+      "word_count": 762
+    },
+    {
+      "chapter_number": 26,
+      "title": "Book II, Chapter 11: The Path of Our Social Progress",
+      "filename": "026-book-ii-chapter-11-the-path-of-our-social-progress.md",
+      "word_count": 2968
+    },
+    {
+      "chapter_number": 27,
+      "title": "Book III: Why is It that Indian Revolution could not Attain Its Goal as Yet?",
+      "filename": "027-book-iii-why-is-it-that-indian-revolution-could-not-attain-its-goal-as-yet.md",
+      "word_count": 7422
+    },
+    {
+      "chapter_number": 28,
+      "title": "Book IV, Chapter 1: Situation of Indian People’s Democratic Revolution",
+      "filename": "028-book-iv-chapter-1-situation-of-indian-peoples-democratic-revolution.md",
+      "word_count": 6574
+    },
+    {
+      "chapter_number": 29,
+      "title": "Book IV, Chapter 2: Historical Situation",
+      "filename": "029-book-iv-chapter-2-historical-situation.md",
+      "word_count": 1328
+    },
+    {
+      "chapter_number": 30,
+      "title": "Book IV, Chapter 3: Objective Situation",
+      "filename": "030-book-iv-chapter-3-objective-situation.md",
+      "word_count": 4928
+    },
+    {
+      "chapter_number": 31,
+      "title": "Book IV, Chapter 4: Subjective Situation",
+      "filename": "031-book-iv-chapter-4-subjective-situation.md",
+      "word_count": 21515
+    },
+    {
+      "chapter_number": 32,
+      "title": "Book IV, Chapter 5: Situation of General, Tactical and Organisational Lines",
+      "filename": "032-book-iv-chapter-5-situation-of-general-tactical-and-organisational-lines.md",
+      "word_count": 13042
+    },
+    {
+      "chapter_number": 33,
+      "title": "Book IV, Chapter 6: Situation Regarding the Development of Different Possibilities",
+      "filename": "033-book-iv-chapter-6-situation-regarding-the-development-of-different-possibilities.md",
+      "word_count": 2756
+    },
+    {
+      "chapter_number": 34,
+      "title": "Book V: The Nature of the Present Indian Classes",
+      "filename": "034-book-v-the-nature-of-the-present-indian-classes.md",
+      "word_count": 6437
+    },
+    {
+      "chapter_number": 35,
+      "title": "Book VI: भूमिका – वर्तमान हिन्दोस्तानी राज्य, वर्गों, राजनैतिक पार्टियों और क्रांति का चरित्र",
+      "filename": "035-book-vi.md",
+      "word_count": 1507
+    },
+    {
+      "chapter_number": 36,
+      "title": "Book VI, अध्याय 1: ऐतिहासिक घटनाक्रम",
+      "filename": "036-book-vi-1.md",
+      "word_count": 1874
+    },
+    {
+      "chapter_number": 37,
+      "title": "Book VI, अध्याय 2: वर्तमान हिन्दोस्तानी वर्गों का चरित्र",
+      "filename": "037-book-vi-2.md",
+      "word_count": 6858
+    },
+    {
+      "chapter_number": 38,
+      "title": "Book VI, अध्याय 3: वर्तमान हिन्दोस्तानी राजनैतिक पार्टियों का चरित्र",
+      "filename": "038-book-vi-3.md",
+      "word_count": 1915
+    },
+    {
+      "chapter_number": 39,
+      "title": "Book VI, अध्याय 4: वर्तमान हिन्दोस्तानी क्रांति का चरित्र",
+      "filename": "039-book-vi-4.md",
+      "word_count": 2780
+    }
+  ],
+  "reorganized": true,
+  "reorganized_date": "2026-03-04T20:41:00.979583",
+  "reorganization_note": "Restructured to match PDF Table of Contents (6 Books + Foreword = 39 entries). Book I: Scientific Dialectics (14 entries), Book II: Present Indian Society (11), Book III: Why Revolution Not Yet (1), Book IV: Situation of Revolution (6), Book V: Nature of Indian Classes (1), Book VI: Hindi text (5)."
+}
